@@ -1,0 +1,1977 @@
+========================================
+ DX9 DIAGNOSTIC API INITIALISED
+========================================
+Helper API: _G.DX9Diag
+Safe calls: DX9Diag.Call(name, ...)
+Position: DX9Diag.ReadPosition(instance)
+========================================
+
+[OBJECT DISCOVERY]
+  AVAILABLE: GetDatamodel
+  AVAILABLE: GetName
+  AVAILABLE: GetType
+  AVAILABLE: GetChildren
+  AVAILABLE: GetParent
+  AVAILABLE: FindFirstChild
+  AVAILABLE: FindFirstChildOfClass
+  AVAILABLE: FindFirstDescendant
+
+[OBJECT INFORMATION]
+  AVAILABLE: GetPosition
+  AVAILABLE: GetCFrame
+  AVAILABLE: GetAllParts
+  AVAILABLE: GetVelocity
+  AVAILABLE: GetMaterial
+  AVAILABLE: GetAdornee
+  AVAILABLE: GetImageLabelPosition
+  AVAILABLE: GetTarget
+
+[PLAYER INFORMATION]
+  AVAILABLE: GetCharacter
+  AVAILABLE: GetTeam
+  AVAILABLE: GetTeamColour
+  AVAILABLE: GetHealth
+  AVAILABLE: GetMaxHealth
+  AVAILABLE: get_player
+  AVAILABLE: get_info
+  AVAILABLE: get_localplayer
+
+[VALUE INFORMATION]
+  AVAILABLE: GetNumValue
+  AVAILABLE: GetIntValue
+  AVAILABLE: GetStringValue
+  AVAILABLE: GetBoolValue
+
+[SCREEN AND GENERAL]
+  AVAILABLE: WorldToScreen
+  AVAILABLE: size
+  AVAILABLE: CalcTextWidth
+  AVAILABLE: MatrixToEulers
+  AVAILABLE: ShowConsole
+  AVAILABLE: ClearConsole
+
+[INPUT INFORMATION]
+  AVAILABLE: GetMouse
+  AVAILABLE: GetKey
+  AVAILABLE: GetKeys
+  AVAILABLE: GetLocked
+  MISSING:   GetPing
+  AVAILABLE: isLeftClick
+  AVAILABLE: isRightClick
+  AVAILABLE: isLeftClickHeld
+  AVAILABLE: isRightClickHeld
+
+[DRAWING - INVENTORY ONLY]
+  AVAILABLE: DrawLine
+  AVAILABLE: DrawString
+  AVAILABLE: DrawCircle
+  AVAILABLE: DrawBox
+  AVAILABLE: DrawFilledBox
+  AVAILABLE: Box3d
+
+[ACTIONS - NOT EXECUTED]
+  AVAILABLE: Teleport
+  AVAILABLE: MouseMove
+  AVAILABLE: Mouse1Click
+  AVAILABLE: Mouse2Click
+  AVAILABLE: FirstPersonAim
+  AVAILABLE: ThirdPersonAim
+  AVAILABLE: SetAimbotValue
+
+[OTHER - NOT EXECUTED]
+  AVAILABLE: Get
+  AVAILABLE: GetAimbotValue
+
+========================================
+[DX9DIAG] DISCOVERY SCAN STARTED
+========================================
+Workspace: true
+Players: true
+ReplicatedStorage: true
+Player sample: true
+Character sample: true
+========================================
+========================================
+ DX9 DIAGNOSTIC API INITIALISED
+========================================
+Helper API: _G.DX9Diag
+Safe calls: DX9Diag.Call(name, ...)
+Position: DX9Diag.ReadPosition(instance)
+========================================
+
+[OBJECT DISCOVERY]
+  AVAILABLE: GetDatamodel
+  AVAILABLE: GetName
+  AVAILABLE: GetType
+  AVAILABLE: GetChildren
+  AVAILABLE: GetParent
+  AVAILABLE: FindFirstChild
+  AVAILABLE: FindFirstChildOfClass
+  AVAILABLE: FindFirstDescendant
+
+[OBJECT INFORMATION]
+  AVAILABLE: GetPosition
+  AVAILABLE: GetCFrame
+  AVAILABLE: GetAllParts
+  AVAILABLE: GetVelocity
+  AVAILABLE: GetMaterial
+  AVAILABLE: GetAdornee
+  AVAILABLE: GetImageLabelPosition
+  AVAILABLE: GetTarget
+
+[PLAYER INFORMATION]
+  AVAILABLE: GetCharacter
+  AVAILABLE: GetTeam
+  AVAILABLE: GetTeamColour
+  AVAILABLE: GetHealth
+  AVAILABLE: GetMaxHealth
+  AVAILABLE: get_player
+  AVAILABLE: get_info
+  AVAILABLE: get_localplayer
+
+[VALUE INFORMATION]
+  AVAILABLE: GetNumValue
+  AVAILABLE: GetIntValue
+  AVAILABLE: GetStringValue
+  AVAILABLE: GetBoolValue
+
+[SCREEN AND GENERAL]
+  AVAILABLE: WorldToScreen
+  AVAILABLE: size
+  AVAILABLE: CalcTextWidth
+  AVAILABLE: MatrixToEulers
+  AVAILABLE: ShowConsole
+  AVAILABLE: ClearConsole
+
+[INPUT INFORMATION]
+  AVAILABLE: GetMouse
+  AVAILABLE: GetKey
+  AVAILABLE: GetKeys
+  AVAILABLE: GetLocked
+  MISSING:   GetPing
+  AVAILABLE: isLeftClick
+  AVAILABLE: isRightClick
+  AVAILABLE: isLeftClickHeld
+  AVAILABLE: isRightClickHeld
+
+[DRAWING - INVENTORY ONLY]
+  AVAILABLE: DrawLine
+  AVAILABLE: DrawString
+  AVAILABLE: DrawCircle
+  AVAILABLE: DrawBox
+  AVAILABLE: DrawFilledBox
+  AVAILABLE: Box3d
+
+[ACTIONS - NOT EXECUTED]
+  AVAILABLE: Teleport
+  AVAILABLE: MouseMove
+  AVAILABLE: Mouse1Click
+  AVAILABLE: Mouse2Click
+  AVAILABLE: FirstPersonAim
+  AVAILABLE: ThirdPersonAim
+  AVAILABLE: SetAimbotValue
+
+[OTHER - NOT EXECUTED]
+  AVAILABLE: Get
+  AVAILABLE: GetAimbotValue
+========================================
+ DX9 DIAGNOSTIC API INITIALISED
+========================================
+Helper API: _G.DX9Diag
+Safe calls: DX9Diag.Call(name, ...)
+Position: DX9Diag.ReadPosition(instance)
+========================================
+
+[OBJECT DISCOVERY]
+  AVAILABLE: GetDatamodel
+  AVAILABLE: GetName
+  AVAILABLE: GetType
+  AVAILABLE: GetChildren
+  AVAILABLE: GetParent
+  AVAILABLE: FindFirstChild
+  AVAILABLE: FindFirstChildOfClass
+  AVAILABLE: FindFirstDescendant
+
+[OBJECT INFORMATION]
+  AVAILABLE: GetPosition
+  AVAILABLE: GetCFrame
+  AVAILABLE: GetAllParts
+  AVAILABLE: GetVelocity
+  AVAILABLE: GetMaterial
+  AVAILABLE: GetAdornee
+  AVAILABLE: GetImageLabelPosition
+  AVAILABLE: GetTarget
+
+[PLAYER INFORMATION]
+  AVAILABLE: GetCharacter
+  AVAILABLE: GetTeam
+  AVAILABLE: GetTeamColour
+  AVAILABLE: GetHealth
+  AVAILABLE: GetMaxHealth
+  AVAILABLE: get_player
+  AVAILABLE: get_info
+  AVAILABLE: get_localplayer
+
+[VALUE INFORMATION]
+  AVAILABLE: GetNumValue
+  AVAILABLE: GetIntValue
+  AVAILABLE: GetStringValue
+  AVAILABLE: GetBoolValue
+
+[SCREEN AND GENERAL]
+  AVAILABLE: WorldToScreen
+  AVAILABLE: size
+  AVAILABLE: CalcTextWidth
+  AVAILABLE: MatrixToEulers
+  AVAILABLE: ShowConsole
+  AVAILABLE: ClearConsole
+
+[INPUT INFORMATION]
+  AVAILABLE: GetMouse
+  AVAILABLE: GetKey
+  AVAILABLE: GetKeys
+  AVAILABLE: GetLocked
+  MISSING:   GetPing
+  AVAILABLE: isLeftClick
+  AVAILABLE: isRightClick
+  AVAILABLE: isLeftClickHeld
+  AVAILABLE: isRightClickHeld
+
+[DRAWING - INVENTORY ONLY]
+  AVAILABLE: DrawLine
+  AVAILABLE: DrawString
+  AVAILABLE: DrawCircle
+  AVAILABLE: DrawBox
+  AVAILABLE: DrawFilledBox
+  AVAILABLE: Box3d
+
+[ACTIONS - NOT EXECUTED]
+  AVAILABLE: Teleport
+  AVAILABLE: MouseMove
+  AVAILABLE: Mouse1Click
+  AVAILABLE: Mouse2Click
+  AVAILABLE: FirstPersonAim
+  AVAILABLE: ThirdPersonAim
+  AVAILABLE: SetAimbotValue
+
+[OTHER - NOT EXECUTED]
+  AVAILABLE: Get
+  AVAILABLE: GetAimbotValue
+========================================
+ DX9 DIAGNOSTIC API INITIALISED
+========================================
+Helper API: _G.DX9Diag
+Safe calls: DX9Diag.Call(name, ...)
+Position: DX9Diag.ReadPosition(instance)
+========================================
+
+[OBJECT DISCOVERY]
+  AVAILABLE: GetDatamodel
+  AVAILABLE: GetName
+  AVAILABLE: GetType
+  AVAILABLE: GetChildren
+  AVAILABLE: GetParent
+  AVAILABLE: FindFirstChild
+  AVAILABLE: FindFirstChildOfClass
+  AVAILABLE: FindFirstDescendant
+
+[OBJECT INFORMATION]
+  AVAILABLE: GetPosition
+  AVAILABLE: GetCFrame
+  AVAILABLE: GetAllParts
+  AVAILABLE: GetVelocity
+  AVAILABLE: GetMaterial
+  AVAILABLE: GetAdornee
+  AVAILABLE: GetImageLabelPosition
+  AVAILABLE: GetTarget
+
+[PLAYER INFORMATION]
+  AVAILABLE: GetCharacter
+  AVAILABLE: GetTeam
+  AVAILABLE: GetTeamColour
+  AVAILABLE: GetHealth
+  AVAILABLE: GetMaxHealth
+  AVAILABLE: get_player
+  AVAILABLE: get_info
+  AVAILABLE: get_localplayer
+
+[VALUE INFORMATION]
+  AVAILABLE: GetNumValue
+  AVAILABLE: GetIntValue
+  AVAILABLE: GetStringValue
+  AVAILABLE: GetBoolValue
+
+[SCREEN AND GENERAL]
+  AVAILABLE: WorldToScreen
+  AVAILABLE: size
+  AVAILABLE: CalcTextWidth
+  AVAILABLE: MatrixToEulers
+  AVAILABLE: ShowConsole
+  AVAILABLE: ClearConsole
+
+[INPUT INFORMATION]
+  AVAILABLE: GetMouse
+  AVAILABLE: GetKey
+  AVAILABLE: GetKeys
+  AVAILABLE: GetLocked
+  MISSING:   GetPing
+  AVAILABLE: isLeftClick
+  AVAILABLE: isRightClick
+  AVAILABLE: isLeftClickHeld
+  AVAILABLE: isRightClickHeld
+
+[DRAWING - INVENTORY ONLY]
+  AVAILABLE: DrawLine
+  AVAILABLE: DrawString
+  AVAILABLE: DrawCircle
+  AVAILABLE: DrawBox
+  AVAILABLE: DrawFilledBox
+  AVAILABLE: Box3d
+
+[ACTIONS - NOT EXECUTED]
+  AVAILABLE: Teleport
+  AVAILABLE: MouseMove
+  AVAILABLE: Mouse1Click
+  AVAILABLE: Mouse2Click
+  AVAILABLE: FirstPersonAim
+  AVAILABLE: ThirdPersonAim
+  AVAILABLE: SetAimbotValue
+
+[OTHER - NOT EXECUTED]
+  AVAILABLE: Get
+  AVAILABLE: GetAimbotValue
+[DX9DIAG] Scanned 720 objects...
+========================================
+ DX9 DIAGNOSTIC API INITIALISED
+========================================
+Helper API: _G.DX9Diag
+Safe calls: DX9Diag.Call(name, ...)
+Position: DX9Diag.ReadPosition(instance)
+========================================
+
+[OBJECT DISCOVERY]
+  AVAILABLE: GetDatamodel
+  AVAILABLE: GetName
+  AVAILABLE: GetType
+  AVAILABLE: GetChildren
+  AVAILABLE: GetParent
+  AVAILABLE: FindFirstChild
+  AVAILABLE: FindFirstChildOfClass
+  AVAILABLE: FindFirstDescendant
+
+[OBJECT INFORMATION]
+  AVAILABLE: GetPosition
+  AVAILABLE: GetCFrame
+  AVAILABLE: GetAllParts
+  AVAILABLE: GetVelocity
+  AVAILABLE: GetMaterial
+  AVAILABLE: GetAdornee
+  AVAILABLE: GetImageLabelPosition
+  AVAILABLE: GetTarget
+
+[PLAYER INFORMATION]
+  AVAILABLE: GetCharacter
+  AVAILABLE: GetTeam
+  AVAILABLE: GetTeamColour
+  AVAILABLE: GetHealth
+  AVAILABLE: GetMaxHealth
+  AVAILABLE: get_player
+  AVAILABLE: get_info
+  AVAILABLE: get_localplayer
+
+[VALUE INFORMATION]
+  AVAILABLE: GetNumValue
+  AVAILABLE: GetIntValue
+  AVAILABLE: GetStringValue
+  AVAILABLE: GetBoolValue
+
+[SCREEN AND GENERAL]
+  AVAILABLE: WorldToScreen
+  AVAILABLE: size
+  AVAILABLE: CalcTextWidth
+  AVAILABLE: MatrixToEulers
+  AVAILABLE: ShowConsole
+  AVAILABLE: ClearConsole
+
+[INPUT INFORMATION]
+  AVAILABLE: GetMouse
+  AVAILABLE: GetKey
+  AVAILABLE: GetKeys
+  AVAILABLE: GetLocked
+  MISSING:   GetPing
+  AVAILABLE: isLeftClick
+  AVAILABLE: isRightClick
+  AVAILABLE: isLeftClickHeld
+  AVAILABLE: isRightClickHeld
+
+[DRAWING - INVENTORY ONLY]
+  AVAILABLE: DrawLine
+  AVAILABLE: DrawString
+  AVAILABLE: DrawCircle
+  AVAILABLE: DrawBox
+  AVAILABLE: DrawFilledBox
+  AVAILABLE: Box3d
+
+[ACTIONS - NOT EXECUTED]
+  AVAILABLE: Teleport
+  AVAILABLE: MouseMove
+  AVAILABLE: Mouse1Click
+  AVAILABLE: Mouse2Click
+  AVAILABLE: FirstPersonAim
+  AVAILABLE: ThirdPersonAim
+  AVAILABLE: SetAimbotValue
+
+[OTHER - NOT EXECUTED]
+  AVAILABLE: Get
+  AVAILABLE: GetAimbotValue
+========================================
+ DX9 DIAGNOSTIC API INITIALISED
+========================================
+Helper API: _G.DX9Diag
+Safe calls: DX9Diag.Call(name, ...)
+Position: DX9Diag.ReadPosition(instance)
+========================================
+
+[OBJECT DISCOVERY]
+  AVAILABLE: GetDatamodel
+  AVAILABLE: GetName
+  AVAILABLE: GetType
+  AVAILABLE: GetChildren
+  AVAILABLE: GetParent
+  AVAILABLE: FindFirstChild
+  AVAILABLE: FindFirstChildOfClass
+  AVAILABLE: FindFirstDescendant
+
+[OBJECT INFORMATION]
+  AVAILABLE: GetPosition
+  AVAILABLE: GetCFrame
+  AVAILABLE: GetAllParts
+  AVAILABLE: GetVelocity
+  AVAILABLE: GetMaterial
+  AVAILABLE: GetAdornee
+  AVAILABLE: GetImageLabelPosition
+  AVAILABLE: GetTarget
+
+[PLAYER INFORMATION]
+  AVAILABLE: GetCharacter
+  AVAILABLE: GetTeam
+  AVAILABLE: GetTeamColour
+  AVAILABLE: GetHealth
+  AVAILABLE: GetMaxHealth
+  AVAILABLE: get_player
+  AVAILABLE: get_info
+  AVAILABLE: get_localplayer
+
+[VALUE INFORMATION]
+  AVAILABLE: GetNumValue
+  AVAILABLE: GetIntValue
+  AVAILABLE: GetStringValue
+  AVAILABLE: GetBoolValue
+
+[SCREEN AND GENERAL]
+  AVAILABLE: WorldToScreen
+  AVAILABLE: size
+  AVAILABLE: CalcTextWidth
+  AVAILABLE: MatrixToEulers
+  AVAILABLE: ShowConsole
+  AVAILABLE: ClearConsole
+
+[INPUT INFORMATION]
+  AVAILABLE: GetMouse
+  AVAILABLE: GetKey
+  AVAILABLE: GetKeys
+  AVAILABLE: GetLocked
+  MISSING:   GetPing
+  AVAILABLE: isLeftClick
+  AVAILABLE: isRightClick
+  AVAILABLE: isLeftClickHeld
+  AVAILABLE: isRightClickHeld
+
+[DRAWING - INVENTORY ONLY]
+  AVAILABLE: DrawLine
+  AVAILABLE: DrawString
+  AVAILABLE: DrawCircle
+  AVAILABLE: DrawBox
+  AVAILABLE: DrawFilledBox
+  AVAILABLE: Box3d
+
+[ACTIONS - NOT EXECUTED]
+  AVAILABLE: Teleport
+  AVAILABLE: MouseMove
+  AVAILABLE: Mouse1Click
+  AVAILABLE: Mouse2Click
+  AVAILABLE: FirstPersonAim
+  AVAILABLE: ThirdPersonAim
+  AVAILABLE: SetAimbotValue
+
+[OTHER - NOT EXECUTED]
+  AVAILABLE: Get
+  AVAILABLE: GetAimbotValue
+========================================
+ DX9 DIAGNOSTIC API INITIALISED
+========================================
+Helper API: _G.DX9Diag
+Safe calls: DX9Diag.Call(name, ...)
+Position: DX9Diag.ReadPosition(instance)
+========================================
+
+[OBJECT DISCOVERY]
+  AVAILABLE: GetDatamodel
+  AVAILABLE: GetName
+  AVAILABLE: GetType
+  AVAILABLE: GetChildren
+  AVAILABLE: GetParent
+  AVAILABLE: FindFirstChild
+  AVAILABLE: FindFirstChildOfClass
+  AVAILABLE: FindFirstDescendant
+
+[OBJECT INFORMATION]
+  AVAILABLE: GetPosition
+  AVAILABLE: GetCFrame
+  AVAILABLE: GetAllParts
+  AVAILABLE: GetVelocity
+  AVAILABLE: GetMaterial
+  AVAILABLE: GetAdornee
+  AVAILABLE: GetImageLabelPosition
+  AVAILABLE: GetTarget
+
+[PLAYER INFORMATION]
+  AVAILABLE: GetCharacter
+  AVAILABLE: GetTeam
+  AVAILABLE: GetTeamColour
+  AVAILABLE: GetHealth
+  AVAILABLE: GetMaxHealth
+  AVAILABLE: get_player
+  AVAILABLE: get_info
+  AVAILABLE: get_localplayer
+
+[VALUE INFORMATION]
+  AVAILABLE: GetNumValue
+  AVAILABLE: GetIntValue
+  AVAILABLE: GetStringValue
+  AVAILABLE: GetBoolValue
+
+[SCREEN AND GENERAL]
+  AVAILABLE: WorldToScreen
+  AVAILABLE: size
+  AVAILABLE: CalcTextWidth
+  AVAILABLE: MatrixToEulers
+  AVAILABLE: ShowConsole
+  AVAILABLE: ClearConsole
+
+[INPUT INFORMATION]
+  AVAILABLE: GetMouse
+  AVAILABLE: GetKey
+  AVAILABLE: GetKeys
+  AVAILABLE: GetLocked
+  MISSING:   GetPing
+  AVAILABLE: isLeftClick
+  AVAILABLE: isRightClick
+  AVAILABLE: isLeftClickHeld
+  AVAILABLE: isRightClickHeld
+
+[DRAWING - INVENTORY ONLY]
+  AVAILABLE: DrawLine
+  AVAILABLE: DrawString
+  AVAILABLE: DrawCircle
+  AVAILABLE: DrawBox
+  AVAILABLE: DrawFilledBox
+  AVAILABLE: Box3d
+
+[ACTIONS - NOT EXECUTED]
+  AVAILABLE: Teleport
+  AVAILABLE: MouseMove
+  AVAILABLE: Mouse1Click
+  AVAILABLE: Mouse2Click
+  AVAILABLE: FirstPersonAim
+  AVAILABLE: ThirdPersonAim
+  AVAILABLE: SetAimbotValue
+
+[OTHER - NOT EXECUTED]
+  AVAILABLE: Get
+  AVAILABLE: GetAimbotValue
+========================================
+ DX9 DIAGNOSTIC API INITIALISED
+========================================
+Helper API: _G.DX9Diag
+Safe calls: DX9Diag.Call(name, ...)
+Position: DX9Diag.ReadPosition(instance)
+========================================
+
+[OBJECT DISCOVERY]
+  AVAILABLE: GetDatamodel
+  AVAILABLE: GetName
+  AVAILABLE: GetType
+  AVAILABLE: GetChildren
+  AVAILABLE: GetParent
+  AVAILABLE: FindFirstChild
+  AVAILABLE: FindFirstChildOfClass
+  AVAILABLE: FindFirstDescendant
+
+[OBJECT INFORMATION]
+  AVAILABLE: GetPosition
+  AVAILABLE: GetCFrame
+  AVAILABLE: GetAllParts
+  AVAILABLE: GetVelocity
+  AVAILABLE: GetMaterial
+  AVAILABLE: GetAdornee
+  AVAILABLE: GetImageLabelPosition
+  AVAILABLE: GetTarget
+
+[PLAYER INFORMATION]
+  AVAILABLE: GetCharacter
+  AVAILABLE: GetTeam
+  AVAILABLE: GetTeamColour
+  AVAILABLE: GetHealth
+  AVAILABLE: GetMaxHealth
+  AVAILABLE: get_player
+  AVAILABLE: get_info
+  AVAILABLE: get_localplayer
+
+[VALUE INFORMATION]
+  AVAILABLE: GetNumValue
+  AVAILABLE: GetIntValue
+  AVAILABLE: GetStringValue
+  AVAILABLE: GetBoolValue
+
+[SCREEN AND GENERAL]
+  AVAILABLE: WorldToScreen
+  AVAILABLE: size
+  AVAILABLE: CalcTextWidth
+  AVAILABLE: MatrixToEulers
+  AVAILABLE: ShowConsole
+  AVAILABLE: ClearConsole
+
+[INPUT INFORMATION]
+  AVAILABLE: GetMouse
+  AVAILABLE: GetKey
+  AVAILABLE: GetKeys
+  AVAILABLE: GetLocked
+  MISSING:   GetPing
+  AVAILABLE: isLeftClick
+  AVAILABLE: isRightClick
+  AVAILABLE: isLeftClickHeld
+  AVAILABLE: isRightClickHeld
+
+[DRAWING - INVENTORY ONLY]
+  AVAILABLE: DrawLine
+  AVAILABLE: DrawString
+  AVAILABLE: DrawCircle
+  AVAILABLE: DrawBox
+  AVAILABLE: DrawFilledBox
+  AVAILABLE: Box3d
+
+[ACTIONS - NOT EXECUTED]
+  AVAILABLE: Teleport
+  AVAILABLE: MouseMove
+  AVAILABLE: Mouse1Click
+  AVAILABLE: Mouse2Click
+  AVAILABLE: FirstPersonAim
+  AVAILABLE: ThirdPersonAim
+  AVAILABLE: SetAimbotValue
+
+[OTHER - NOT EXECUTED]
+  AVAILABLE: Get
+  AVAILABLE: GetAimbotValue
+[DX9DIAG] Scanned 1440 objects...
+========================================
+ DX9 DIAGNOSTIC API INITIALISED
+========================================
+Helper API: _G.DX9Diag
+Safe calls: DX9Diag.Call(name, ...)
+Position: DX9Diag.ReadPosition(instance)
+========================================
+
+[OBJECT DISCOVERY]
+  AVAILABLE: GetDatamodel
+  AVAILABLE: GetName
+  AVAILABLE: GetType
+  AVAILABLE: GetChildren
+  AVAILABLE: GetParent
+  AVAILABLE: FindFirstChild
+  AVAILABLE: FindFirstChildOfClass
+  AVAILABLE: FindFirstDescendant
+
+[OBJECT INFORMATION]
+  AVAILABLE: GetPosition
+  AVAILABLE: GetCFrame
+  AVAILABLE: GetAllParts
+  AVAILABLE: GetVelocity
+  AVAILABLE: GetMaterial
+  AVAILABLE: GetAdornee
+  AVAILABLE: GetImageLabelPosition
+  AVAILABLE: GetTarget
+
+[PLAYER INFORMATION]
+  AVAILABLE: GetCharacter
+  AVAILABLE: GetTeam
+  AVAILABLE: GetTeamColour
+  AVAILABLE: GetHealth
+  AVAILABLE: GetMaxHealth
+  AVAILABLE: get_player
+  AVAILABLE: get_info
+  AVAILABLE: get_localplayer
+
+[VALUE INFORMATION]
+  AVAILABLE: GetNumValue
+  AVAILABLE: GetIntValue
+  AVAILABLE: GetStringValue
+  AVAILABLE: GetBoolValue
+
+[SCREEN AND GENERAL]
+  AVAILABLE: WorldToScreen
+  AVAILABLE: size
+  AVAILABLE: CalcTextWidth
+  AVAILABLE: MatrixToEulers
+  AVAILABLE: ShowConsole
+  AVAILABLE: ClearConsole
+
+[INPUT INFORMATION]
+  AVAILABLE: GetMouse
+  AVAILABLE: GetKey
+  AVAILABLE: GetKeys
+  AVAILABLE: GetLocked
+  MISSING:   GetPing
+  AVAILABLE: isLeftClick
+  AVAILABLE: isRightClick
+  AVAILABLE: isLeftClickHeld
+  AVAILABLE: isRightClickHeld
+
+[DRAWING - INVENTORY ONLY]
+  AVAILABLE: DrawLine
+  AVAILABLE: DrawString
+  AVAILABLE: DrawCircle
+  AVAILABLE: DrawBox
+  AVAILABLE: DrawFilledBox
+  AVAILABLE: Box3d
+
+[ACTIONS - NOT EXECUTED]
+  AVAILABLE: Teleport
+  AVAILABLE: MouseMove
+  AVAILABLE: Mouse1Click
+  AVAILABLE: Mouse2Click
+  AVAILABLE: FirstPersonAim
+  AVAILABLE: ThirdPersonAim
+  AVAILABLE: SetAimbotValue
+
+[OTHER - NOT EXECUTED]
+  AVAILABLE: Get
+  AVAILABLE: GetAimbotValue
+========================================
+ DX9 DIAGNOSTIC API INITIALISED
+========================================
+Helper API: _G.DX9Diag
+Safe calls: DX9Diag.Call(name, ...)
+Position: DX9Diag.ReadPosition(instance)
+========================================
+
+[OBJECT DISCOVERY]
+  AVAILABLE: GetDatamodel
+  AVAILABLE: GetName
+  AVAILABLE: GetType
+  AVAILABLE: GetChildren
+  AVAILABLE: GetParent
+  AVAILABLE: FindFirstChild
+  AVAILABLE: FindFirstChildOfClass
+  AVAILABLE: FindFirstDescendant
+
+[OBJECT INFORMATION]
+  AVAILABLE: GetPosition
+  AVAILABLE: GetCFrame
+  AVAILABLE: GetAllParts
+  AVAILABLE: GetVelocity
+  AVAILABLE: GetMaterial
+  AVAILABLE: GetAdornee
+  AVAILABLE: GetImageLabelPosition
+  AVAILABLE: GetTarget
+
+[PLAYER INFORMATION]
+  AVAILABLE: GetCharacter
+  AVAILABLE: GetTeam
+  AVAILABLE: GetTeamColour
+  AVAILABLE: GetHealth
+  AVAILABLE: GetMaxHealth
+  AVAILABLE: get_player
+  AVAILABLE: get_info
+  AVAILABLE: get_localplayer
+
+[VALUE INFORMATION]
+  AVAILABLE: GetNumValue
+  AVAILABLE: GetIntValue
+  AVAILABLE: GetStringValue
+  AVAILABLE: GetBoolValue
+
+[SCREEN AND GENERAL]
+  AVAILABLE: WorldToScreen
+  AVAILABLE: size
+  AVAILABLE: CalcTextWidth
+  AVAILABLE: MatrixToEulers
+  AVAILABLE: ShowConsole
+  AVAILABLE: ClearConsole
+
+[INPUT INFORMATION]
+  AVAILABLE: GetMouse
+  AVAILABLE: GetKey
+  AVAILABLE: GetKeys
+  AVAILABLE: GetLocked
+  MISSING:   GetPing
+  AVAILABLE: isLeftClick
+  AVAILABLE: isRightClick
+  AVAILABLE: isLeftClickHeld
+  AVAILABLE: isRightClickHeld
+
+[DRAWING - INVENTORY ONLY]
+  AVAILABLE: DrawLine
+  AVAILABLE: DrawString
+  AVAILABLE: DrawCircle
+  AVAILABLE: DrawBox
+  AVAILABLE: DrawFilledBox
+  AVAILABLE: Box3d
+
+[ACTIONS - NOT EXECUTED]
+  AVAILABLE: Teleport
+  AVAILABLE: MouseMove
+  AVAILABLE: Mouse1Click
+  AVAILABLE: Mouse2Click
+  AVAILABLE: FirstPersonAim
+  AVAILABLE: ThirdPersonAim
+  AVAILABLE: SetAimbotValue
+
+[OTHER - NOT EXECUTED]
+  AVAILABLE: Get
+  AVAILABLE: GetAimbotValue
+========================================
+ DX9 DIAGNOSTIC API INITIALISED
+========================================
+Helper API: _G.DX9Diag
+Safe calls: DX9Diag.Call(name, ...)
+Position: DX9Diag.ReadPosition(instance)
+========================================
+
+[OBJECT DISCOVERY]
+  AVAILABLE: GetDatamodel
+  AVAILABLE: GetName
+  AVAILABLE: GetType
+  AVAILABLE: GetChildren
+  AVAILABLE: GetParent
+  AVAILABLE: FindFirstChild
+  AVAILABLE: FindFirstChildOfClass
+  AVAILABLE: FindFirstDescendant
+
+[OBJECT INFORMATION]
+  AVAILABLE: GetPosition
+  AVAILABLE: GetCFrame
+  AVAILABLE: GetAllParts
+  AVAILABLE: GetVelocity
+  AVAILABLE: GetMaterial
+  AVAILABLE: GetAdornee
+  AVAILABLE: GetImageLabelPosition
+  AVAILABLE: GetTarget
+
+[PLAYER INFORMATION]
+  AVAILABLE: GetCharacter
+  AVAILABLE: GetTeam
+  AVAILABLE: GetTeamColour
+  AVAILABLE: GetHealth
+  AVAILABLE: GetMaxHealth
+  AVAILABLE: get_player
+  AVAILABLE: get_info
+  AVAILABLE: get_localplayer
+
+[VALUE INFORMATION]
+  AVAILABLE: GetNumValue
+  AVAILABLE: GetIntValue
+  AVAILABLE: GetStringValue
+  AVAILABLE: GetBoolValue
+
+[SCREEN AND GENERAL]
+  AVAILABLE: WorldToScreen
+  AVAILABLE: size
+  AVAILABLE: CalcTextWidth
+  AVAILABLE: MatrixToEulers
+  AVAILABLE: ShowConsole
+  AVAILABLE: ClearConsole
+
+[INPUT INFORMATION]
+  AVAILABLE: GetMouse
+  AVAILABLE: GetKey
+  AVAILABLE: GetKeys
+  AVAILABLE: GetLocked
+  MISSING:   GetPing
+  AVAILABLE: isLeftClick
+  AVAILABLE: isRightClick
+  AVAILABLE: isLeftClickHeld
+  AVAILABLE: isRightClickHeld
+
+[DRAWING - INVENTORY ONLY]
+  AVAILABLE: DrawLine
+  AVAILABLE: DrawString
+  AVAILABLE: DrawCircle
+  AVAILABLE: DrawBox
+  AVAILABLE: DrawFilledBox
+  AVAILABLE: Box3d
+
+[ACTIONS - NOT EXECUTED]
+  AVAILABLE: Teleport
+  AVAILABLE: MouseMove
+  AVAILABLE: Mouse1Click
+  AVAILABLE: Mouse2Click
+  AVAILABLE: FirstPersonAim
+  AVAILABLE: ThirdPersonAim
+  AVAILABLE: SetAimbotValue
+
+[OTHER - NOT EXECUTED]
+  AVAILABLE: Get
+  AVAILABLE: GetAimbotValue
+========================================
+ DX9 DIAGNOSTIC API INITIALISED
+========================================
+Helper API: _G.DX9Diag
+Safe calls: DX9Diag.Call(name, ...)
+Position: DX9Diag.ReadPosition(instance)
+========================================
+
+[OBJECT DISCOVERY]
+  AVAILABLE: GetDatamodel
+  AVAILABLE: GetName
+  AVAILABLE: GetType
+  AVAILABLE: GetChildren
+  AVAILABLE: GetParent
+  AVAILABLE: FindFirstChild
+  AVAILABLE: FindFirstChildOfClass
+  AVAILABLE: FindFirstDescendant
+
+[OBJECT INFORMATION]
+  AVAILABLE: GetPosition
+  AVAILABLE: GetCFrame
+  AVAILABLE: GetAllParts
+  AVAILABLE: GetVelocity
+  AVAILABLE: GetMaterial
+  AVAILABLE: GetAdornee
+  AVAILABLE: GetImageLabelPosition
+  AVAILABLE: GetTarget
+
+[PLAYER INFORMATION]
+  AVAILABLE: GetCharacter
+  AVAILABLE: GetTeam
+  AVAILABLE: GetTeamColour
+  AVAILABLE: GetHealth
+  AVAILABLE: GetMaxHealth
+  AVAILABLE: get_player
+  AVAILABLE: get_info
+  AVAILABLE: get_localplayer
+
+[VALUE INFORMATION]
+  AVAILABLE: GetNumValue
+  AVAILABLE: GetIntValue
+  AVAILABLE: GetStringValue
+  AVAILABLE: GetBoolValue
+
+[SCREEN AND GENERAL]
+  AVAILABLE: WorldToScreen
+  AVAILABLE: size
+  AVAILABLE: CalcTextWidth
+  AVAILABLE: MatrixToEulers
+  AVAILABLE: ShowConsole
+  AVAILABLE: ClearConsole
+
+[INPUT INFORMATION]
+  AVAILABLE: GetMouse
+  AVAILABLE: GetKey
+  AVAILABLE: GetKeys
+  AVAILABLE: GetLocked
+  MISSING:   GetPing
+  AVAILABLE: isLeftClick
+  AVAILABLE: isRightClick
+  AVAILABLE: isLeftClickHeld
+  AVAILABLE: isRightClickHeld
+
+[DRAWING - INVENTORY ONLY]
+  AVAILABLE: DrawLine
+  AVAILABLE: DrawString
+  AVAILABLE: DrawCircle
+  AVAILABLE: DrawBox
+  AVAILABLE: DrawFilledBox
+  AVAILABLE: Box3d
+
+[ACTIONS - NOT EXECUTED]
+  AVAILABLE: Teleport
+  AVAILABLE: MouseMove
+  AVAILABLE: Mouse1Click
+  AVAILABLE: Mouse2Click
+  AVAILABLE: FirstPersonAim
+  AVAILABLE: ThirdPersonAim
+  AVAILABLE: SetAimbotValue
+
+[OTHER - NOT EXECUTED]
+  AVAILABLE: Get
+  AVAILABLE: GetAimbotValue
+[DX9DIAG] Scanned 2160 objects...
+========================================
+ DX9 DIAGNOSTIC API INITIALISED
+========================================
+Helper API: _G.DX9Diag
+Safe calls: DX9Diag.Call(name, ...)
+Position: DX9Diag.ReadPosition(instance)
+========================================
+
+[OBJECT DISCOVERY]
+  AVAILABLE: GetDatamodel
+  AVAILABLE: GetName
+  AVAILABLE: GetType
+  AVAILABLE: GetChildren
+  AVAILABLE: GetParent
+  AVAILABLE: FindFirstChild
+  AVAILABLE: FindFirstChildOfClass
+  AVAILABLE: FindFirstDescendant
+
+[OBJECT INFORMATION]
+  AVAILABLE: GetPosition
+  AVAILABLE: GetCFrame
+  AVAILABLE: GetAllParts
+  AVAILABLE: GetVelocity
+  AVAILABLE: GetMaterial
+  AVAILABLE: GetAdornee
+  AVAILABLE: GetImageLabelPosition
+  AVAILABLE: GetTarget
+
+[PLAYER INFORMATION]
+  AVAILABLE: GetCharacter
+  AVAILABLE: GetTeam
+  AVAILABLE: GetTeamColour
+  AVAILABLE: GetHealth
+  AVAILABLE: GetMaxHealth
+  AVAILABLE: get_player
+  AVAILABLE: get_info
+  AVAILABLE: get_localplayer
+
+[VALUE INFORMATION]
+  AVAILABLE: GetNumValue
+  AVAILABLE: GetIntValue
+  AVAILABLE: GetStringValue
+  AVAILABLE: GetBoolValue
+
+[SCREEN AND GENERAL]
+  AVAILABLE: WorldToScreen
+  AVAILABLE: size
+  AVAILABLE: CalcTextWidth
+  AVAILABLE: MatrixToEulers
+  AVAILABLE: ShowConsole
+  AVAILABLE: ClearConsole
+
+[INPUT INFORMATION]
+  AVAILABLE: GetMouse
+  AVAILABLE: GetKey
+  AVAILABLE: GetKeys
+  AVAILABLE: GetLocked
+  MISSING:   GetPing
+  AVAILABLE: isLeftClick
+  AVAILABLE: isRightClick
+  AVAILABLE: isLeftClickHeld
+  AVAILABLE: isRightClickHeld
+
+[DRAWING - INVENTORY ONLY]
+  AVAILABLE: DrawLine
+  AVAILABLE: DrawString
+  AVAILABLE: DrawCircle
+  AVAILABLE: DrawBox
+  AVAILABLE: DrawFilledBox
+  AVAILABLE: Box3d
+
+[ACTIONS - NOT EXECUTED]
+  AVAILABLE: Teleport
+  AVAILABLE: MouseMove
+  AVAILABLE: Mouse1Click
+  AVAILABLE: Mouse2Click
+  AVAILABLE: FirstPersonAim
+  AVAILABLE: ThirdPersonAim
+  AVAILABLE: SetAimbotValue
+
+[OTHER - NOT EXECUTED]
+  AVAILABLE: Get
+  AVAILABLE: GetAimbotValue
+========================================
+ DX9 DIAGNOSTIC API INITIALISED
+========================================
+Helper API: _G.DX9Diag
+Safe calls: DX9Diag.Call(name, ...)
+Position: DX9Diag.ReadPosition(instance)
+========================================
+
+[OBJECT DISCOVERY]
+  AVAILABLE: GetDatamodel
+  AVAILABLE: GetName
+  AVAILABLE: GetType
+  AVAILABLE: GetChildren
+  AVAILABLE: GetParent
+  AVAILABLE: FindFirstChild
+  AVAILABLE: FindFirstChildOfClass
+  AVAILABLE: FindFirstDescendant
+
+[OBJECT INFORMATION]
+  AVAILABLE: GetPosition
+  AVAILABLE: GetCFrame
+  AVAILABLE: GetAllParts
+  AVAILABLE: GetVelocity
+  AVAILABLE: GetMaterial
+  AVAILABLE: GetAdornee
+  AVAILABLE: GetImageLabelPosition
+  AVAILABLE: GetTarget
+
+[PLAYER INFORMATION]
+  AVAILABLE: GetCharacter
+  AVAILABLE: GetTeam
+  AVAILABLE: GetTeamColour
+  AVAILABLE: GetHealth
+  AVAILABLE: GetMaxHealth
+  AVAILABLE: get_player
+  AVAILABLE: get_info
+  AVAILABLE: get_localplayer
+
+[VALUE INFORMATION]
+  AVAILABLE: GetNumValue
+  AVAILABLE: GetIntValue
+  AVAILABLE: GetStringValue
+  AVAILABLE: GetBoolValue
+
+[SCREEN AND GENERAL]
+  AVAILABLE: WorldToScreen
+  AVAILABLE: size
+  AVAILABLE: CalcTextWidth
+  AVAILABLE: MatrixToEulers
+  AVAILABLE: ShowConsole
+  AVAILABLE: ClearConsole
+
+[INPUT INFORMATION]
+  AVAILABLE: GetMouse
+  AVAILABLE: GetKey
+  AVAILABLE: GetKeys
+  AVAILABLE: GetLocked
+  MISSING:   GetPing
+  AVAILABLE: isLeftClick
+  AVAILABLE: isRightClick
+  AVAILABLE: isLeftClickHeld
+  AVAILABLE: isRightClickHeld
+
+[DRAWING - INVENTORY ONLY]
+  AVAILABLE: DrawLine
+  AVAILABLE: DrawString
+  AVAILABLE: DrawCircle
+  AVAILABLE: DrawBox
+  AVAILABLE: DrawFilledBox
+  AVAILABLE: Box3d
+
+[ACTIONS - NOT EXECUTED]
+  AVAILABLE: Teleport
+  AVAILABLE: MouseMove
+  AVAILABLE: Mouse1Click
+  AVAILABLE: Mouse2Click
+  AVAILABLE: FirstPersonAim
+  AVAILABLE: ThirdPersonAim
+  AVAILABLE: SetAimbotValue
+
+[OTHER - NOT EXECUTED]
+  AVAILABLE: Get
+  AVAILABLE: GetAimbotValue
+========================================
+ DX9 DIAGNOSTIC API INITIALISED
+========================================
+Helper API: _G.DX9Diag
+Safe calls: DX9Diag.Call(name, ...)
+Position: DX9Diag.ReadPosition(instance)
+========================================
+
+[OBJECT DISCOVERY]
+  AVAILABLE: GetDatamodel
+  AVAILABLE: GetName
+  AVAILABLE: GetType
+  AVAILABLE: GetChildren
+  AVAILABLE: GetParent
+  AVAILABLE: FindFirstChild
+  AVAILABLE: FindFirstChildOfClass
+  AVAILABLE: FindFirstDescendant
+
+[OBJECT INFORMATION]
+  AVAILABLE: GetPosition
+  AVAILABLE: GetCFrame
+  AVAILABLE: GetAllParts
+  AVAILABLE: GetVelocity
+  AVAILABLE: GetMaterial
+  AVAILABLE: GetAdornee
+  AVAILABLE: GetImageLabelPosition
+  AVAILABLE: GetTarget
+
+[PLAYER INFORMATION]
+  AVAILABLE: GetCharacter
+  AVAILABLE: GetTeam
+  AVAILABLE: GetTeamColour
+  AVAILABLE: GetHealth
+  AVAILABLE: GetMaxHealth
+  AVAILABLE: get_player
+  AVAILABLE: get_info
+  AVAILABLE: get_localplayer
+
+[VALUE INFORMATION]
+  AVAILABLE: GetNumValue
+  AVAILABLE: GetIntValue
+  AVAILABLE: GetStringValue
+  AVAILABLE: GetBoolValue
+
+[SCREEN AND GENERAL]
+  AVAILABLE: WorldToScreen
+  AVAILABLE: size
+  AVAILABLE: CalcTextWidth
+  AVAILABLE: MatrixToEulers
+  AVAILABLE: ShowConsole
+  AVAILABLE: ClearConsole
+
+[INPUT INFORMATION]
+  AVAILABLE: GetMouse
+  AVAILABLE: GetKey
+  AVAILABLE: GetKeys
+  AVAILABLE: GetLocked
+  MISSING:   GetPing
+  AVAILABLE: isLeftClick
+  AVAILABLE: isRightClick
+  AVAILABLE: isLeftClickHeld
+  AVAILABLE: isRightClickHeld
+
+[DRAWING - INVENTORY ONLY]
+  AVAILABLE: DrawLine
+  AVAILABLE: DrawString
+  AVAILABLE: DrawCircle
+  AVAILABLE: DrawBox
+  AVAILABLE: DrawFilledBox
+  AVAILABLE: Box3d
+
+[ACTIONS - NOT EXECUTED]
+  AVAILABLE: Teleport
+  AVAILABLE: MouseMove
+  AVAILABLE: Mouse1Click
+  AVAILABLE: Mouse2Click
+  AVAILABLE: FirstPersonAim
+  AVAILABLE: ThirdPersonAim
+  AVAILABLE: SetAimbotValue
+
+[OTHER - NOT EXECUTED]
+  AVAILABLE: Get
+  AVAILABLE: GetAimbotValue
+========================================
+ DX9 DIAGNOSTIC API INITIALISED
+========================================
+Helper API: _G.DX9Diag
+Safe calls: DX9Diag.Call(name, ...)
+Position: DX9Diag.ReadPosition(instance)
+========================================
+
+[OBJECT DISCOVERY]
+  AVAILABLE: GetDatamodel
+  AVAILABLE: GetName
+  AVAILABLE: GetType
+  AVAILABLE: GetChildren
+  AVAILABLE: GetParent
+  AVAILABLE: FindFirstChild
+  AVAILABLE: FindFirstChildOfClass
+  AVAILABLE: FindFirstDescendant
+
+[OBJECT INFORMATION]
+  AVAILABLE: GetPosition
+  AVAILABLE: GetCFrame
+  AVAILABLE: GetAllParts
+  AVAILABLE: GetVelocity
+  AVAILABLE: GetMaterial
+  AVAILABLE: GetAdornee
+  AVAILABLE: GetImageLabelPosition
+  AVAILABLE: GetTarget
+
+[PLAYER INFORMATION]
+  AVAILABLE: GetCharacter
+  AVAILABLE: GetTeam
+  AVAILABLE: GetTeamColour
+  AVAILABLE: GetHealth
+  AVAILABLE: GetMaxHealth
+  AVAILABLE: get_player
+  AVAILABLE: get_info
+  AVAILABLE: get_localplayer
+
+[VALUE INFORMATION]
+  AVAILABLE: GetNumValue
+  AVAILABLE: GetIntValue
+  AVAILABLE: GetStringValue
+  AVAILABLE: GetBoolValue
+
+[SCREEN AND GENERAL]
+  AVAILABLE: WorldToScreen
+  AVAILABLE: size
+  AVAILABLE: CalcTextWidth
+  AVAILABLE: MatrixToEulers
+  AVAILABLE: ShowConsole
+  AVAILABLE: ClearConsole
+
+[INPUT INFORMATION]
+  AVAILABLE: GetMouse
+  AVAILABLE: GetKey
+  AVAILABLE: GetKeys
+  AVAILABLE: GetLocked
+  MISSING:   GetPing
+  AVAILABLE: isLeftClick
+  AVAILABLE: isRightClick
+  AVAILABLE: isLeftClickHeld
+  AVAILABLE: isRightClickHeld
+
+[DRAWING - INVENTORY ONLY]
+  AVAILABLE: DrawLine
+  AVAILABLE: DrawString
+  AVAILABLE: DrawCircle
+  AVAILABLE: DrawBox
+  AVAILABLE: DrawFilledBox
+  AVAILABLE: Box3d
+
+[ACTIONS - NOT EXECUTED]
+  AVAILABLE: Teleport
+  AVAILABLE: MouseMove
+  AVAILABLE: Mouse1Click
+  AVAILABLE: Mouse2Click
+  AVAILABLE: FirstPersonAim
+  AVAILABLE: ThirdPersonAim
+  AVAILABLE: SetAimbotValue
+
+[OTHER - NOT EXECUTED]
+  AVAILABLE: Get
+  AVAILABLE: GetAimbotValue
+[DX9DIAG] Scanned 2880 objects...
+========================================
+ DX9 DIAGNOSTIC API INITIALISED
+========================================
+Helper API: _G.DX9Diag
+Safe calls: DX9Diag.Call(name, ...)
+Position: DX9Diag.ReadPosition(instance)
+========================================
+
+[OBJECT DISCOVERY]
+  AVAILABLE: GetDatamodel
+  AVAILABLE: GetName
+  AVAILABLE: GetType
+  AVAILABLE: GetChildren
+  AVAILABLE: GetParent
+  AVAILABLE: FindFirstChild
+  AVAILABLE: FindFirstChildOfClass
+  AVAILABLE: FindFirstDescendant
+
+[OBJECT INFORMATION]
+  AVAILABLE: GetPosition
+  AVAILABLE: GetCFrame
+  AVAILABLE: GetAllParts
+  AVAILABLE: GetVelocity
+  AVAILABLE: GetMaterial
+  AVAILABLE: GetAdornee
+  AVAILABLE: GetImageLabelPosition
+  AVAILABLE: GetTarget
+
+[PLAYER INFORMATION]
+  AVAILABLE: GetCharacter
+  AVAILABLE: GetTeam
+  AVAILABLE: GetTeamColour
+  AVAILABLE: GetHealth
+  AVAILABLE: GetMaxHealth
+  AVAILABLE: get_player
+  AVAILABLE: get_info
+  AVAILABLE: get_localplayer
+
+[VALUE INFORMATION]
+  AVAILABLE: GetNumValue
+  AVAILABLE: GetIntValue
+  AVAILABLE: GetStringValue
+  AVAILABLE: GetBoolValue
+
+[SCREEN AND GENERAL]
+  AVAILABLE: WorldToScreen
+  AVAILABLE: size
+  AVAILABLE: CalcTextWidth
+  AVAILABLE: MatrixToEulers
+  AVAILABLE: ShowConsole
+  AVAILABLE: ClearConsole
+
+[INPUT INFORMATION]
+  AVAILABLE: GetMouse
+  AVAILABLE: GetKey
+  AVAILABLE: GetKeys
+  AVAILABLE: GetLocked
+  MISSING:   GetPing
+  AVAILABLE: isLeftClick
+  AVAILABLE: isRightClick
+  AVAILABLE: isLeftClickHeld
+  AVAILABLE: isRightClickHeld
+
+[DRAWING - INVENTORY ONLY]
+  AVAILABLE: DrawLine
+  AVAILABLE: DrawString
+  AVAILABLE: DrawCircle
+  AVAILABLE: DrawBox
+  AVAILABLE: DrawFilledBox
+  AVAILABLE: Box3d
+
+[ACTIONS - NOT EXECUTED]
+  AVAILABLE: Teleport
+  AVAILABLE: MouseMove
+  AVAILABLE: Mouse1Click
+  AVAILABLE: Mouse2Click
+  AVAILABLE: FirstPersonAim
+  AVAILABLE: ThirdPersonAim
+  AVAILABLE: SetAimbotValue
+
+[OTHER - NOT EXECUTED]
+  AVAILABLE: Get
+  AVAILABLE: GetAimbotValue
+========================================
+ DX9 DIAGNOSTIC API INITIALISED
+========================================
+Helper API: _G.DX9Diag
+Safe calls: DX9Diag.Call(name, ...)
+Position: DX9Diag.ReadPosition(instance)
+========================================
+
+[OBJECT DISCOVERY]
+  AVAILABLE: GetDatamodel
+  AVAILABLE: GetName
+  AVAILABLE: GetType
+  AVAILABLE: GetChildren
+  AVAILABLE: GetParent
+  AVAILABLE: FindFirstChild
+  AVAILABLE: FindFirstChildOfClass
+  AVAILABLE: FindFirstDescendant
+
+[OBJECT INFORMATION]
+  AVAILABLE: GetPosition
+  AVAILABLE: GetCFrame
+  AVAILABLE: GetAllParts
+  AVAILABLE: GetVelocity
+  AVAILABLE: GetMaterial
+  AVAILABLE: GetAdornee
+  AVAILABLE: GetImageLabelPosition
+  AVAILABLE: GetTarget
+
+[PLAYER INFORMATION]
+  AVAILABLE: GetCharacter
+  AVAILABLE: GetTeam
+  AVAILABLE: GetTeamColour
+  AVAILABLE: GetHealth
+  AVAILABLE: GetMaxHealth
+  AVAILABLE: get_player
+  AVAILABLE: get_info
+  AVAILABLE: get_localplayer
+
+[VALUE INFORMATION]
+  AVAILABLE: GetNumValue
+  AVAILABLE: GetIntValue
+  AVAILABLE: GetStringValue
+  AVAILABLE: GetBoolValue
+
+[SCREEN AND GENERAL]
+  AVAILABLE: WorldToScreen
+  AVAILABLE: size
+  AVAILABLE: CalcTextWidth
+  AVAILABLE: MatrixToEulers
+  AVAILABLE: ShowConsole
+  AVAILABLE: ClearConsole
+
+[INPUT INFORMATION]
+  AVAILABLE: GetMouse
+  AVAILABLE: GetKey
+  AVAILABLE: GetKeys
+  AVAILABLE: GetLocked
+  MISSING:   GetPing
+  AVAILABLE: isLeftClick
+  AVAILABLE: isRightClick
+  AVAILABLE: isLeftClickHeld
+  AVAILABLE: isRightClickHeld
+
+[DRAWING - INVENTORY ONLY]
+  AVAILABLE: DrawLine
+  AVAILABLE: DrawString
+  AVAILABLE: DrawCircle
+  AVAILABLE: DrawBox
+  AVAILABLE: DrawFilledBox
+  AVAILABLE: Box3d
+
+[ACTIONS - NOT EXECUTED]
+  AVAILABLE: Teleport
+  AVAILABLE: MouseMove
+  AVAILABLE: Mouse1Click
+  AVAILABLE: Mouse2Click
+  AVAILABLE: FirstPersonAim
+  AVAILABLE: ThirdPersonAim
+  AVAILABLE: SetAimbotValue
+
+[OTHER - NOT EXECUTED]
+  AVAILABLE: Get
+  AVAILABLE: GetAimbotValue
+========================================
+ DX9 DIAGNOSTIC API INITIALISED
+========================================
+Helper API: _G.DX9Diag
+Safe calls: DX9Diag.Call(name, ...)
+Position: DX9Diag.ReadPosition(instance)
+========================================
+
+[OBJECT DISCOVERY]
+  AVAILABLE: GetDatamodel
+  AVAILABLE: GetName
+  AVAILABLE: GetType
+  AVAILABLE: GetChildren
+  AVAILABLE: GetParent
+  AVAILABLE: FindFirstChild
+  AVAILABLE: FindFirstChildOfClass
+  AVAILABLE: FindFirstDescendant
+
+[OBJECT INFORMATION]
+  AVAILABLE: GetPosition
+  AVAILABLE: GetCFrame
+  AVAILABLE: GetAllParts
+  AVAILABLE: GetVelocity
+  AVAILABLE: GetMaterial
+  AVAILABLE: GetAdornee
+  AVAILABLE: GetImageLabelPosition
+  AVAILABLE: GetTarget
+
+[PLAYER INFORMATION]
+  AVAILABLE: GetCharacter
+  AVAILABLE: GetTeam
+  AVAILABLE: GetTeamColour
+  AVAILABLE: GetHealth
+  AVAILABLE: GetMaxHealth
+  AVAILABLE: get_player
+  AVAILABLE: get_info
+  AVAILABLE: get_localplayer
+
+[VALUE INFORMATION]
+  AVAILABLE: GetNumValue
+  AVAILABLE: GetIntValue
+  AVAILABLE: GetStringValue
+  AVAILABLE: GetBoolValue
+
+[SCREEN AND GENERAL]
+  AVAILABLE: WorldToScreen
+  AVAILABLE: size
+  AVAILABLE: CalcTextWidth
+  AVAILABLE: MatrixToEulers
+  AVAILABLE: ShowConsole
+  AVAILABLE: ClearConsole
+
+[INPUT INFORMATION]
+  AVAILABLE: GetMouse
+  AVAILABLE: GetKey
+  AVAILABLE: GetKeys
+  AVAILABLE: GetLocked
+  MISSING:   GetPing
+  AVAILABLE: isLeftClick
+  AVAILABLE: isRightClick
+  AVAILABLE: isLeftClickHeld
+  AVAILABLE: isRightClickHeld
+
+[DRAWING - INVENTORY ONLY]
+  AVAILABLE: DrawLine
+  AVAILABLE: DrawString
+  AVAILABLE: DrawCircle
+  AVAILABLE: DrawBox
+  AVAILABLE: DrawFilledBox
+  AVAILABLE: Box3d
+
+[ACTIONS - NOT EXECUTED]
+  AVAILABLE: Teleport
+  AVAILABLE: MouseMove
+  AVAILABLE: Mouse1Click
+  AVAILABLE: Mouse2Click
+  AVAILABLE: FirstPersonAim
+  AVAILABLE: ThirdPersonAim
+  AVAILABLE: SetAimbotValue
+
+[OTHER - NOT EXECUTED]
+  AVAILABLE: Get
+  AVAILABLE: GetAimbotValue
+========================================
+ DX9 DIAGNOSTIC API INITIALISED
+========================================
+Helper API: _G.DX9Diag
+Safe calls: DX9Diag.Call(name, ...)
+Position: DX9Diag.ReadPosition(instance)
+========================================
+
+[OBJECT DISCOVERY]
+  AVAILABLE: GetDatamodel
+  AVAILABLE: GetName
+  AVAILABLE: GetType
+  AVAILABLE: GetChildren
+  AVAILABLE: GetParent
+  AVAILABLE: FindFirstChild
+  AVAILABLE: FindFirstChildOfClass
+  AVAILABLE: FindFirstDescendant
+
+[OBJECT INFORMATION]
+  AVAILABLE: GetPosition
+  AVAILABLE: GetCFrame
+  AVAILABLE: GetAllParts
+  AVAILABLE: GetVelocity
+  AVAILABLE: GetMaterial
+  AVAILABLE: GetAdornee
+  AVAILABLE: GetImageLabelPosition
+  AVAILABLE: GetTarget
+
+[PLAYER INFORMATION]
+  AVAILABLE: GetCharacter
+  AVAILABLE: GetTeam
+  AVAILABLE: GetTeamColour
+  AVAILABLE: GetHealth
+  AVAILABLE: GetMaxHealth
+  AVAILABLE: get_player
+  AVAILABLE: get_info
+  AVAILABLE: get_localplayer
+
+[VALUE INFORMATION]
+  AVAILABLE: GetNumValue
+  AVAILABLE: GetIntValue
+  AVAILABLE: GetStringValue
+  AVAILABLE: GetBoolValue
+
+[SCREEN AND GENERAL]
+  AVAILABLE: WorldToScreen
+  AVAILABLE: size
+  AVAILABLE: CalcTextWidth
+  AVAILABLE: MatrixToEulers
+  AVAILABLE: ShowConsole
+  AVAILABLE: ClearConsole
+
+[INPUT INFORMATION]
+  AVAILABLE: GetMouse
+  AVAILABLE: GetKey
+  AVAILABLE: GetKeys
+  AVAILABLE: GetLocked
+  MISSING:   GetPing
+  AVAILABLE: isLeftClick
+  AVAILABLE: isRightClick
+  AVAILABLE: isLeftClickHeld
+  AVAILABLE: isRightClickHeld
+
+[DRAWING - INVENTORY ONLY]
+  AVAILABLE: DrawLine
+  AVAILABLE: DrawString
+  AVAILABLE: DrawCircle
+  AVAILABLE: DrawBox
+  AVAILABLE: DrawFilledBox
+  AVAILABLE: Box3d
+
+[ACTIONS - NOT EXECUTED]
+  AVAILABLE: Teleport
+  AVAILABLE: MouseMove
+  AVAILABLE: Mouse1Click
+  AVAILABLE: Mouse2Click
+  AVAILABLE: FirstPersonAim
+  AVAILABLE: ThirdPersonAim
+  AVAILABLE: SetAimbotValue
+
+[OTHER - NOT EXECUTED]
+  AVAILABLE: Get
+  AVAILABLE: GetAimbotValue
+[DX9DIAG] Scanned 3500 objects...
+
+[DX9DIAG] Discovery scan finished.
+Objects inspected: 3500
+[WARNING] Discovery scan reached its node limit.
+
+[DX9DIAG] Object classes discovered:
+  ShirtGraphic
+  Humanoid
+  ForceField
+  Part
+  MeshPart
+  Folder
+  UnionOperation
+  Shirt
+  Wire
+  Animator
+  Attachment
+  AudioEmitter
+  Clouds
+  Players
+  FaceControls
+  Script
+  ImageLabel
+  Terrain
+  BallSocketConstraint
+  WrapTarget
+  ImageButton
+  NumberValue
+  Camera
+  IntValue
+  Vector3Value
+  HumanoidDescription
+  AudioDeviceInput
+  NoCollisionConstraint
+  Status
+  ProximityPrompt
+  RemoteEvent
+  BindableFunction
+  ModuleScript
+  LocalScript
+  IKControl
+  Configuration
+  BillboardGui
+  StringValue
+  Accessory
+  AudioListener
+  RemoteFunction
+  Pants
+  Tool
+  Sound
+  Backpack
+  UnreliableRemoteEvent
+  Highlight
+  TextButton
+  PlayerGui
+  Frame
+  AnimationConstraint
+  SpawnLocation
+  StarterGear
+  BodyColors
+  Player
+  Sky
+  Model
+  ObjectValue
+  Workspace
+  PlayerScripts
+  ReplicatedStorage
+
+========================================
+[DX9DIAG] BEGINNING API TESTS
+========================================
+
+TEST: GetName on DataModel
+Function: dx9.GetName
+RESULT: SUCCESS
+RETURN: string: Ugc
+
+TEST: GetType on Workspace
+Function: dx9.GetType
+RESULT: SUCCESS
+RETURN: string: Workspace
+
+TEST: GetChildren on Workspace
+Function: dx9.GetChildren
+RESULT: SUCCESS
+RETURN: {1=number: 3038922080496, 2=number: 3038796825520, 3=number: 3038796825712, 4=number: 3038796827056, 5=number: 3038796827248, 6=number: 3038796801328, 7=number: 3039198197104, 8=number: 3038796798064, 9=number: 3038796840496, 10=number: 3038796776560, ... (39 entries)}
+
+TEST: FindFirstChild on DataModel
+Function: dx9.FindFirstChild
+RESULT: SUCCESS
+RETURN: number: 3038693116112
+
+TEST: FindFirstDescendant
+Function: dx9.FindFirstDescendant
+RESULT: SUCCESS
+RETURN: number: 3039351457792
+
+TEST: GetCharacter
+Function: dx9.GetCharacter
+RESULT: SUCCESS
+RETURN: number: 3039677219440
+
+TEST: GetTeam
+Function: dx9.GetTeam
+[ERROR] Could not resolve players team!
+RESULT: SUCCESS
+RETURN: nil: nil
+
+TEST: GetTeamColour
+Function: dx9.GetTeamColour
+RESULT: SUCCESS
+RETURN: nil: nil
+
+TEST: get_player
+Function: dx9.get_player
+RESULT: SUCCESS
+RETURN: {Info={Name=string: caoimhinc1, Distance=number: 0}, Position={y=number: 59.721740722656, x=number: -752.09228515625, z=number: -979.42932128906}}
+
+TEST: get_info
+Function: dx9.get_info
+RESULT: SUCCESS
+RETURN: {Info={Name=string: caoimhinc1, Distance=number: 1.5886468887329}, Position={y=number: 58.206199645996, x=number: -752.23333740234, z=number: -979.88427734375}}
+
+TEST: GetChildren on character
+Function: dx9.GetChildren
+RESULT: SUCCESS
+RETURN: {1=number: 3039685025456, 2=number: 3039685025776, 3=number: 3039154204368, 4=number: 3084496311296, 5=number: 3039184708336, 6=number: 3039184728688, 7=number: 3039184728304, 8=number: 3039184724656, 9=number: 3039354803408, 10=number: 3039354803856, ... (41 entries)}
+
+TEST: FindFirstChild on character
+Function: dx9.FindFirstChild
+RESULT: SUCCESS
+RETURN: number: 3084496321024
+
+TEST: FindFirstChildOfClass candidate
+Function: dx9.FindFirstChildOfClass
+RESULT: SUCCESS
+RETURN: number: 3039154204368
+
+TEST: GetAllParts on character
+Function: dx9.GetAllParts
+RESULT: SUCCESS
+RETURN: {41=number: 3039668832256, 33=number: 3084499949568, 26=number: 3084496321024, 27=number: 3084499997696, 28=number: 3084499995648, 29=number: 3084499977216, 30=number: 3084499996672, 31=number: 3084499957760, 32=number: 3084499974144, 34=number: 3084499944448, ... (16 entries)}
+
+TEST: GetName on anchor
+Function: dx9.GetName
+RESULT: SUCCESS
+RETURN: string: HumanoidRootPart
+
+TEST: GetType on anchor
+Function: dx9.GetType
+RESULT: SUCCESS
+RETURN: string: Part
+
+TEST: GetCFrame
+Function: dx9.GetCFrame
+RESULT: SUCCESS
+RETURN: {LookVector={y=number: 0.13816075026989, x=number: 0.28973808884621, z=number: -0.94708156585693}, RightVector={y=number: -0.16818006336689, x=number: 0.9492279291153, z=number: 0.26586049795151}, UpVector={y=number: 0.97602617740631, x=number: 0.12254875153303, z=number: 0.1798741966486}}
+
+TEST: GetParent
+Function: dx9.GetParent
+RESULT: SUCCESS
+RETURN: number: 3039677219440
+
+TEST: GetPosition
+Function: dx9.GetPosition
+RESULT: SUCCESS
+RETURN: {y=number: 58.206146240234, x=number: -752.23345947266, z=number: -979.88397216797}
+
+VALIDATED POSITION:
+X = -752.233 | Y = 58.206 | Z = -979.884
+
+TEST: WorldToScreen
+Function: dx9.WorldToScreen
+RESULT: SUCCESS
+RETURN: {y=number: 578.44873046875, x=number: 952.30352783203}
+
+TEST: GetVelocity
+Function: dx9.GetVelocity
+RESULT: SUCCESS
+RETURN: {y=number: -0.0026690645609051, x=number: -0.0079891197383404, z=number: 0.013365187682211}
+
+TEST: GetMaterial
+Function: dx9.GetMaterial
+RESULT: SUCCESS
+RETURN: number: 0
+
+TEST: GetHealth
+Function: dx9.GetHealth
+RESULT: SUCCESS
+RETURN: number: 100
+
+TEST: GetMaxHealth
+Function: dx9.GetMaxHealth
+RESULT: SUCCESS
+RETURN: number: 50
+
+TEST: GetNumValue
+Function: dx9.GetNumValue
+RESULT: SUCCESS
+RETURN: number: 0
+
+TEST: GetIntValue
+Function: dx9.GetIntValue
+RESULT: SUCCESS
+RETURN: number: 0
+
+TEST: GetStringValue
+Function: dx9.GetStringValue
+RESULT: SUCCESS
+RETURN: string: (null)
+
+SKIPPED: GetBoolValue
+REASON: No BoolValue sample found.
+
+TEST: GetImageLabelPosition
+Function: dx9.GetImageLabelPosition
+RESULT: SUCCESS
+RETURN: {y=number: 0, x=number: 0}
+
+TEST: GetAdornee
+Function: dx9.GetAdornee
+RESULT: SUCCESS
+RETURN: nil: nil
+
+TEST: GetMouse
+Function: dx9.GetMouse
+RESULT: SUCCESS
+RETURN: {y=number: 514, x=number: 457}
+
+TEST: GetKey
+Function: dx9.GetKey
+RESULT: SUCCESS
+RETURN: string: [None]
+
+TEST: GetKeys
+Function: dx9.GetKeys
+RESULT: SUCCESS
+RETURN: {}
+
+TEST: GetPing
+Function: dx9.GetPing
+RESULT: ERROR
+DETAIL: Function unavailable
+
+TEST: GetTarget
+Function: dx9.GetTarget
+RESULT: SUCCESS
+RETURN: nil: nil
+
+TEST: GetLocked
+Function: dx9.GetLocked
+RESULT: SUCCESS
+RETURN: number: 0
+
+TEST: Local player information
+Function: dx9.get_localplayer
+RESULT: SUCCESS
+RETURN: {Info={Name=string: caoimhinc1, Distance=number: 0}, Position={y=number: 59.721565246582, x=number: -752.09271240234, z=number: -979.42834472656}}
+
+TEST: Screen size
+Function: dx9.size
+RESULT: SUCCESS
+RETURN: {height=number: 1080, width=number: 1920}
+
+TEST: CalcTextWidth
+Function: dx9.CalcTextWidth
+RESULT: SUCCESS
+RETURN: number: 133
+
+TEST: isLeftClick
+Function: dx9.isLeftClick
+RESULT: SUCCESS
+RETURN: boolean: false
+
+TEST: isRightClick
+Function: dx9.isRightClick
+RESULT: SUCCESS
+RETURN: boolean: false
+
+TEST: isLeftClickHeld
+Function: dx9.isLeftClickHeld
+RESULT: SUCCESS
+RETURN: boolean: false
+
+TEST: isRightClickHeld
+Function: dx9.isRightClickHeld
+RESULT: SUCCESS
+RETURN: boolean: false
+
+========================================
+[DX9DIAG] API TESTS FINISHED
+========================================
+Objects inspected: 3500
+Scan limit reached: true
+Player sample: true
+Character sample: true
+Physical anchor: true
+Humanoid sample: true
+========================================
+DX9Diag remains available as _G.DX9Diag
+To rerun: _G.__DX9DIAG_STATE = nil
+========================================
