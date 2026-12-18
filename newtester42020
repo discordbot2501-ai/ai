@@ -1,0 +1,441 @@
+# DX9Ware Working Reference
+
+**Target runtime:** DX9Ware build 2.0.17 (as reported by the user)  
+**Language:** Vanilla Lua 5.1.4 with the DX9Ware `dx9` library  
+**Primary references:** DX9Ware Lua documentation; user-tested `pf_esp.lua` and `srexample.txt`; PixelGG/DXForge repository.
+
+> Compatibility labels used below:
+> - **Documented** — listed by the supplied DX9Ware documentation or DXForge documentation/source.
+> - **User-tested** — the user reports that the supplied script works in their 2.0.17 build.
+> - **User-reported** — appeared in a function dump from the user's runtime, but was not established by the seven supplied documentation pages in this review.
+> - **Game-specific** — depends on a particular game's Workspace hierarchy and should not be treated as a universal Roblox path.
+> - **Verify** — documentation does not clearly define return shape, edge cases, or exact signature.
+
+---
+
+## 1. Runtime model and coding rules
+
+- DX9Ware uses Lua 5.1.4, not Roblox Luau.
+- The Lua tab repeatedly executes the script automatically (the user's environment runs it each frame/tick).
+- Do not assume Roblox services or Roblox APIs such as `game:GetService`, `Instance.new`, `RunService`, `Vector3`, or `CFrame` are available.
+- Use the documented `dx9` functions and Lua tables/numbers/strings.
+- Keep expensive discovery separate from per-frame rendering when possible. Cache object pointers and refresh them at a controlled interval.
+- Recalculate screen projections each frame for moving objects; do not cache screen coordinates.
+- Validate pointers before using them. Several working examples use `0` as the not-found result; confirm that on the exact function/runtime before assuming it universally.
+- Avoid rebuilding UI controls every frame. Build once and call the UI library's render function every script tick.
+
+## 2. DX9Ware API inventory
+
+This is a grouped inventory of functions covered by the supplied documentation and the user's runtime dump. Exact parameter and return details should be checked against the individual documentation page or a small diagnostic test when marked Verify.
+
+### 2.1 General / environment
+
+| Function | Purpose | Status |
+|---|---|---|
+| `dx9.GetDatamodel()` | Retrieve the DataModel/root pointer | Documented; User-tested |
+| `dx9.size()` | Read screen dimensions | Documented |
+| `dx9.ShowConsole(bool)` | Show/hide DX9 console | Documented; User-tested |
+| `dx9.ClearConsole()` | Clear console output | Documented |
+| `dx9.CalcTextWidth(text)` | Measure text width | Documented |
+| `dx9.MatrixToEulers(matrix)` | Convert a 9-value matrix to Euler angles | Documented |
+| `dx9.WorldToScreen(position)` | Project world coordinates to screen coordinates | Documented; User-tested |
+| `dx9.Teleport(character, position)` | Teleport a character to a position | Documented; verify exact expected position shape |
+| `dx9.Get(url)` | HTTP GET returning response text | Documented; User-tested in sample library loaders |
+
+### 2.2 Instance discovery — Find Functions
+
+| Function | Purpose | Status |
+|---|---|---|
+| `dx9.FindFirstChild(instance, name)` | Find a direct child by name | Documented; User-tested |
+| `dx9.FindFirstChildOfClass(instance, className)` | Find a direct child by class | Documented; User-tested |
+| `dx9.FindFirstDescendant(instance, name)` | Search descendants by name | Documented; verify missing-value behaviour |
+
+### 2.3 Instance / DataModel information — Get Functions
+
+| Function | Purpose | Status |
+|---|---|---|
+| `dx9.GetChildren(instance)` | Return direct child pointers in a Lua table | Documented; User-tested |
+| `dx9.GetName(instance)` | Read instance name | Documented; User-tested |
+| `dx9.GetType(instance)` | Read class/type name | Documented; User-tested |
+| `dx9.GetParent(instance)` | Get parent information | Documented; Verify return shape |
+| `dx9.GetCharacter(player)` | Get character for player | Documented; User-reported |
+| `dx9.GetPosition(instance)` | Read world position `{x, y, z}` | Documented; User-tested |
+| `dx9.GetCFrame(part)` | Read transform and directional vectors | Documented; User-tested in PFESP |
+| `dx9.GetVelocity(instance)` | Read velocity `{x, y, z}` | Documented; User-reported |
+| `dx9.GetRotation(instance)` | Read rotation | User-reported; Verify |
+| `dx9.GetSize(instance)` | Read part size | User-reported; Verify exact availability/signature |
+| `dx9.GetMaterial(instance)` | Read part material | Documented; Verify |
+| `dx9.GetAdornee(instance)` | Read Adornee | Documented; Verify |
+| `dx9.GetAllParts(object)` | Get parts belonging to an object | Documented; Verify return shape |
+| `dx9.GetImageLabelPosition(instance)` | Read ImageLabel position | Documented; Verify |
+
+### 2.4 Values and player information
+
+| Function | Purpose | Status |
+|---|---|---|
+| `dx9.GetNumValue(instance)` | Read NumberValue | Documented; User-reported |
+| `dx9.GetIntValue(instance)` | Read IntValue | Documented; User-reported |
+| `dx9.GetStringValue(instance)` | Read StringValue | Documented; User-reported |
+| `dx9.GetBoolValue(instance)` | Read BoolValue | Documented; User-reported |
+| `dx9.get_player(name)` | Retrieve player information | Documented; User-reported |
+| `dx9.get_players()` | Retrieve player collection | User-reported; Verify return shape |
+| `dx9.get_localplayer()` | Retrieve local-player information | Documented; User-reported |
+| `dx9.get_info(name, bodyPart)` | Retrieve player/body-part information | Documented; Verify exact table fields |
+| `dx9.GetTeam(player)` | Read team | Documented; User-reported |
+| `dx9.GetTeamColour(player)` | Read team RGB colour | Documented; User-reported |
+| `dx9.GetHealth(humanoid)` | Read current health | Documented; User-reported |
+| `dx9.GetMaxHealth(humanoid)` | Read maximum health | Documented; User-reported |
+| `dx9.GetPing()` | Read ping | Documented; Verify |
+
+### 2.5 Targeting / input state getters
+
+| Function | Purpose | Status |
+|---|---|---|
+| `dx9.GetMouse()` | Read mouse coordinates | Documented; User-reported |
+| `dx9.GetTarget()` | Get object under mouse | Documented; Verify |
+| `dx9.GetLocked()` | Get part locked by built-in aimbot | Documented; Verify |
+| `dx9.GetKey()` | Read key state / key string | Documented; used by DXForge |
+| `dx9.GetKeys()` | Read recent key history | Documented; User-reported |
+| `dx9.GetAimbotValue(key)` | Read aimbot setting | Documented; Verify |
+
+### 2.6 Drawing Functions
+
+| Function | Purpose | Status |
+|---|---|---|
+| `dx9.DrawLine({x1,y1}, {x2,y2}, {r,g,b})` | Draw line | Documented; User-tested |
+| `dx9.DrawString({x,y}, {r,g,b}, text)` | Draw text | Documented; User-tested |
+| `dx9.DrawCircle({x,y}, {r,g,b}, radius)` | Draw circle | Documented; User-tested |
+| `dx9.DrawBox({x1,y1}, {x2,y2}, {r,g,b})` | Draw outlined rectangle | Documented; User-tested |
+| `dx9.DrawFilledBox({x1,y1}, {x2,y2}, {r,g,b})` | Draw filled rectangle | Documented; DXForge dependency |
+| `dx9.Box3d(coords, position, rotation, size, colour)` | Draw a 3D box | Documented; Verify argument shapes |
+
+DXForge additionally checks for `dx9.DrawImage(...)` as an optional function. The compatibility guide says the library has a fallback if this is unavailable.
+
+### 2.7 Mouse Functions
+
+| Function | Purpose | Status |
+|---|---|---|
+| `dx9.isLeftClick()` | Detect left click | Documented |
+| `dx9.isRightClick()` | Detect right click | Documented |
+| `dx9.isLeftClickHeld()` | Detect left button held | Documented; DXForge dependency |
+| `dx9.isRightClickHeld()` | Detect right button held | Documented |
+| `dx9.MouseMove({x,y})` | Move mouse | Documented |
+| `dx9.Mouse1Click()` | Send left click | Documented |
+| `dx9.Mouse2Click()` | Send right click | Documented |
+
+### 2.8 Aimbot Functions
+
+| Function | Purpose | Status |
+|---|---|---|
+| `dx9.FirstPersonAim(coords, smoothness, sensitivity)` | First-person aiming helper | Documented; verify coordinate shape |
+| `dx9.ThirdPersonAim(coords, horizontal, vertical)` | Third-person aiming helper | Documented; verify coordinate shape |
+| `dx9.SetAimbotValue(key, value)` | Change built-in aimbot setting | Documented; verify accepted keys/values |
+
+Documented aimbot settings include range, FOV, X/Y offsets, smoothness, vertical smoothness, sensitivity, targeting type and prediction. The supplied documentation describes targeting type `0` as distance and `1` as cursor.
+
+---
+
+## 3. DX9Ware patterns confirmed by the user's PFESP script
+
+**File:** `pf_esp.lua` (128 lines). The user reports this older 2025 script works on their DX9Ware 2.0.17 build.
+
+### 3.1 Game-specific hierarchy
+
+The script expects:
+
+- `Workspace.Roots` for root objects used for player ESP.
+- `Workspace.Camera.Part` for camera position.
+- `Workspace.Players` containing two team folders, with character children underneath.
+
+These are Phantom Forces-specific assumptions, not generic Roblox paths. For a different game, inspect the actual hierarchy first.
+
+### 3.2 Confirmed techniques
+
+- Reads positions with `dx9.GetPosition()`.
+- Projects world coordinates with `dx9.WorldToScreen()`.
+- Computes 3D Euclidean distance using standard Lua math.
+- Draws 2D boxes with `dx9.DrawBox()`.
+- Draws distance labels with `dx9.DrawString()`.
+- Uses `dx9.GetCFrame()` directional vectors (`RightVector`, `UpVector`, `LookVector`) to construct the eight corners of a 3D wireframe box.
+- Joins the projected corners with twelve `dx9.DrawLine()` calls.
+- Uses child lookups by class (`Decal`, `SpotLight`) as a rough way to select different assumed part sizes.
+
+### 3.3 Limitations in the example
+
+- `BOXES`, `DISTANCE`, and `CHAMS` are fixed Lua booleans, not UI controls.
+- `CHAMS` assumes exactly two team folders (`for i=1,2`) and assigns colours according to folder order.
+- The "chams" are actually projected wireframe boxes drawn over body parts; this script does not change material or transparency.
+- It only draws child objects whose type is exactly `Part`; a game using `MeshPart` body parts may need different handling.
+- It hardcodes part dimensions because the original author comments that `GetSize` was unavailable. The user's later runtime dump listed `GetSize`, so use the user's current build evidence and test it rather than copying that old limitation.
+- It does not explicitly reject off-screen or invalid projections before drawing.
+- Camera position is read at the start of each script execution; because the script re-executes, this refreshes each tick.
+
+---
+
+## 4. Seraph UI example (`srexample.txt`)
+
+The user's 74-line `srexample.txt` loads a separate UI dependency:
+
+```lua
+loadstring(dx9.Get("https://raw.githubusercontent.com/x8n8x/srp/refs/heads/main/seraph9.lua"))()
+```
+
+Then it uses a global `library` object with `Window`, `tab`, `column`, `section`, `multisection`, `toggle`, `keybind`, `dropdown`, `slider`, `button`, and `window:Render()` methods.
+
+**Important:** the supplied example is a UI scaffold only. Its ESP toggles, health-bar toggle, name toggle, chams toggle, aimbot toggles and misc toggles set UI flags/callback notifications, but the file contains no ESP drawing loop or actual aimbot implementation. It is useful as a UI syntax example, not as a working player-ESP reference.
+
+Do not mix Seraph method names with DXForge method names.
+
+---
+
+## 5. DXForge reference (PixelGG/DXForge)
+
+**Repository:** https://github.com/PixelGG/DXForge  
+**Current root library identified during review:** `DXForge.lua`, version `1.0.19`  
+**User's screenshots:** DXForge / DXForge Complete version `1.0.16`  
+**Compatibility note:** verify which exact file/version the user runs before relying on newer methods.
+
+DXForge is a UI/overlay library for DX9Ware Lua. It is distinct from the DX9Ware `dx9` API itself and distinct from Seraph.
+
+### 5.1 Loading and render lifecycle
+
+Documented loading pattern:
+
+```lua
+local DXForge = _G.DXForge or dofile("DXForge.lua")
+```
+
+Build the window and controls once. Call this once per DX9 script frame/tick:
+
+```lua
+DXForge:Render()
+```
+
+`_G.DXForge` is used to avoid rebuilding the library on every execution. The docs explicitly warn that rebuilding controls every frame restarts animations/tooltips and can cause poor interaction behavior.
+
+### 5.2 DXForge's required DX9 functions
+
+DXForge 1.0.19 documents these as required:
+
+- `dx9.size()` — screen dimensions
+- `dx9.GetMouse()` — mouse position
+- `dx9.isLeftClickHeld()` — controls, drag, slider, dropdown and picker input
+- `dx9.GetKey()` — toggle keys, keybinds and textbox input
+- `dx9.CalcTextWidth(text)` — text measurement/trimming
+- `dx9.DrawString(pos, color, text)` — text rendering
+- `dx9.DrawFilledBox(pos1, pos2, color)` — panels and fills
+- `dx9.DrawLine(pos1, pos2, color)` — dividers and line/circle fallback
+
+Optional functions:
+
+- `dx9.DrawImage(...)` — optional image drawing; startup logo has a fallback
+- `dx9.DrawCircle(...)` — optional circle; FOV circle can fall back to segmented lines
+
+This list is especially important when testing DXForge in a particular DX9Ware build.
+
+### 5.3 Core API
+
+| Method | Use |
+|---|---|
+| `DXForge:CreateWindow(config)` | Create a window |
+| `DXForge:Render()` | Process input and draw UI/overlays |
+| `DXForge:Notify(config)` | Show a notification |
+| `DXForge:SetWatermark(config)` | Configure watermark |
+| `DXForge:SetFOVCircle(config)` | Configure visual FOV circle |
+| `DXForge:Destroy()` | Clear windows, notifications, animations and overlays |
+| `DXForge:SetDebug(value)` | Enable/disable debug warnings |
+| `DXForge:RegisterTheme(name, values)` | Register a theme |
+| `DXForge:CreateTheme(name, values)` | Theme registration alias |
+| `DXForge:UpdateTheme(name, values)` | Patch a theme |
+| `DXForge:SetTheme(name)` | Select theme |
+| `DXForge:SetThemeColor(key, color)` | Change one active theme token |
+| `DXForge:GetThemeNames()` | List registered themes |
+| `DXForge:GetTheme(name)` | Get resolved theme table |
+| `DXForge:Animate(id, target, speed)` | Interpolate animation value |
+| `DXForge:Pulse(speed)` | Get looping pulse value |
+
+### 5.4 Window / tab / groupbox API
+
+```lua
+local Window = DXForge:CreateWindow({
+    Title = "Example",
+    Size = {600, 500},
+    ToggleKey = "[INSERT]",
+    Resizable = true,
+    Theme = "Default"
+})
+
+local Tab = Window:AddTab("Main")
+local Box = Tab:AddGroupbox("Visuals", "left")
+```
+
+Groupbox side values: `left`, `right`, `full`, `middle` (`middle` is an alias for full-width).
+
+Window methods:
+
+- `Window:AddTab(name)`
+- `Window:SetOpen(value)`
+- `Window:Resize(width, height)`
+- `Window:SetSize({width, height})`
+- `Window:SetMinSize({width, height})`
+- `Window:Toggle()`
+- `Window:BringToFront()`
+
+Tab methods:
+
+- `Tab:AddGroupbox(name, side)`
+- `Tab:AddLeftGroupbox(name)`
+- `Tab:AddRightGroupbox(name)`
+- `Tab:AddMiddleGroupbox(name)`
+- `Tab:Focus()`
+
+### 5.5 Controls
+
+Groupbox methods:
+
+- `AddLabel(config)`
+- `AddDivider(text)`
+- `AddButton(config)`
+- `AddToggle(config)`
+- `AddSlider(config)`
+- `AddDropdown(config)`
+- `AddMultiDropdown(config)`
+- `AddTextbox(config)`
+- `AddKeybind(config)`
+- `AddColorPicker(config)`
+
+Common fields include `Text`/`Name`, `Tooltip`, `Callback`, `Visible`, and `Height`.
+
+| Control | Main configuration fields |
+|---|---|
+| Toggle | `Default`, `Keybind`, `Callback(value)` |
+| Slider | `Min`, `Max`, `Default`, `Step`, `Callback(value)` |
+| Dropdown | `Values`, `Default`, `Callback(value)` |
+| MultiDropdown | `Values`, `Default` (table), `Callback(values)` |
+| Textbox | `Placeholder`, `Default`, `ClearButton`, `Callback(text)` |
+| Keybind | `Default`, `Mode` (`Toggle` or `Hold`), `Callback(key,state)` |
+| ColorPicker | `Default`, `Alpha`, `ApplyToTheme`, `ThemeKey`, `Callback(color)` |
+| Button | `Callback()` |
+
+Common component helpers documented: `SetVisible(value)` and `SetTooltip(text)`. Specific setters include `toggle:SetValue(value, silent)`, `slider:SetValue(value, silent)`, `textbox:SetValue(value, silent)`, `keybind:SetKey(key, silent)`, and `colorPicker:SetColor(color, silent)`.
+
+### 5.6 Notifications and overlays
+
+Notification types: `Info`, `Success`, `Warning`, `Error`.
+
+```lua
+DXForge:Notify({
+    Text = "Settings updated.",
+    Type = "Success",
+    Duration = 3
+})
+```
+
+Watermark:
+
+```lua
+DXForge:SetWatermark({
+    Text = "Example",
+    Visible = true,
+    Position = {12, 12}
+})
+```
+
+FOV circle:
+
+```lua
+DXForge:SetFOVCircle({
+    Visible = true,
+    Radius = 120,
+    Color = {184, 94, 255},
+    Thickness = 1,
+    Segments = 96,
+    FollowMouse = false,
+    Outline = true
+})
+```
+
+The FOV circle is visual only; it does not implement targeting or aiming.
+
+### 5.7 Themes, startup and persistence
+
+- Theme methods operate on in-memory runtime state.
+- Theme tokens include `FontColor`, `MainColor`, `BackgroundColor`, `AccentColor`, `OutlineColor`, `ShadowColor`, `SuccessColor`, `WarningColor`, `ErrorColor`, `DisabledColor`, `HoverColor`, `PanelColor`, `TextMutedColor`, and additional surface/border/glow tokens.
+- Startup screen is mandatory when the first window is created in version 1.0.19; `Startup = false` is ignored.
+- Default documented startup duration is about 3.15 seconds and can be adjusted through `DXForge.Config.StartupDuration`.
+- DXForge 1.0.19 does **not** include built-in user config persistence or autosave. A game script must implement its own state persistence if required.
+- DXForge 1.0.19 uses optional file APIs for startup-logo caching only (`writefile`, `isfile` where available).
+
+### 5.8 Do not confuse DXForgeExecute with DXForge DX9
+
+The repository also contains `DXForgeExecute`, described as a separate Roblox Luau / Potassium-compatible successor track. It uses Roblox `ScreenGui`/Luau concepts and is intentionally separate from the DX9 version. It is not the library to load in a DX9Ware Lua tab.
+
+---
+
+## 6. Practical next-step approach
+
+When building a new DX9Ware script:
+
+1. Inspect the target game's actual hierarchy first; never assume the Phantom Forces `Workspace.Roots` or `Workspace.Players` layout exists elsewhere.
+2. Run small diagnostics to confirm pointer values, return tables and missing-object behavior.
+3. Cache discovered instances and refresh them at a sensible interval.
+4. Recompute current world positions and screen projections each render tick.
+5. Check projected coordinates before drawing and handle missing/invalid instances.
+6. If using DXForge, create the UI once, connect control callbacks to script settings, then call `DXForge:Render()` each tick.
+7. Test each feature independently before combining them.
+
+## 7. Primary source links
+
+### DX9Ware documentation supplied by the user
+
+- https://docs.cultofintellect.com/DX9WARE/Lua/Introduction
+- https://docs.cultofintellect.com/DX9WARE/Lua/AimbotFunctions
+- https://docs.cultofintellect.com/DX9WARE/Lua/DrawingFunctions
+- https://docs.cultofintellect.com/DX9WARE/Lua/FindFunctions
+- https://docs.cultofintellect.com/DX9WARE/Lua/GeneralFunctions
+- https://docs.cultofintellect.com/DX9WARE/Lua/GetFunctions
+- https://docs.cultofintellect.com/DX9WARE/Lua/MouseFunctions
+
+### DXForge repository
+
+- https://github.com/PixelGG/DXForge
+- https://github.com/PixelGG/DXForge/blob/main/README.md
+- https://github.com/PixelGG/DXForge/blob/main/docs/README.md
+- https://github.com/PixelGG/DXForge/blob/main/docs/api-reference.md
+- https://github.com/PixelGG/DXForge/blob/main/docs/dx9-compatibility.md
+- https://github.com/PixelGG/DXForge/blob/main/docs/getting-started.md
+- https://github.com/PixelGG/DXForge/blob/main/docs/components.md
+- https://github.com/PixelGG/DXForge/blob/main/docs/examples.md
+
+---
+
+**Reference status:** Enough material is available to begin a DX9Ware project. Uncertain API return shapes and differences between the user's installed DX9Ware build and the repository's current DXForge 1.0.19 release should be verified with targeted, low-risk tests.
+
+---
+
+## 8. Additional user compatibility test — BRM5 WARZONE
+
+**Test environment:** DX9Ware 2.0.17 (user-reported)  
+**Script tested:** PixelGG/DXForge `Scripts/BRM5/BRM5.lua` (BRM5 WARZONE)  
+**Evidence:** user reports testing the script and supplied an in-game screenshot showing NPC ESP.  
+**Status:** partial feature compatibility verified by the user.
+
+| Feature group | User-reported result | Confidence / note |
+|---|---|---|
+| Player ESP | Working | User reports all player ESP features work. |
+| NPC ESP | Working | User reports working; supplied screenshot visibly shows NPC labels, distance markers and tracelines. |
+| Loot ESP | Working | User-reported working. |
+| Ammunition ESP | Working | User-reported working. |
+| Vehicle ESP | Not working | Cause not yet established; do not assume the feature is unsupported by DX9Ware. |
+| Recoil control | Not working | Cause not yet established; do not assume the relevant DX9 API is unavailable. |
+| DXForge UI | Compatible | User confirms the integrated UI works on their DX9Ware 2.0.17 build. |
+
+### How to use this test result
+
+- Treat BRM5 player ESP, NPC ESP, loot ESP, ammunition ESP and its DXForge interface as user-tested examples for this specific DX9Ware installation.
+- Treat BRM5 vehicle ESP and recoil control as unverified/non-working features that require separate diagnosis. A feature failing in one game script does not by itself prove the underlying DX9Ware API is unsupported.
+- When troubleshooting vehicle ESP, first inspect the game's actual vehicle hierarchy and the script's vehicle discovery / identifying assumptions. Do not assume BRM5's hierarchy applies to another Roblox game.
+- When troubleshooting recoil control, first identify the exact code path, expected input/state and any console errors. Do not infer a cause from the feature's failure alone.
+- The user's confirmation that DXForge works on 2.0.17 is stronger compatibility evidence for their installed build than the repository's newer version number. Continue to check version-specific features rather than assuming every 1.0.19 method exists in 1.0.16.
+
+This result is a user-reported runtime test, not an independent execution by the assistant.
