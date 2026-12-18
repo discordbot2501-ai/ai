@@ -1,0 +1,3248 @@
+[HP HIERARCHY] Starting scan...
+[HP PART] Barrel [MeshPart]
+[HP PARENT] Workspace/Heavy Pistol/Handle
+[HP DISTANCE] 4.28 | -293.29, 26.45, 26.48
+[HP PART] Compensator [MeshPart]
+[HP PARENT] Workspace/Heavy Pistol/Handle
+[HP DISTANCE] 4.64 | -292.89, 26.49, 26.92
+[HP PART] Controls [MeshPart]
+[HP PARENT] Workspace/Heavy Pistol/Handle
+[HP DISTANCE] 4.14 | -293.60, 26.19, 25.95
+[HP PART] Grips [MeshPart]
+[HP PARENT] Workspace/Heavy Pistol/Handle
+[HP DISTANCE] 4.41 | -293.83, 25.77, 25.86
+[HP PART] Hammer [MeshPart]
+[HP PARENT] Workspace/Heavy Pistol/Handle
+[HP DISTANCE] 3.78 | -294.04, 26.35, 25.66
+[HP PART] Mag [MeshPart]
+[HP PARENT] Workspace/Heavy Pistol/Handle
+[HP DISTANCE] 4.46 | -293.84, 25.72, 25.84
+[HP PART] Pins [MeshPart]
+[HP PARENT] Workspace/Heavy Pistol/Handle
+[HP DISTANCE] 4.36 | -293.70, 25.95, 26.02
+[HP PART] SightDots [MeshPart]
+[HP PARENT] Workspace/Heavy Pistol/Handle
+[HP DISTANCE] 3.96 | -293.52, 26.60, 26.25
+[HP PART] Sights [MeshPart]
+[HP PARENT] Workspace/Heavy Pistol/Handle
+[HP DISTANCE] 3.99 | -293.49, 26.60, 26.27
+[HP PART] Slide [MeshPart]
+[HP PARENT] Workspace/Heavy Pistol/Handle
+[HP DISTANCE] 4.11 | -293.49, 26.45, 26.27
+[HP PART] Trigger [MeshPart]
+[HP PARENT] Workspace/Heavy Pistol/Handle
+[HP DISTANCE] 4.38 | -293.50, 26.09, 26.24
+[HP PART] Muzzle [Part]
+[HP PARENT] Workspace/Heavy Pistol/Handle
+[HP DISTANCE] 4.72 | -292.82, 26.48, 27.00
+[HP HIERARCHY] Finished. Weapon parts found: 12
+[HP HIERARCHY] Starting scan...
+[HP PART] Barrel [MeshPart]
+[HP PARENT] Workspace/Heavy Pistol/Handle
+[HP DISTANCE] 4.28 | -293.29, 26.45, 26.48
+[HP PART] Compensator [MeshPart]
+[HP PARENT] Workspace/Heavy Pistol/Handle
+[HP DISTANCE] 4.64 | -292.89, 26.49, 26.92
+[HP PART] Controls [MeshPart]
+[HP PARENT] Workspace/Heavy Pistol/Handle
+[HP DISTANCE] 4.14 | -293.60, 26.19, 25.95
+[HP PART] Grips [MeshPart]
+[HP PARENT] Workspace/Heavy Pistol/Handle
+[HP DISTANCE] 4.41 | -293.83, 25.77, 25.86
+[HP PART] Hammer [MeshPart]
+[HP PARENT] Workspace/Heavy Pistol/Handle
+[HP DISTANCE] 3.78 | -294.04, 26.35, 25.66
+[HP PART] Mag [MeshPart]
+[HP PARENT] Workspace/Heavy Pistol/Handle
+[HP DISTANCE] 4.46 | -293.84, 25.72, 25.84
+[HP PART] Pins [MeshPart]
+[HP PARENT] Workspace/Heavy Pistol/Handle
+[HP DISTANCE] 4.36 | -293.70, 25.95, 26.02
+[HP PART] SightDots [MeshPart]
+[HP PARENT] Workspace/Heavy Pistol/Handle
+[HP DISTANCE] 3.96 | -293.52, 26.60, 26.25
+[HP PART] Sights [MeshPart]
+[HP PARENT] Workspace/Heavy Pistol/Handle
+[HP DISTANCE] 3.99 | -293.49, 26.60, 26.27
+[HP PART] Slide [MeshPart]
+[HP PARENT] Workspace/Heavy Pistol/Handle
+[HP DISTANCE] 4.11 | -293.49, 26.45, 26.27
+[HP PART] Trigger [MeshPart]
+[HP PARENT] Workspace/Heavy Pistol/Handle
+[HP DISTANCE] 4.38 | -293.50, 26.09, 26.24
+[HP PART] Muzzle [Part]
+[HP PARENT] Workspace/Heavy Pistol/Handle
+[HP DISTANCE] 4.72 | -292.82, 26.48, 27.00
+[HP HIERARCHY] Finished. Weapon parts found: 12
+[DROPPED HP ESP] Heavy Pistol detected
+[DROPPED HP ESP] No longer detected
+[DROPPED HP ESP] Heavy Pistol detected
+[DROPPED HP ESP] No longer detected
+[DROP SCAN] Starting Heavy Rifle / Tarantula scan...
+[DROP MATCH] Workspace/Heavy Rifle [Tool]
+[DROP NODE] Workspace/Heavy Rifle [Tool] | No valid position
+[DROP NODE] Workspace/Heavy Rifle/Stats [Folder]
+[DROP POSITION] 297.46 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Stats/Sellable [BoolValue]
+[DROP POSITION] 297.46 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Stats/Description [StringValue]
+[DROP POSITION] 297.46 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Stats/Price [NumberValue]
+[DROP POSITION] 297.46 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Stats/Damage [IntValue]
+[DROP POSITION] 297.46 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Stats/Firerate [NumberValue]
+[DROP POSITION] 297.46 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Stats/Ammo [IntValue]
+[DROP POSITION] 297.46 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Stats/Mag [IntValue]
+[DROP POSITION] 297.46 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Stats/AmmoType [StringValue]
+[DROP POSITION] 297.46 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Stats/ReloadLength [NumberValue]
+[DROP POSITION] 297.46 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Stats/MaximumFalloffDistance [IntValue]
+[DROP POSITION] 297.46 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Stats/MinimumFalloffDistance [IntValue]
+[DROP POSITION] 297.46 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Stats/Icon [StringValue]
+[DROP POSITION] 297.46 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/IsReloading [BoolValue]
+[DROP POSITION] 297.46 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/CanShoot [BoolValue]
+[DROP POSITION] 297.46 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Spraying [BoolValue]
+[DROP POSITION] 297.46 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/OnCooldown [BoolValue]
+[DROP POSITION] 297.46 units | 0.00, -0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Controls [Folder]
+[DROP POSITION] 297.46 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Controls/Shoot [StringValue]
+[DROP POSITION] 297.46 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Controls/Reload [StringValue]
+[DROP POSITION] 297.46 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Controls/Store [StringValue]
+[DROP POSITION] 297.46 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Controls/Drop [StringValue]
+[DROP POSITION] 297.45 units | 0.00, 0.00, 0.09
+[DROP NODE] Workspace/Heavy Rifle/Controls/Aim [StringValue]
+[DROP POSITION] 297.46 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle [MeshPart]
+[DROP POSITION] 5.10 units | -293.16, 25.89, 25.61
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cylinder.022 [MeshPart]
+[DROP POSITION] 6.22 units | -290.92, 26.41, 26.12
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cylinder.022/Weld [ManualWeld]
+[DROP POSITION] 297.46 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cylinder.021 [MeshPart]
+[DROP POSITION] 6.55 units | -290.56, 26.34, 26.21
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cylinder.021/Weld [ManualWeld]
+[DROP POSITION] 297.46 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cylinder.020 [MeshPart]
+[DROP POSITION] 6.18 units | -291.12, 26.22, 26.09
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cylinder.020/Weld [ManualWeld]
+[DROP POSITION] 297.46 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cylinder.019 [MeshPart]
+[DROP POSITION] 6.48 units | -290.65, 26.34, 26.19
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cylinder.019/Weld [ManualWeld]
+[DROP POSITION] 297.46 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.075 [MeshPart]
+[DROP POSITION] 6.18 units | -290.89, 26.52, 26.12
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.075/Weld [ManualWeld]
+[DROP POSITION] 297.46 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.074 [MeshPart]
+[DROP POSITION] 4.91 units | -293.20, 26.09, 25.58
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.074/Weld [ManualWeld]
+[DROP POSITION] 297.46 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.073 [MeshPart]
+[DROP POSITION] 4.98 units | -293.14, 26.05, 25.59
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.073/Weld [ManualWeld]
+[DROP POSITION] 297.46 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.072 [MeshPart]
+[DROP POSITION] 5.21 units | -292.57, 26.16, 25.73
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.072/Weld [ManualWeld]
+[DROP POSITION] 297.46 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.071 [MeshPart]
+[DROP POSITION] 4.75 units | -293.13, 26.45, 25.70
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.071/Weld [ManualWeld]
+[DROP POSITION] 297.46 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.070 [MeshPart]
+[DROP POSITION] 4.73 units | -293.13, 26.47, 25.70
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.070/Weld [ManualWeld]
+[DROP POSITION] 297.46 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.069 [MeshPart]
+[DROP POSITION] 5.00 units | -292.46, 26.55, 25.72
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.069/Weld [ManualWeld]
+[DROP POSITION] 297.46 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.068 [MeshPart]
+[DROP POSITION] 4.35 units | -293.47, 26.62, 25.46
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.068/Weld [ManualWeld]
+[DROP POSITION] 297.46 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.067 [MeshPart]
+[DROP POSITION] 4.35 units | -293.41, 26.61, 25.41
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.067/Weld [ManualWeld]
+[DROP POSITION] 297.46 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.066 [MeshPart]
+[DROP POSITION] 4.41 units | -293.44, 26.63, 25.54
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.066/Weld [ManualWeld]
+[DROP POSITION] 297.46 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Mag [MeshPart]
+[DROP POSITION] 5.51 units | -292.48, 25.84, 25.78
+[DROP NODE] Workspace/Heavy Rifle/Handle/Mag/Weld [ManualWeld]
+[DROP POSITION] 297.46 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.064 [MeshPart]
+[DROP POSITION] 4.30 units | -294.62, 26.17, 25.22
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.064/Weld [ManualWeld]
+[DROP POSITION] 297.46 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.063 [MeshPart]
+[DROP POSITION] 5.65 units | -291.87, 26.19, 25.90
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.063/Weld [ManualWeld]
+[DROP POSITION] 297.46 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.062 [MeshPart]
+[DROP POSITION] 5.65 units | -291.74, 26.33, 25.92
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.062/Weld [ManualWeld]
+[DROP POSITION] 297.46 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.061 [MeshPart]
+[DROP POSITION] 4.67 units | -293.14, 26.50, 25.63
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.061/Weld [ManualWeld]
+[DROP POSITION] 297.46 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.060 [MeshPart]
+[DROP POSITION] 4.87 units | -292.93, 26.34, 25.62
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.060/Weld [ManualWeld]
+[DROP POSITION] 297.46 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Shoot [Sound]
+[DROP POSITION] 297.46 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Reload [Sound]
+[DROP POSITION] 297.46 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Empty [Sound]
+[DROP POSITION] 297.46 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Muzzle [Part]
+[DROP POSITION] 7.02 units | -290.00, 26.33, 26.36
+[DROP NODE] Workspace/Heavy Rifle/Handle/Muzzle/Flare [BillboardGui]
+[DROP POSITION] 297.46 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Muzzle/Flare/Image [ImageLabel]
+[DROP POSITION] 297.46 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Muzzle/Smoke [ParticleEmitter]
+[DROP POSITION] 297.46 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Muzzle/Casing [ParticleEmitter]
+[DROP POSITION] 297.46 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Muzzle/Weld [Weld]
+[DROP POSITION] 297.46 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Muzzle/Weld [Weld]
+[DROP POSITION] 297.46 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Weld [ManualWeld]
+[DROP POSITION] 297.46 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Prox [ProximityPrompt]
+[DROP POSITION] 297.46 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Prox/Prompts [Folder]
+[DROP POSITION] 297.46 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Prox/Prompts/Prompt1 [Folder]
+[DROP POSITION] 297.46 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Prox/Prompts/Prompt1/Key [StringValue]
+[DROP POSITION] 297.46 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Prox/Prompts/Prompt1/ActionText [StringValue]
+[DROP POSITION] 297.46 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Pickup [Configuration] | No valid position
+[DROP NODE] Workspace/Heavy Rifle/Animations [Folder] | No valid position
+[DROP NODE] Workspace/Heavy Rifle/Animations/Shoot [Animation]
+[DROP POSITION] 297.46 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Animations/Run [Animation]
+[DROP POSITION] 297.46 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Animations/Idle [Animation]
+[DROP POSITION] 297.46 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Animations/Reload [Animation]
+[DROP POSITION] 297.46 units | 0.00, 0.00, 0.00
+[DROP MATCH END] Heavy Rifle | Nodes inspected: 87
+[DROP MATCH] Workspace/Tarantula [Tool]
+[DROP NODE] Workspace/Tarantula [Tool] | No valid position
+[DROP NODE] Workspace/Tarantula/Stats [Folder]
+[DROP POSITION] 297.46 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Stats/Sellable [BoolValue]
+[DROP POSITION] 297.46 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Stats/Description [StringValue]
+[DROP POSITION] 297.46 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Stats/Price [NumberValue]
+[DROP POSITION] 297.46 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Stats/Damage [IntValue]
+[DROP POSITION] 297.46 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Stats/Firerate [NumberValue]
+[DROP POSITION] 297.46 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Stats/Ammo [IntValue]
+[DROP POSITION] 297.46 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Stats/Mag [IntValue]
+[DROP POSITION] 297.46 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Stats/AmmoType [StringValue]
+[DROP POSITION] 297.46 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Stats/ReloadLength [NumberValue]
+[DROP POSITION] 297.46 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Stats/MaximumFalloffDistance [IntValue]
+[DROP POSITION] 297.46 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Stats/MinimumFalloffDistance [IntValue]
+[DROP POSITION] 297.46 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Stats/Icon [StringValue]
+[DROP POSITION] 297.46 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/IsReloading [BoolValue]
+[DROP POSITION] 297.46 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/CanShoot [BoolValue]
+[DROP POSITION] 297.46 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Spraying [BoolValue]
+[DROP POSITION] 297.46 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/OnCooldown [BoolValue]
+[DROP POSITION] 297.46 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Controls [Folder]
+[DROP POSITION] 297.46 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Controls/Shoot [StringValue]
+[DROP POSITION] 297.46 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Controls/Reload [StringValue]
+[DROP POSITION] 297.46 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Controls/Store [StringValue]
+[DROP POSITION] 297.46 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Controls/Drop [StringValue]
+[DROP POSITION] 297.46 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Controls/Aim [StringValue]
+[DROP POSITION] 297.46 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Animations [Folder]
+[DROP POSITION] 297.46 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Animations/Shoot [Animation]
+[DROP POSITION] 297.46 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Animations/Run [Animation]
+[DROP POSITION] 297.46 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Animations/Idle [Animation]
+[DROP POSITION] 297.46 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Animations/Reload [Animation]
+[DROP POSITION] 297.46 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle [MeshPart]
+[DROP POSITION] 5.56 units | -292.19, 26.32, 26.21
+[DROP NODE] Workspace/Tarantula/Handle/Skorpion_Bolt [MeshPart]
+[DROP POSITION] 5.81 units | -291.64, 26.59, 26.38
+[DROP NODE] Workspace/Tarantula/Handle/Skorpion_Bolt/Weld [Weld]
+[DROP POSITION] 297.46 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Skorpion_Grip [MeshPart]
+[DROP POSITION] 5.44 units | -292.96, 25.79, 25.98
+[DROP NODE] Workspace/Tarantula/Handle/Skorpion_Grip/Weld [Weld]
+[DROP POSITION] 297.46 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Mag [MeshPart]
+[DROP POSITION] 6.00 units | -292.00, 25.85, 26.26
+[DROP NODE] Workspace/Tarantula/Handle/Mag/Weld [Weld]
+[DROP POSITION] 297.46 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Skorpion_Stock [MeshPart]
+[DROP POSITION] 5.55 units | -292.13, 26.42, 26.23
+[DROP NODE] Workspace/Tarantula/Handle/Skorpion_Stock/Weld [Weld]
+[DROP POSITION] 297.46 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Skorpion_Trigger [MeshPart]
+[DROP POSITION] 5.45 units | -292.60, 26.10, 26.09
+[DROP NODE] Workspace/Tarantula/Handle/Skorpion_Trigger/Weld [Weld]
+[DROP POSITION] 297.46 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Empty [Sound]
+[DROP POSITION] 297.46 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Reload [Sound]
+[DROP POSITION] 297.46 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Shoot [Sound]
+[DROP POSITION] 297.46 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Muzzle [Part]
+[DROP POSITION] 6.25 units | -291.14, 26.51, 26.52
+[DROP NODE] Workspace/Tarantula/Handle/Muzzle/Flare [BillboardGui]
+[DROP POSITION] 297.46 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Muzzle/Flare/Image [ImageLabel]
+[DROP POSITION] 297.46 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Muzzle/Smoke [ParticleEmitter]
+[DROP POSITION] 297.46 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Muzzle/Casing [ParticleEmitter]
+[DROP POSITION] 297.46 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Muzzle/Weld [ManualWeld]
+[DROP POSITION] 297.46 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Muzzle/Weld [Weld]
+[DROP POSITION] 297.46 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Prox [ProximityPrompt]
+[DROP POSITION] 297.46 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Prox/Prompts [Folder]
+[DROP POSITION] 297.46 units | 0.00, -0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Prox/Prompts/Prompt1 [Folder]
+[DROP POSITION] 297.46 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Prox/Prompts/Prompt1/Key [StringValue]
+[DROP POSITION] 297.46 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Prox/Prompts/Prompt1/ActionText [StringValue]
+[DROP POSITION] 297.46 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Pickup [Configuration]
+[DROP POSITION] 297.46 units | 0.00, 0.00, 0.00
+[DROP MATCH END] Tarantula | Nodes inspected: 56
+[DROP SCAN] Finished. Matching items: 2
+[DROP SCAN] Starting Heavy Rifle / Tarantula scan...
+[DROP MATCH] Workspace/Heavy Rifle [Tool]
+[DROP NODE] Workspace/Heavy Rifle [Tool] | No valid position
+[DROP NODE] Workspace/Heavy Rifle/Stats [Folder]
+[DROP POSITION] 297.30 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Stats/Sellable [BoolValue]
+[DROP POSITION] 297.30 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Stats/Description [StringValue]
+[DROP POSITION] 297.30 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Stats/Price [NumberValue]
+[DROP POSITION] 297.30 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Stats/Damage [IntValue]
+[DROP POSITION] 297.30 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Stats/Firerate [NumberValue]
+[DROP POSITION] 297.30 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Stats/Ammo [IntValue]
+[DROP POSITION] 297.30 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Stats/Mag [IntValue]
+[DROP POSITION] 297.30 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Stats/AmmoType [StringValue]
+[DROP POSITION] 297.30 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Stats/ReloadLength [NumberValue]
+[DROP POSITION] 297.30 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Stats/MaximumFalloffDistance [IntValue]
+[DROP POSITION] 297.30 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Stats/MinimumFalloffDistance [IntValue]
+[DROP POSITION] 297.30 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Stats/Icon [StringValue]
+[DROP POSITION] 297.30 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/IsReloading [BoolValue]
+[DROP POSITION] 297.30 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/CanShoot [BoolValue]
+[DROP POSITION] 297.30 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Spraying [BoolValue]
+[DROP POSITION] 297.30 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/OnCooldown [BoolValue]
+[DROP POSITION] 297.30 units | 0.00, -0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Controls [Folder]
+[DROP POSITION] 297.30 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Controls/Shoot [StringValue]
+[DROP POSITION] 297.30 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Controls/Reload [StringValue]
+[DROP POSITION] 297.30 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Controls/Store [StringValue]
+[DROP POSITION] 297.30 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Controls/Drop [StringValue]
+[DROP POSITION] 297.29 units | 0.00, 0.00, 0.09
+[DROP NODE] Workspace/Heavy Rifle/Controls/Aim [StringValue]
+[DROP POSITION] 297.30 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle [MeshPart]
+[DROP POSITION] 5.14 units | -293.16, 25.89, 25.61
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cylinder.022 [MeshPart]
+[DROP POSITION] 6.22 units | -290.92, 26.41, 26.12
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cylinder.022/Weld [ManualWeld]
+[DROP POSITION] 297.30 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cylinder.021 [MeshPart]
+[DROP POSITION] 6.55 units | -290.56, 26.34, 26.21
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cylinder.021/Weld [ManualWeld]
+[DROP POSITION] 297.30 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cylinder.020 [MeshPart]
+[DROP POSITION] 6.19 units | -291.12, 26.22, 26.09
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cylinder.020/Weld [ManualWeld]
+[DROP POSITION] 297.30 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cylinder.019 [MeshPart]
+[DROP POSITION] 6.48 units | -290.65, 26.34, 26.19
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cylinder.019/Weld [ManualWeld]
+[DROP POSITION] 297.30 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.075 [MeshPart]
+[DROP POSITION] 6.18 units | -290.89, 26.52, 26.12
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.075/Weld [ManualWeld]
+[DROP POSITION] 297.30 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.074 [MeshPart]
+[DROP POSITION] 4.95 units | -293.20, 26.09, 25.58
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.074/Weld [ManualWeld]
+[DROP POSITION] 297.30 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.073 [MeshPart]
+[DROP POSITION] 5.02 units | -293.14, 26.05, 25.59
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.073/Weld [ManualWeld]
+[DROP POSITION] 297.30 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.072 [MeshPart]
+[DROP POSITION] 5.24 units | -292.57, 26.16, 25.73
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.072/Weld [ManualWeld]
+[DROP POSITION] 297.30 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.071 [MeshPart]
+[DROP POSITION] 4.80 units | -293.13, 26.45, 25.70
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.071/Weld [ManualWeld]
+[DROP POSITION] 297.30 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.070 [MeshPart]
+[DROP POSITION] 4.78 units | -293.13, 26.47, 25.70
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.070/Weld [ManualWeld]
+[DROP POSITION] 297.30 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.069 [MeshPart]
+[DROP POSITION] 5.03 units | -292.46, 26.55, 25.72
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.069/Weld [ManualWeld]
+[DROP POSITION] 297.30 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.068 [MeshPart]
+[DROP POSITION] 4.41 units | -293.47, 26.62, 25.46
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.068/Weld [ManualWeld]
+[DROP POSITION] 297.30 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.067 [MeshPart]
+[DROP POSITION] 4.40 units | -293.41, 26.61, 25.41
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.067/Weld [ManualWeld]
+[DROP POSITION] 297.30 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.066 [MeshPart]
+[DROP POSITION] 4.47 units | -293.44, 26.63, 25.54
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.066/Weld [ManualWeld]
+[DROP POSITION] 297.30 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Mag [MeshPart]
+[DROP POSITION] 5.54 units | -292.48, 25.84, 25.78
+[DROP NODE] Workspace/Heavy Rifle/Handle/Mag/Weld [ManualWeld]
+[DROP POSITION] 297.30 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.064 [MeshPart]
+[DROP POSITION] 4.38 units | -294.62, 26.17, 25.22
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.064/Weld [ManualWeld]
+[DROP POSITION] 297.30 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.063 [MeshPart]
+[DROP POSITION] 5.67 units | -291.87, 26.19, 25.90
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.063/Weld [ManualWeld]
+[DROP POSITION] 297.30 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.062 [MeshPart]
+[DROP POSITION] 5.66 units | -291.74, 26.33, 25.92
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.062/Weld [ManualWeld]
+[DROP POSITION] 297.30 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.061 [MeshPart]
+[DROP POSITION] 4.72 units | -293.14, 26.50, 25.63
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.061/Weld [ManualWeld]
+[DROP POSITION] 297.30 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.060 [MeshPart]
+[DROP POSITION] 4.90 units | -292.93, 26.34, 25.62
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.060/Weld [ManualWeld]
+[DROP POSITION] 297.30 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Shoot [Sound]
+[DROP POSITION] 297.30 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Reload [Sound]
+[DROP POSITION] 297.30 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Empty [Sound]
+[DROP POSITION] 297.30 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Muzzle [Part]
+[DROP POSITION] 7.01 units | -290.00, 26.33, 26.36
+[DROP NODE] Workspace/Heavy Rifle/Handle/Muzzle/Flare [BillboardGui]
+[DROP POSITION] 297.30 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Muzzle/Flare/Image [ImageLabel]
+[DROP POSITION] 297.30 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Muzzle/Smoke [ParticleEmitter]
+[DROP POSITION] 297.30 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Muzzle/Casing [ParticleEmitter]
+[DROP POSITION] 297.30 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Muzzle/Weld [Weld]
+[DROP POSITION] 297.30 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Muzzle/Weld [Weld]
+[DROP POSITION] 297.30 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Weld [ManualWeld]
+[DROP POSITION] 297.30 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Prox [ProximityPrompt]
+[DROP POSITION] 297.30 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Prox/Prompts [Folder]
+[DROP POSITION] 297.30 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Prox/Prompts/Prompt1 [Folder]
+[DROP POSITION] 297.30 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Prox/Prompts/Prompt1/Key [StringValue]
+[DROP POSITION] 297.30 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Prox/Prompts/Prompt1/ActionText [StringValue]
+[DROP POSITION] 297.30 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Pickup [Configuration] | No valid position
+[DROP NODE] Workspace/Heavy Rifle/Animations [Folder] | No valid position
+[DROP NODE] Workspace/Heavy Rifle/Animations/Shoot [Animation]
+[DROP POSITION] 297.30 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Animations/Run [Animation]
+[DROP POSITION] 297.30 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Animations/Idle [Animation]
+[DROP POSITION] 297.30 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Animations/Reload [Animation]
+[DROP POSITION] 297.30 units | 0.00, 0.00, 0.00
+[DROP MATCH END] Heavy Rifle | Nodes inspected: 87
+[DROP MATCH] Workspace/Tarantula [Tool]
+[DROP NODE] Workspace/Tarantula [Tool] | No valid position
+[DROP NODE] Workspace/Tarantula/Stats [Folder]
+[DROP POSITION] 297.30 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Stats/Sellable [BoolValue]
+[DROP POSITION] 297.30 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Stats/Description [StringValue]
+[DROP POSITION] 297.30 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Stats/Price [NumberValue]
+[DROP POSITION] 297.30 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Stats/Damage [IntValue]
+[DROP POSITION] 297.30 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Stats/Firerate [NumberValue]
+[DROP POSITION] 297.30 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Stats/Ammo [IntValue]
+[DROP POSITION] 297.30 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Stats/Mag [IntValue]
+[DROP POSITION] 297.30 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Stats/AmmoType [StringValue]
+[DROP POSITION] 297.30 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Stats/ReloadLength [NumberValue]
+[DROP POSITION] 297.30 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Stats/MaximumFalloffDistance [IntValue]
+[DROP POSITION] 297.30 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Stats/MinimumFalloffDistance [IntValue]
+[DROP POSITION] 297.30 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Stats/Icon [StringValue]
+[DROP POSITION] 297.30 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/IsReloading [BoolValue]
+[DROP POSITION] 297.30 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/CanShoot [BoolValue]
+[DROP POSITION] 297.30 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Spraying [BoolValue]
+[DROP POSITION] 297.30 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/OnCooldown [BoolValue]
+[DROP POSITION] 297.30 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Controls [Folder]
+[DROP POSITION] 297.30 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Controls/Shoot [StringValue]
+[DROP POSITION] 297.30 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Controls/Reload [StringValue]
+[DROP POSITION] 297.30 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Controls/Store [StringValue]
+[DROP POSITION] 297.30 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Controls/Drop [StringValue]
+[DROP POSITION] 297.30 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Controls/Aim [StringValue]
+[DROP POSITION] 297.30 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Animations [Folder]
+[DROP POSITION] 297.30 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Animations/Shoot [Animation]
+[DROP POSITION] 297.30 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Animations/Run [Animation]
+[DROP POSITION] 297.30 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Animations/Idle [Animation]
+[DROP POSITION] 297.30 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Animations/Reload [Animation]
+[DROP POSITION] 297.30 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle [MeshPart]
+[DROP POSITION] 5.60 units | -292.19, 26.32, 26.21
+[DROP NODE] Workspace/Tarantula/Handle/Skorpion_Bolt [MeshPart]
+[DROP POSITION] 5.84 units | -291.64, 26.59, 26.38
+[DROP NODE] Workspace/Tarantula/Handle/Skorpion_Bolt/Weld [Weld]
+[DROP POSITION] 297.30 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Skorpion_Grip [MeshPart]
+[DROP POSITION] 5.49 units | -292.96, 25.79, 25.98
+[DROP NODE] Workspace/Tarantula/Handle/Skorpion_Grip/Weld [Weld]
+[DROP POSITION] 297.30 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Mag [MeshPart]
+[DROP POSITION] 6.03 units | -292.00, 25.85, 26.26
+[DROP NODE] Workspace/Tarantula/Handle/Mag/Weld [Weld]
+[DROP POSITION] 297.30 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Skorpion_Stock [MeshPart]
+[DROP POSITION] 5.59 units | -292.13, 26.42, 26.23
+[DROP NODE] Workspace/Tarantula/Handle/Skorpion_Stock/Weld [Weld]
+[DROP POSITION] 297.30 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Skorpion_Trigger [MeshPart]
+[DROP POSITION] 5.49 units | -292.60, 26.10, 26.09
+[DROP NODE] Workspace/Tarantula/Handle/Skorpion_Trigger/Weld [Weld]
+[DROP POSITION] 297.30 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Empty [Sound]
+[DROP POSITION] 297.30 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Reload [Sound]
+[DROP POSITION] 297.30 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Shoot [Sound]
+[DROP POSITION] 297.30 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Muzzle [Part]
+[DROP POSITION] 6.27 units | -291.14, 26.51, 26.52
+[DROP NODE] Workspace/Tarantula/Handle/Muzzle/Flare [BillboardGui]
+[DROP POSITION] 297.30 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Muzzle/Flare/Image [ImageLabel]
+[DROP POSITION] 297.30 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Muzzle/Smoke [ParticleEmitter]
+[DROP POSITION] 297.30 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Muzzle/Casing [ParticleEmitter]
+[DROP POSITION] 297.30 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Muzzle/Weld [ManualWeld]
+[DROP POSITION] 297.30 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Muzzle/Weld [Weld]
+[DROP POSITION] 297.30 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Prox [ProximityPrompt]
+[DROP POSITION] 297.30 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Prox/Prompts [Folder]
+[DROP POSITION] 297.30 units | 0.00, -0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Prox/Prompts/Prompt1 [Folder]
+[DROP POSITION] 297.30 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Prox/Prompts/Prompt1/Key [StringValue]
+[DROP POSITION] 297.30 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Prox/Prompts/Prompt1/ActionText [StringValue]
+[DROP POSITION] 297.30 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Pickup [Configuration]
+[DROP POSITION] 297.30 units | 0.00, 0.00, 0.00
+[DROP MATCH END] Tarantula | Nodes inspected: 56
+[DROP SCAN] Finished. Matching items: 2
+[DROP SCAN] Starting Heavy Rifle / Tarantula scan...
+[DROP MATCH] Workspace/Heavy Rifle [Tool]
+[DROP NODE] Workspace/Heavy Rifle [Tool] | No valid position
+[DROP NODE] Workspace/Heavy Rifle/Stats [Folder]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Stats/Sellable [BoolValue]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Stats/Description [StringValue]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Stats/Price [NumberValue]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Stats/Damage [IntValue]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Stats/Firerate [NumberValue]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Stats/Ammo [IntValue]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Stats/Mag [IntValue]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Stats/AmmoType [StringValue]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Stats/ReloadLength [NumberValue]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Stats/MaximumFalloffDistance [IntValue]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Stats/MinimumFalloffDistance [IntValue]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Stats/Icon [StringValue]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/IsReloading [BoolValue]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/CanShoot [BoolValue]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Spraying [BoolValue]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/OnCooldown [BoolValue]
+[DROP POSITION] 297.37 units | 0.00, -0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Controls [Folder]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Controls/Shoot [StringValue]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Controls/Reload [StringValue]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Controls/Store [StringValue]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Controls/Drop [StringValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.09
+[DROP NODE] Workspace/Heavy Rifle/Controls/Aim [StringValue]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle [MeshPart]
+[DROP POSITION] 5.05 units | -293.16, 25.89, 25.61
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cylinder.022 [MeshPart]
+[DROP POSITION] 6.14 units | -290.92, 26.41, 26.12
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cylinder.022/Weld [ManualWeld]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cylinder.021 [MeshPart]
+[DROP POSITION] 6.47 units | -290.56, 26.34, 26.21
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cylinder.021/Weld [ManualWeld]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cylinder.020 [MeshPart]
+[DROP POSITION] 6.11 units | -291.12, 26.22, 26.09
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cylinder.020/Weld [ManualWeld]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cylinder.019 [MeshPart]
+[DROP POSITION] 6.40 units | -290.65, 26.34, 26.19
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cylinder.019/Weld [ManualWeld]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.075 [MeshPart]
+[DROP POSITION] 6.10 units | -290.89, 26.52, 26.12
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.075/Weld [ManualWeld]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.074 [MeshPart]
+[DROP POSITION] 4.86 units | -293.20, 26.09, 25.58
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.074/Weld [ManualWeld]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.073 [MeshPart]
+[DROP POSITION] 4.93 units | -293.14, 26.05, 25.59
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.073/Weld [ManualWeld]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.072 [MeshPart]
+[DROP POSITION] 5.15 units | -292.57, 26.16, 25.73
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.072/Weld [ManualWeld]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.071 [MeshPart]
+[DROP POSITION] 4.70 units | -293.13, 26.45, 25.70
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.071/Weld [ManualWeld]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.070 [MeshPart]
+[DROP POSITION] 4.68 units | -293.13, 26.47, 25.70
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.070/Weld [ManualWeld]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.069 [MeshPart]
+[DROP POSITION] 4.93 units | -292.46, 26.55, 25.72
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.069/Weld [ManualWeld]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.068 [MeshPart]
+[DROP POSITION] 4.30 units | -293.47, 26.62, 25.46
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.068/Weld [ManualWeld]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.067 [MeshPart]
+[DROP POSITION] 4.30 units | -293.41, 26.61, 25.41
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.067/Weld [ManualWeld]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.066 [MeshPart]
+[DROP POSITION] 4.36 units | -293.44, 26.63, 25.54
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.066/Weld [ManualWeld]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Mag [MeshPart]
+[DROP POSITION] 5.45 units | -292.48, 25.84, 25.78
+[DROP NODE] Workspace/Heavy Rifle/Handle/Mag/Weld [ManualWeld]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.064 [MeshPart]
+[DROP POSITION] 4.28 units | -294.62, 26.17, 25.22
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.064/Weld [ManualWeld]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.063 [MeshPart]
+[DROP POSITION] 5.58 units | -291.87, 26.19, 25.90
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.063/Weld [ManualWeld]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.062 [MeshPart]
+[DROP POSITION] 5.58 units | -291.74, 26.33, 25.92
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.062/Weld [ManualWeld]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.061 [MeshPart]
+[DROP POSITION] 4.61 units | -293.14, 26.50, 25.63
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.061/Weld [ManualWeld]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.060 [MeshPart]
+[DROP POSITION] 4.81 units | -292.93, 26.34, 25.62
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.060/Weld [ManualWeld]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Shoot [Sound]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Reload [Sound]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Empty [Sound]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Muzzle [Part]
+[DROP POSITION] 6.94 units | -290.00, 26.33, 26.36
+[DROP NODE] Workspace/Heavy Rifle/Handle/Muzzle/Flare [BillboardGui]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Muzzle/Flare/Image [ImageLabel]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Muzzle/Smoke [ParticleEmitter]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Muzzle/Casing [ParticleEmitter]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Muzzle/Weld [Weld]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Muzzle/Weld [Weld]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Weld [ManualWeld]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Prox [ProximityPrompt]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Prox/Prompts [Folder]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Prox/Prompts/Prompt1 [Folder]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Prox/Prompts/Prompt1/Key [StringValue]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Prox/Prompts/Prompt1/ActionText [StringValue]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Pickup [Configuration] | No valid position
+[DROP NODE] Workspace/Heavy Rifle/Animations [Folder] | No valid position
+[DROP NODE] Workspace/Heavy Rifle/Animations/Shoot [Animation]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Animations/Run [Animation]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Animations/Idle [Animation]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Animations/Reload [Animation]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP MATCH END] Heavy Rifle | Nodes inspected: 87
+[DROP MATCH] Workspace/Tarantula [Tool]
+[DROP NODE] Workspace/Tarantula [Tool] | No valid position
+[DROP NODE] Workspace/Tarantula/Stats [Folder]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Stats/Sellable [BoolValue]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Stats/Description [StringValue]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Stats/Price [NumberValue]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Stats/Damage [IntValue]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Stats/Firerate [NumberValue]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Stats/Ammo [IntValue]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Stats/Mag [IntValue]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Stats/AmmoType [StringValue]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Stats/ReloadLength [NumberValue]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Stats/MaximumFalloffDistance [IntValue]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Stats/MinimumFalloffDistance [IntValue]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Stats/Icon [StringValue]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/IsReloading [BoolValue]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/CanShoot [BoolValue]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Spraying [BoolValue]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/OnCooldown [BoolValue]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Controls [Folder]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Controls/Shoot [StringValue]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Controls/Reload [StringValue]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Controls/Store [StringValue]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Controls/Drop [StringValue]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Controls/Aim [StringValue]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Animations [Folder]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Animations/Shoot [Animation]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Animations/Run [Animation]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Animations/Idle [Animation]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Animations/Reload [Animation]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle [MeshPart]
+[DROP POSITION] 5.50 units | -292.19, 26.32, 26.21
+[DROP NODE] Workspace/Tarantula/Handle/Skorpion_Bolt [MeshPart]
+[DROP POSITION] 5.74 units | -291.64, 26.59, 26.38
+[DROP NODE] Workspace/Tarantula/Handle/Skorpion_Bolt/Weld [Weld]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Skorpion_Grip [MeshPart]
+[DROP POSITION] 5.39 units | -292.96, 25.79, 25.98
+[DROP NODE] Workspace/Tarantula/Handle/Skorpion_Grip/Weld [Weld]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Mag [MeshPart]
+[DROP POSITION] 5.93 units | -292.00, 25.85, 26.26
+[DROP NODE] Workspace/Tarantula/Handle/Mag/Weld [Weld]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Skorpion_Stock [MeshPart]
+[DROP POSITION] 5.48 units | -292.13, 26.42, 26.23
+[DROP NODE] Workspace/Tarantula/Handle/Skorpion_Stock/Weld [Weld]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Skorpion_Trigger [MeshPart]
+[DROP POSITION] 5.39 units | -292.60, 26.10, 26.09
+[DROP NODE] Workspace/Tarantula/Handle/Skorpion_Trigger/Weld [Weld]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Empty [Sound]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Reload [Sound]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Shoot [Sound]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Muzzle [Part]
+[DROP POSITION] 6.17 units | -291.14, 26.51, 26.52
+[DROP NODE] Workspace/Tarantula/Handle/Muzzle/Flare [BillboardGui]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Muzzle/Flare/Image [ImageLabel]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Muzzle/Smoke [ParticleEmitter]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Muzzle/Casing [ParticleEmitter]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Muzzle/Weld [ManualWeld]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Muzzle/Weld [Weld]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Prox [ProximityPrompt]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Prox/Prompts [Folder]
+[DROP POSITION] 297.37 units | 0.00, -0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Prox/Prompts/Prompt1 [Folder]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Prox/Prompts/Prompt1/Key [StringValue]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Prox/Prompts/Prompt1/ActionText [StringValue]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Pickup [Configuration]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP MATCH END] Tarantula | Nodes inspected: 56
+[DROP SCAN] Finished. Matching items: 2
+[DROP SCAN] Starting Heavy Rifle / Tarantula scan...
+[DROP MATCH] Workspace/Heavy Rifle [Tool]
+[DROP NODE] Workspace/Heavy Rifle [Tool] | No valid position
+[DROP NODE] Workspace/Heavy Rifle/Stats [Folder]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Stats/Sellable [BoolValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Stats/Description [StringValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Stats/Price [NumberValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Stats/Damage [IntValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Stats/Firerate [NumberValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Stats/Ammo [IntValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Stats/Mag [IntValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Stats/AmmoType [StringValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Stats/ReloadLength [NumberValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Stats/MaximumFalloffDistance [IntValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Stats/MinimumFalloffDistance [IntValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Stats/Icon [StringValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/IsReloading [BoolValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/CanShoot [BoolValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Spraying [BoolValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/OnCooldown [BoolValue]
+[DROP POSITION] 297.36 units | 0.00, -0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Controls [Folder]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Controls/Shoot [StringValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Controls/Reload [StringValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Controls/Store [StringValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Controls/Drop [StringValue]
+[DROP POSITION] 297.35 units | 0.00, 0.00, 0.09
+[DROP NODE] Workspace/Heavy Rifle/Controls/Aim [StringValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle [MeshPart]
+[DROP POSITION] 5.04 units | -293.16, 25.89, 25.61
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cylinder.022 [MeshPart]
+[DROP POSITION] 6.13 units | -290.92, 26.41, 26.12
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cylinder.022/Weld [ManualWeld]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cylinder.021 [MeshPart]
+[DROP POSITION] 6.46 units | -290.56, 26.34, 26.21
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cylinder.021/Weld [ManualWeld]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cylinder.020 [MeshPart]
+[DROP POSITION] 6.09 units | -291.12, 26.22, 26.09
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cylinder.020/Weld [ManualWeld]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cylinder.019 [MeshPart]
+[DROP POSITION] 6.38 units | -290.65, 26.34, 26.19
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cylinder.019/Weld [ManualWeld]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.075 [MeshPart]
+[DROP POSITION] 6.09 units | -290.89, 26.52, 26.12
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.075/Weld [ManualWeld]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.074 [MeshPart]
+[DROP POSITION] 4.85 units | -293.20, 26.09, 25.58
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.074/Weld [ManualWeld]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.073 [MeshPart]
+[DROP POSITION] 4.91 units | -293.14, 26.05, 25.59
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.073/Weld [ManualWeld]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.072 [MeshPart]
+[DROP POSITION] 5.14 units | -292.57, 26.16, 25.73
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.072/Weld [ManualWeld]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.071 [MeshPart]
+[DROP POSITION] 4.68 units | -293.13, 26.45, 25.70
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.071/Weld [ManualWeld]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.070 [MeshPart]
+[DROP POSITION] 4.66 units | -293.13, 26.47, 25.70
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.070/Weld [ManualWeld]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.069 [MeshPart]
+[DROP POSITION] 4.92 units | -292.46, 26.55, 25.72
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.069/Weld [ManualWeld]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.068 [MeshPart]
+[DROP POSITION] 4.29 units | -293.47, 26.62, 25.46
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.068/Weld [ManualWeld]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.067 [MeshPart]
+[DROP POSITION] 4.29 units | -293.41, 26.61, 25.41
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.067/Weld [ManualWeld]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.066 [MeshPart]
+[DROP POSITION] 4.34 units | -293.44, 26.63, 25.54
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.066/Weld [ManualWeld]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Mag [MeshPart]
+[DROP POSITION] 5.44 units | -292.48, 25.84, 25.78
+[DROP NODE] Workspace/Heavy Rifle/Handle/Mag/Weld [ManualWeld]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.064 [MeshPart]
+[DROP POSITION] 4.27 units | -294.62, 26.17, 25.22
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.064/Weld [ManualWeld]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.063 [MeshPart]
+[DROP POSITION] 5.57 units | -291.87, 26.19, 25.90
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.063/Weld [ManualWeld]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.062 [MeshPart]
+[DROP POSITION] 5.56 units | -291.74, 26.33, 25.92
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.062/Weld [ManualWeld]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.061 [MeshPart]
+[DROP POSITION] 4.60 units | -293.14, 26.50, 25.63
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.061/Weld [ManualWeld]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.060 [MeshPart]
+[DROP POSITION] 4.80 units | -292.93, 26.34, 25.62
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.060/Weld [ManualWeld]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Shoot [Sound]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Reload [Sound]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Empty [Sound]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Muzzle [Part]
+[DROP POSITION] 6.92 units | -290.00, 26.33, 26.36
+[DROP NODE] Workspace/Heavy Rifle/Handle/Muzzle/Flare [BillboardGui]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Muzzle/Flare/Image [ImageLabel]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Muzzle/Smoke [ParticleEmitter]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Muzzle/Casing [ParticleEmitter]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Muzzle/Weld [Weld]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Muzzle/Weld [Weld]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Weld [ManualWeld]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Prox [ProximityPrompt]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Prox/Prompts [Folder]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Prox/Prompts/Prompt1 [Folder]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Prox/Prompts/Prompt1/Key [StringValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Prox/Prompts/Prompt1/ActionText [StringValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Pickup [Configuration] | No valid position
+[DROP NODE] Workspace/Heavy Rifle/Animations [Folder] | No valid position
+[DROP NODE] Workspace/Heavy Rifle/Animations/Shoot [Animation]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Animations/Run [Animation]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Animations/Idle [Animation]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Animations/Reload [Animation]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP MATCH END] Heavy Rifle | Nodes inspected: 87
+[DROP MATCH] Workspace/Tarantula [Tool]
+[DROP NODE] Workspace/Tarantula [Tool] | No valid position
+[DROP NODE] Workspace/Tarantula/Stats [Folder]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Stats/Sellable [BoolValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Stats/Description [StringValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Stats/Price [NumberValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Stats/Damage [IntValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Stats/Firerate [NumberValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Stats/Ammo [IntValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Stats/Mag [IntValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Stats/AmmoType [StringValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Stats/ReloadLength [NumberValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Stats/MaximumFalloffDistance [IntValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Stats/MinimumFalloffDistance [IntValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Stats/Icon [StringValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/IsReloading [BoolValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/CanShoot [BoolValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Spraying [BoolValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/OnCooldown [BoolValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Controls [Folder]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Controls/Shoot [StringValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Controls/Reload [StringValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Controls/Store [StringValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Controls/Drop [StringValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Controls/Aim [StringValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Animations [Folder]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Animations/Shoot [Animation]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Animations/Run [Animation]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Animations/Idle [Animation]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Animations/Reload [Animation]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle [MeshPart]
+[DROP POSITION] 5.48 units | -292.19, 26.32, 26.21
+[DROP NODE] Workspace/Tarantula/Handle/Skorpion_Bolt [MeshPart]
+[DROP POSITION] 5.72 units | -291.64, 26.59, 26.38
+[DROP NODE] Workspace/Tarantula/Handle/Skorpion_Bolt/Weld [Weld]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Skorpion_Grip [MeshPart]
+[DROP POSITION] 5.38 units | -292.96, 25.79, 25.98
+[DROP NODE] Workspace/Tarantula/Handle/Skorpion_Grip/Weld [Weld]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Mag [MeshPart]
+[DROP POSITION] 5.92 units | -292.00, 25.85, 26.26
+[DROP NODE] Workspace/Tarantula/Handle/Mag/Weld [Weld]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Skorpion_Stock [MeshPart]
+[DROP POSITION] 5.47 units | -292.13, 26.42, 26.23
+[DROP NODE] Workspace/Tarantula/Handle/Skorpion_Stock/Weld [Weld]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Skorpion_Trigger [MeshPart]
+[DROP POSITION] 5.37 units | -292.60, 26.10, 26.09
+[DROP NODE] Workspace/Tarantula/Handle/Skorpion_Trigger/Weld [Weld]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Empty [Sound]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Reload [Sound]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Shoot [Sound]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Muzzle [Part]
+[DROP POSITION] 6.15 units | -291.14, 26.51, 26.52
+[DROP NODE] Workspace/Tarantula/Handle/Muzzle/Flare [BillboardGui]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Muzzle/Flare/Image [ImageLabel]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Muzzle/Smoke [ParticleEmitter]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Muzzle/Casing [ParticleEmitter]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Muzzle/Weld [ManualWeld]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Muzzle/Weld [Weld]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Prox [ProximityPrompt]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Prox/Prompts [Folder]
+[DROP POSITION] 297.36 units | 0.00, -0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Prox/Prompts/Prompt1 [Folder]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Prox/Prompts/Prompt1/Key [StringValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Prox/Prompts/Prompt1/ActionText [StringValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Pickup [Configuration]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP MATCH END] Tarantula | Nodes inspected: 56
+[DROP SCAN] Finished. Matching items: 2
+[DROP SCAN] Starting Heavy Rifle / Tarantula scan...
+[DROP MATCH] Workspace/Heavy Rifle [Tool]
+[DROP NODE] Workspace/Heavy Rifle [Tool] | No valid position
+[DROP NODE] Workspace/Heavy Rifle/Stats [Folder]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Stats/Sellable [BoolValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Stats/Description [StringValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Stats/Price [NumberValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Stats/Damage [IntValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Stats/Firerate [NumberValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Stats/Ammo [IntValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Stats/Mag [IntValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Stats/AmmoType [StringValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Stats/ReloadLength [NumberValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Stats/MaximumFalloffDistance [IntValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Stats/MinimumFalloffDistance [IntValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Stats/Icon [StringValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/IsReloading [BoolValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/CanShoot [BoolValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Spraying [BoolValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/OnCooldown [BoolValue]
+[DROP POSITION] 297.36 units | 0.00, -0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Controls [Folder]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Controls/Shoot [StringValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Controls/Reload [StringValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Controls/Store [StringValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Controls/Drop [StringValue]
+[DROP POSITION] 297.35 units | 0.00, 0.00, 0.09
+[DROP NODE] Workspace/Heavy Rifle/Controls/Aim [StringValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle [MeshPart]
+[DROP POSITION] 5.04 units | -293.16, 25.89, 25.61
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cylinder.022 [MeshPart]
+[DROP POSITION] 6.13 units | -290.92, 26.41, 26.12
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cylinder.022/Weld [ManualWeld]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cylinder.021 [MeshPart]
+[DROP POSITION] 6.46 units | -290.56, 26.34, 26.21
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cylinder.021/Weld [ManualWeld]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cylinder.020 [MeshPart]
+[DROP POSITION] 6.09 units | -291.12, 26.22, 26.09
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cylinder.020/Weld [ManualWeld]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cylinder.019 [MeshPart]
+[DROP POSITION] 6.38 units | -290.65, 26.34, 26.19
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cylinder.019/Weld [ManualWeld]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.075 [MeshPart]
+[DROP POSITION] 6.09 units | -290.89, 26.52, 26.12
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.075/Weld [ManualWeld]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.074 [MeshPart]
+[DROP POSITION] 4.85 units | -293.20, 26.09, 25.58
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.074/Weld [ManualWeld]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.073 [MeshPart]
+[DROP POSITION] 4.92 units | -293.14, 26.05, 25.59
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.073/Weld [ManualWeld]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.072 [MeshPart]
+[DROP POSITION] 5.14 units | -292.57, 26.16, 25.73
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.072/Weld [ManualWeld]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.071 [MeshPart]
+[DROP POSITION] 4.68 units | -293.13, 26.45, 25.70
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.071/Weld [ManualWeld]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.070 [MeshPart]
+[DROP POSITION] 4.66 units | -293.13, 26.47, 25.70
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.070/Weld [ManualWeld]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.069 [MeshPart]
+[DROP POSITION] 4.92 units | -292.46, 26.55, 25.72
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.069/Weld [ManualWeld]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.068 [MeshPart]
+[DROP POSITION] 4.29 units | -293.47, 26.62, 25.46
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.068/Weld [ManualWeld]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.067 [MeshPart]
+[DROP POSITION] 4.29 units | -293.41, 26.61, 25.41
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.067/Weld [ManualWeld]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.066 [MeshPart]
+[DROP POSITION] 4.35 units | -293.44, 26.63, 25.54
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.066/Weld [ManualWeld]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Mag [MeshPart]
+[DROP POSITION] 5.44 units | -292.48, 25.84, 25.78
+[DROP NODE] Workspace/Heavy Rifle/Handle/Mag/Weld [ManualWeld]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.064 [MeshPart]
+[DROP POSITION] 4.27 units | -294.62, 26.17, 25.22
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.064/Weld [ManualWeld]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.063 [MeshPart]
+[DROP POSITION] 5.57 units | -291.87, 26.19, 25.90
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.063/Weld [ManualWeld]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.062 [MeshPart]
+[DROP POSITION] 5.56 units | -291.74, 26.33, 25.92
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.062/Weld [ManualWeld]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.061 [MeshPart]
+[DROP POSITION] 4.60 units | -293.14, 26.50, 25.63
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.061/Weld [ManualWeld]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.060 [MeshPart]
+[DROP POSITION] 4.80 units | -292.93, 26.34, 25.62
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.060/Weld [ManualWeld]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Shoot [Sound]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Reload [Sound]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Empty [Sound]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Muzzle [Part]
+[DROP POSITION] 6.92 units | -290.00, 26.33, 26.36
+[DROP NODE] Workspace/Heavy Rifle/Handle/Muzzle/Flare [BillboardGui]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Muzzle/Flare/Image [ImageLabel]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Muzzle/Smoke [ParticleEmitter]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Muzzle/Casing [ParticleEmitter]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Muzzle/Weld [Weld]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Muzzle/Weld [Weld]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Weld [ManualWeld]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Prox [ProximityPrompt]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Prox/Prompts [Folder]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Prox/Prompts/Prompt1 [Folder]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Prox/Prompts/Prompt1/Key [StringValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Prox/Prompts/Prompt1/ActionText [StringValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Pickup [Configuration] | No valid position
+[DROP NODE] Workspace/Heavy Rifle/Animations [Folder] | No valid position
+[DROP NODE] Workspace/Heavy Rifle/Animations/Shoot [Animation]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Animations/Run [Animation]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Animations/Idle [Animation]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Animations/Reload [Animation]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP MATCH END] Heavy Rifle | Nodes inspected: 87
+[DROP MATCH] Workspace/Tarantula [Tool]
+[DROP NODE] Workspace/Tarantula [Tool] | No valid position
+[DROP NODE] Workspace/Tarantula/Stats [Folder]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Stats/Sellable [BoolValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Stats/Description [StringValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Stats/Price [NumberValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Stats/Damage [IntValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Stats/Firerate [NumberValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Stats/Ammo [IntValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Stats/Mag [IntValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Stats/AmmoType [StringValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Stats/ReloadLength [NumberValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Stats/MaximumFalloffDistance [IntValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Stats/MinimumFalloffDistance [IntValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Stats/Icon [StringValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/IsReloading [BoolValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/CanShoot [BoolValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Spraying [BoolValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/OnCooldown [BoolValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Controls [Folder]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Controls/Shoot [StringValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Controls/Reload [StringValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Controls/Store [StringValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Controls/Drop [StringValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Controls/Aim [StringValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Animations [Folder]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Animations/Shoot [Animation]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Animations/Run [Animation]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Animations/Idle [Animation]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Animations/Reload [Animation]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle [MeshPart]
+[DROP POSITION] 5.48 units | -292.19, 26.32, 26.21
+[DROP NODE] Workspace/Tarantula/Handle/Skorpion_Bolt [MeshPart]
+[DROP POSITION] 5.72 units | -291.64, 26.59, 26.38
+[DROP NODE] Workspace/Tarantula/Handle/Skorpion_Bolt/Weld [Weld]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Skorpion_Grip [MeshPart]
+[DROP POSITION] 5.38 units | -292.96, 25.79, 25.98
+[DROP NODE] Workspace/Tarantula/Handle/Skorpion_Grip/Weld [Weld]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Mag [MeshPart]
+[DROP POSITION] 5.92 units | -292.00, 25.85, 26.26
+[DROP NODE] Workspace/Tarantula/Handle/Mag/Weld [Weld]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Skorpion_Stock [MeshPart]
+[DROP POSITION] 5.47 units | -292.13, 26.42, 26.23
+[DROP NODE] Workspace/Tarantula/Handle/Skorpion_Stock/Weld [Weld]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Skorpion_Trigger [MeshPart]
+[DROP POSITION] 5.38 units | -292.60, 26.10, 26.09
+[DROP NODE] Workspace/Tarantula/Handle/Skorpion_Trigger/Weld [Weld]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Empty [Sound]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Reload [Sound]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Shoot [Sound]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Muzzle [Part]
+[DROP POSITION] 6.15 units | -291.14, 26.51, 26.52
+[DROP NODE] Workspace/Tarantula/Handle/Muzzle/Flare [BillboardGui]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Muzzle/Flare/Image [ImageLabel]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Muzzle/Smoke [ParticleEmitter]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Muzzle/Casing [ParticleEmitter]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Muzzle/Weld [ManualWeld]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Muzzle/Weld [Weld]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Prox [ProximityPrompt]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Prox/Prompts [Folder]
+[DROP POSITION] 297.36 units | 0.00, -0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Prox/Prompts/Prompt1 [Folder]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Prox/Prompts/Prompt1/Key [StringValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Prox/Prompts/Prompt1/ActionText [StringValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Pickup [Configuration]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP MATCH END] Tarantula | Nodes inspected: 56
+[DROP SCAN] Finished. Matching items: 2
+[DROP SCAN] Starting Heavy Rifle / Tarantula scan...
+[DROP MATCH] Workspace/Heavy Rifle [Tool]
+[DROP NODE] Workspace/Heavy Rifle [Tool] | No valid position
+[DROP NODE] Workspace/Heavy Rifle/Stats [Folder]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Stats/Sellable [BoolValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Stats/Description [StringValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Stats/Price [NumberValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Stats/Damage [IntValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Stats/Firerate [NumberValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Stats/Ammo [IntValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Stats/Mag [IntValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Stats/AmmoType [StringValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Stats/ReloadLength [NumberValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Stats/MaximumFalloffDistance [IntValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Stats/MinimumFalloffDistance [IntValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Stats/Icon [StringValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/IsReloading [BoolValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/CanShoot [BoolValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Spraying [BoolValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/OnCooldown [BoolValue]
+[DROP POSITION] 297.36 units | 0.00, -0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Controls [Folder]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Controls/Shoot [StringValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Controls/Reload [StringValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Controls/Store [StringValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Controls/Drop [StringValue]
+[DROP POSITION] 297.35 units | 0.00, 0.00, 0.09
+[DROP NODE] Workspace/Heavy Rifle/Controls/Aim [StringValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle [MeshPart]
+[DROP POSITION] 5.05 units | -293.16, 25.89, 25.61
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cylinder.022 [MeshPart]
+[DROP POSITION] 6.14 units | -290.92, 26.41, 26.12
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cylinder.022/Weld [ManualWeld]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cylinder.021 [MeshPart]
+[DROP POSITION] 6.47 units | -290.56, 26.34, 26.21
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cylinder.021/Weld [ManualWeld]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cylinder.020 [MeshPart]
+[DROP POSITION] 6.10 units | -291.12, 26.22, 26.09
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cylinder.020/Weld [ManualWeld]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cylinder.019 [MeshPart]
+[DROP POSITION] 6.39 units | -290.65, 26.34, 26.19
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cylinder.019/Weld [ManualWeld]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.075 [MeshPart]
+[DROP POSITION] 6.09 units | -290.89, 26.52, 26.12
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.075/Weld [ManualWeld]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.074 [MeshPart]
+[DROP POSITION] 4.86 units | -293.20, 26.09, 25.58
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.074/Weld [ManualWeld]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.073 [MeshPart]
+[DROP POSITION] 4.92 units | -293.14, 26.05, 25.59
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.073/Weld [ManualWeld]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.072 [MeshPart]
+[DROP POSITION] 5.15 units | -292.57, 26.16, 25.73
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.072/Weld [ManualWeld]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.071 [MeshPart]
+[DROP POSITION] 4.69 units | -293.13, 26.45, 25.70
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.071/Weld [ManualWeld]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.070 [MeshPart]
+[DROP POSITION] 4.67 units | -293.13, 26.47, 25.70
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.070/Weld [ManualWeld]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.069 [MeshPart]
+[DROP POSITION] 4.93 units | -292.46, 26.55, 25.72
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.069/Weld [ManualWeld]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.068 [MeshPart]
+[DROP POSITION] 4.30 units | -293.47, 26.62, 25.46
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.068/Weld [ManualWeld]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.067 [MeshPart]
+[DROP POSITION] 4.30 units | -293.41, 26.61, 25.41
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.067/Weld [ManualWeld]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.066 [MeshPart]
+[DROP POSITION] 4.35 units | -293.44, 26.63, 25.54
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.066/Weld [ManualWeld]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Mag [MeshPart]
+[DROP POSITION] 5.45 units | -292.48, 25.84, 25.78
+[DROP NODE] Workspace/Heavy Rifle/Handle/Mag/Weld [ManualWeld]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.064 [MeshPart]
+[DROP POSITION] 4.28 units | -294.62, 26.17, 25.22
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.064/Weld [ManualWeld]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.063 [MeshPart]
+[DROP POSITION] 5.58 units | -291.87, 26.19, 25.90
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.063/Weld [ManualWeld]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.062 [MeshPart]
+[DROP POSITION] 5.57 units | -291.74, 26.33, 25.92
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.062/Weld [ManualWeld]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.061 [MeshPart]
+[DROP POSITION] 4.61 units | -293.14, 26.50, 25.63
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.061/Weld [ManualWeld]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.060 [MeshPart]
+[DROP POSITION] 4.80 units | -292.93, 26.34, 25.62
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.060/Weld [ManualWeld]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Shoot [Sound]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Reload [Sound]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Empty [Sound]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Muzzle [Part]
+[DROP POSITION] 6.93 units | -290.00, 26.33, 26.36
+[DROP NODE] Workspace/Heavy Rifle/Handle/Muzzle/Flare [BillboardGui]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Muzzle/Flare/Image [ImageLabel]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Muzzle/Smoke [ParticleEmitter]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Muzzle/Casing [ParticleEmitter]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Muzzle/Weld [Weld]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Muzzle/Weld [Weld]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Weld [ManualWeld]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Prox [ProximityPrompt]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Prox/Prompts [Folder]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Prox/Prompts/Prompt1 [Folder]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Prox/Prompts/Prompt1/Key [StringValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Prox/Prompts/Prompt1/ActionText [StringValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Pickup [Configuration] | No valid position
+[DROP NODE] Workspace/Heavy Rifle/Animations [Folder] | No valid position
+[DROP NODE] Workspace/Heavy Rifle/Animations/Shoot [Animation]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Animations/Run [Animation]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Animations/Idle [Animation]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Animations/Reload [Animation]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP MATCH END] Heavy Rifle | Nodes inspected: 87
+[DROP MATCH] Workspace/Tarantula [Tool]
+[DROP NODE] Workspace/Tarantula [Tool] | No valid position
+[DROP NODE] Workspace/Tarantula/Stats [Folder]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Stats/Sellable [BoolValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Stats/Description [StringValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Stats/Price [NumberValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Stats/Damage [IntValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Stats/Firerate [NumberValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Stats/Ammo [IntValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Stats/Mag [IntValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Stats/AmmoType [StringValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Stats/ReloadLength [NumberValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Stats/MaximumFalloffDistance [IntValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Stats/MinimumFalloffDistance [IntValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Stats/Icon [StringValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/IsReloading [BoolValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/CanShoot [BoolValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Spraying [BoolValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/OnCooldown [BoolValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Controls [Folder]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Controls/Shoot [StringValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Controls/Reload [StringValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Controls/Store [StringValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Controls/Drop [StringValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Controls/Aim [StringValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Animations [Folder]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Animations/Shoot [Animation]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Animations/Run [Animation]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Animations/Idle [Animation]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Animations/Reload [Animation]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle [MeshPart]
+[DROP POSITION] 5.49 units | -292.19, 26.32, 26.21
+[DROP NODE] Workspace/Tarantula/Handle/Skorpion_Bolt [MeshPart]
+[DROP POSITION] 5.73 units | -291.64, 26.59, 26.38
+[DROP NODE] Workspace/Tarantula/Handle/Skorpion_Bolt/Weld [Weld]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Skorpion_Grip [MeshPart]
+[DROP POSITION] 5.39 units | -292.96, 25.79, 25.98
+[DROP NODE] Workspace/Tarantula/Handle/Skorpion_Grip/Weld [Weld]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Mag [MeshPart]
+[DROP POSITION] 5.93 units | -292.00, 25.85, 26.26
+[DROP NODE] Workspace/Tarantula/Handle/Mag/Weld [Weld]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Skorpion_Stock [MeshPart]
+[DROP POSITION] 5.48 units | -292.13, 26.42, 26.23
+[DROP NODE] Workspace/Tarantula/Handle/Skorpion_Stock/Weld [Weld]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Skorpion_Trigger [MeshPart]
+[DROP POSITION] 5.38 units | -292.60, 26.10, 26.09
+[DROP NODE] Workspace/Tarantula/Handle/Skorpion_Trigger/Weld [Weld]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Empty [Sound]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Reload [Sound]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Shoot [Sound]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Muzzle [Part]
+[DROP POSITION] 6.16 units | -291.14, 26.51, 26.52
+[DROP NODE] Workspace/Tarantula/Handle/Muzzle/Flare [BillboardGui]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Muzzle/Flare/Image [ImageLabel]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Muzzle/Smoke [ParticleEmitter]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Muzzle/Casing [ParticleEmitter]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Muzzle/Weld [ManualWeld]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Muzzle/Weld [Weld]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Prox [ProximityPrompt]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Prox/Prompts [Folder]
+[DROP POSITION] 297.36 units | 0.00, -0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Prox/Prompts/Prompt1 [Folder]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Prox/Prompts/Prompt1/Key [StringValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Prox/Prompts/Prompt1/ActionText [StringValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Pickup [Configuration]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP MATCH END] Tarantula | Nodes inspected: 56
+[DROP SCAN] Finished. Matching items: 2
+[DROP SCAN] Starting Heavy Rifle / Tarantula scan...
+[DROP MATCH] Workspace/Heavy Rifle [Tool]
+[DROP NODE] Workspace/Heavy Rifle [Tool] | No valid position
+[DROP NODE] Workspace/Heavy Rifle/Stats [Folder]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Stats/Sellable [BoolValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Stats/Description [StringValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Stats/Price [NumberValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Stats/Damage [IntValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Stats/Firerate [NumberValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Stats/Ammo [IntValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Stats/Mag [IntValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Stats/AmmoType [StringValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Stats/ReloadLength [NumberValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Stats/MaximumFalloffDistance [IntValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Stats/MinimumFalloffDistance [IntValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Stats/Icon [StringValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/IsReloading [BoolValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/CanShoot [BoolValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Spraying [BoolValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/OnCooldown [BoolValue]
+[DROP POSITION] 297.36 units | 0.00, -0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Controls [Folder]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Controls/Shoot [StringValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Controls/Reload [StringValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Controls/Store [StringValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Controls/Drop [StringValue]
+[DROP POSITION] 297.35 units | 0.00, 0.00, 0.09
+[DROP NODE] Workspace/Heavy Rifle/Controls/Aim [StringValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle [MeshPart]
+[DROP POSITION] 5.06 units | -293.16, 25.89, 25.61
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cylinder.022 [MeshPart]
+[DROP POSITION] 6.14 units | -290.92, 26.41, 26.12
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cylinder.022/Weld [ManualWeld]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cylinder.021 [MeshPart]
+[DROP POSITION] 6.47 units | -290.56, 26.34, 26.21
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cylinder.021/Weld [ManualWeld]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cylinder.020 [MeshPart]
+[DROP POSITION] 6.11 units | -291.12, 26.22, 26.09
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cylinder.020/Weld [ManualWeld]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cylinder.019 [MeshPart]
+[DROP POSITION] 6.40 units | -290.65, 26.34, 26.19
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cylinder.019/Weld [ManualWeld]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.075 [MeshPart]
+[DROP POSITION] 6.10 units | -290.89, 26.52, 26.12
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.075/Weld [ManualWeld]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.074 [MeshPart]
+[DROP POSITION] 4.87 units | -293.20, 26.09, 25.58
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.074/Weld [ManualWeld]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.073 [MeshPart]
+[DROP POSITION] 4.93 units | -293.14, 26.05, 25.59
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.073/Weld [ManualWeld]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.072 [MeshPart]
+[DROP POSITION] 5.15 units | -292.57, 26.16, 25.73
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.072/Weld [ManualWeld]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.071 [MeshPart]
+[DROP POSITION] 4.70 units | -293.13, 26.45, 25.70
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.071/Weld [ManualWeld]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.070 [MeshPart]
+[DROP POSITION] 4.68 units | -293.13, 26.47, 25.70
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.070/Weld [ManualWeld]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.069 [MeshPart]
+[DROP POSITION] 4.94 units | -292.46, 26.55, 25.72
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.069/Weld [ManualWeld]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.068 [MeshPart]
+[DROP POSITION] 4.31 units | -293.47, 26.62, 25.46
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.068/Weld [ManualWeld]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.067 [MeshPart]
+[DROP POSITION] 4.30 units | -293.41, 26.61, 25.41
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.067/Weld [ManualWeld]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.066 [MeshPart]
+[DROP POSITION] 4.36 units | -293.44, 26.63, 25.54
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.066/Weld [ManualWeld]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Mag [MeshPart]
+[DROP POSITION] 5.46 units | -292.48, 25.84, 25.78
+[DROP NODE] Workspace/Heavy Rifle/Handle/Mag/Weld [ManualWeld]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.064 [MeshPart]
+[DROP POSITION] 4.28 units | -294.62, 26.17, 25.22
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.064/Weld [ManualWeld]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.063 [MeshPart]
+[DROP POSITION] 5.58 units | -291.87, 26.19, 25.90
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.063/Weld [ManualWeld]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.062 [MeshPart]
+[DROP POSITION] 5.58 units | -291.74, 26.33, 25.92
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.062/Weld [ManualWeld]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.061 [MeshPart]
+[DROP POSITION] 4.62 units | -293.14, 26.50, 25.63
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.061/Weld [ManualWeld]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.060 [MeshPart]
+[DROP POSITION] 4.81 units | -292.93, 26.34, 25.62
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.060/Weld [ManualWeld]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Shoot [Sound]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Reload [Sound]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Empty [Sound]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Muzzle [Part]
+[DROP POSITION] 6.94 units | -290.00, 26.33, 26.36
+[DROP NODE] Workspace/Heavy Rifle/Handle/Muzzle/Flare [BillboardGui]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Muzzle/Flare/Image [ImageLabel]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Muzzle/Smoke [ParticleEmitter]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Muzzle/Casing [ParticleEmitter]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Muzzle/Weld [Weld]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Muzzle/Weld [Weld]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Weld [ManualWeld]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Prox [ProximityPrompt]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Prox/Prompts [Folder]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Prox/Prompts/Prompt1 [Folder]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Prox/Prompts/Prompt1/Key [StringValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Prox/Prompts/Prompt1/ActionText [StringValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Pickup [Configuration] | No valid position
+[DROP NODE] Workspace/Heavy Rifle/Animations [Folder] | No valid position
+[DROP NODE] Workspace/Heavy Rifle/Animations/Shoot [Animation]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Animations/Run [Animation]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Animations/Idle [Animation]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Animations/Reload [Animation]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP MATCH END] Heavy Rifle | Nodes inspected: 87
+[DROP MATCH] Workspace/Tarantula [Tool]
+[DROP NODE] Workspace/Tarantula [Tool] | No valid position
+[DROP NODE] Workspace/Tarantula/Stats [Folder]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Stats/Sellable [BoolValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Stats/Description [StringValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Stats/Price [NumberValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Stats/Damage [IntValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Stats/Firerate [NumberValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Stats/Ammo [IntValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Stats/Mag [IntValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Stats/AmmoType [StringValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Stats/ReloadLength [NumberValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Stats/MaximumFalloffDistance [IntValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Stats/MinimumFalloffDistance [IntValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Stats/Icon [StringValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/IsReloading [BoolValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/CanShoot [BoolValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Spraying [BoolValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/OnCooldown [BoolValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Controls [Folder]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Controls/Shoot [StringValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Controls/Reload [StringValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Controls/Store [StringValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Controls/Drop [StringValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Controls/Aim [StringValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Animations [Folder]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Animations/Shoot [Animation]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Animations/Run [Animation]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Animations/Idle [Animation]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Animations/Reload [Animation]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle [MeshPart]
+[DROP POSITION] 5.50 units | -292.19, 26.32, 26.21
+[DROP NODE] Workspace/Tarantula/Handle/Skorpion_Bolt [MeshPart]
+[DROP POSITION] 5.74 units | -291.64, 26.59, 26.38
+[DROP NODE] Workspace/Tarantula/Handle/Skorpion_Bolt/Weld [Weld]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Skorpion_Grip [MeshPart]
+[DROP POSITION] 5.40 units | -292.96, 25.79, 25.98
+[DROP NODE] Workspace/Tarantula/Handle/Skorpion_Grip/Weld [Weld]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Mag [MeshPart]
+[DROP POSITION] 5.94 units | -292.00, 25.85, 26.26
+[DROP NODE] Workspace/Tarantula/Handle/Mag/Weld [Weld]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Skorpion_Stock [MeshPart]
+[DROP POSITION] 5.49 units | -292.13, 26.42, 26.23
+[DROP NODE] Workspace/Tarantula/Handle/Skorpion_Stock/Weld [Weld]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Skorpion_Trigger [MeshPart]
+[DROP POSITION] 5.39 units | -292.60, 26.10, 26.09
+[DROP NODE] Workspace/Tarantula/Handle/Skorpion_Trigger/Weld [Weld]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Empty [Sound]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Reload [Sound]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Shoot [Sound]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Muzzle [Part]
+[DROP POSITION] 6.17 units | -291.14, 26.51, 26.52
+[DROP NODE] Workspace/Tarantula/Handle/Muzzle/Flare [BillboardGui]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Muzzle/Flare/Image [ImageLabel]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Muzzle/Smoke [ParticleEmitter]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Muzzle/Casing [ParticleEmitter]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Muzzle/Weld [ManualWeld]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Muzzle/Weld [Weld]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Prox [ProximityPrompt]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Prox/Prompts [Folder]
+[DROP POSITION] 297.36 units | 0.00, -0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Prox/Prompts/Prompt1 [Folder]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Prox/Prompts/Prompt1/Key [StringValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Prox/Prompts/Prompt1/ActionText [StringValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Pickup [Configuration]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.00
+[DROP MATCH END] Tarantula | Nodes inspected: 56
+[DROP SCAN] Finished. Matching items: 2
+[DROP SCAN] Starting Heavy Rifle / Tarantula scan...
+[DROP MATCH] Workspace/Heavy Rifle [Tool]
+[DROP NODE] Workspace/Heavy Rifle [Tool] | No valid position
+[DROP NODE] Workspace/Heavy Rifle/Stats [Folder]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Stats/Sellable [BoolValue]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Stats/Description [StringValue]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Stats/Price [NumberValue]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Stats/Damage [IntValue]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Stats/Firerate [NumberValue]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Stats/Ammo [IntValue]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Stats/Mag [IntValue]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Stats/AmmoType [StringValue]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Stats/ReloadLength [NumberValue]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Stats/MaximumFalloffDistance [IntValue]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Stats/MinimumFalloffDistance [IntValue]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Stats/Icon [StringValue]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/IsReloading [BoolValue]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/CanShoot [BoolValue]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Spraying [BoolValue]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/OnCooldown [BoolValue]
+[DROP POSITION] 297.37 units | 0.00, -0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Controls [Folder]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Controls/Shoot [StringValue]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Controls/Reload [StringValue]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Controls/Store [StringValue]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Controls/Drop [StringValue]
+[DROP POSITION] 297.36 units | 0.00, 0.00, 0.09
+[DROP NODE] Workspace/Heavy Rifle/Controls/Aim [StringValue]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle [MeshPart]
+[DROP POSITION] 5.06 units | -293.16, 25.89, 25.61
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cylinder.022 [MeshPart]
+[DROP POSITION] 6.15 units | -290.92, 26.41, 26.12
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cylinder.022/Weld [ManualWeld]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cylinder.021 [MeshPart]
+[DROP POSITION] 6.48 units | -290.56, 26.34, 26.21
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cylinder.021/Weld [ManualWeld]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cylinder.020 [MeshPart]
+[DROP POSITION] 6.12 units | -291.12, 26.22, 26.09
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cylinder.020/Weld [ManualWeld]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cylinder.019 [MeshPart]
+[DROP POSITION] 6.41 units | -290.65, 26.34, 26.19
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cylinder.019/Weld [ManualWeld]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.075 [MeshPart]
+[DROP POSITION] 6.11 units | -290.89, 26.52, 26.12
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.075/Weld [ManualWeld]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.074 [MeshPart]
+[DROP POSITION] 4.87 units | -293.20, 26.09, 25.58
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.074/Weld [ManualWeld]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.073 [MeshPart]
+[DROP POSITION] 4.93 units | -293.14, 26.05, 25.59
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.073/Weld [ManualWeld]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.072 [MeshPart]
+[DROP POSITION] 5.16 units | -292.57, 26.16, 25.73
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.072/Weld [ManualWeld]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.071 [MeshPart]
+[DROP POSITION] 4.70 units | -293.13, 26.45, 25.70
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.071/Weld [ManualWeld]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.070 [MeshPart]
+[DROP POSITION] 4.68 units | -293.13, 26.47, 25.70
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.070/Weld [ManualWeld]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.069 [MeshPart]
+[DROP POSITION] 4.94 units | -292.46, 26.55, 25.72
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.069/Weld [ManualWeld]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.068 [MeshPart]
+[DROP POSITION] 4.31 units | -293.47, 26.62, 25.46
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.068/Weld [ManualWeld]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.067 [MeshPart]
+[DROP POSITION] 4.31 units | -293.41, 26.61, 25.41
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.067/Weld [ManualWeld]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.066 [MeshPart]
+[DROP POSITION] 4.37 units | -293.44, 26.63, 25.54
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.066/Weld [ManualWeld]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Mag [MeshPart]
+[DROP POSITION] 5.46 units | -292.48, 25.84, 25.78
+[DROP NODE] Workspace/Heavy Rifle/Handle/Mag/Weld [ManualWeld]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.064 [MeshPart]
+[DROP POSITION] 4.28 units | -294.62, 26.17, 25.22
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.064/Weld [ManualWeld]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.063 [MeshPart]
+[DROP POSITION] 5.59 units | -291.87, 26.19, 25.90
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.063/Weld [ManualWeld]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.062 [MeshPart]
+[DROP POSITION] 5.58 units | -291.74, 26.33, 25.92
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.062/Weld [ManualWeld]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.061 [MeshPart]
+[DROP POSITION] 4.62 units | -293.14, 26.50, 25.63
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.061/Weld [ManualWeld]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.060 [MeshPart]
+[DROP POSITION] 4.82 units | -292.93, 26.34, 25.62
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.060/Weld [ManualWeld]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Shoot [Sound]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Reload [Sound]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Empty [Sound]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Muzzle [Part]
+[DROP POSITION] 6.95 units | -290.00, 26.33, 26.36
+[DROP NODE] Workspace/Heavy Rifle/Handle/Muzzle/Flare [BillboardGui]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Muzzle/Flare/Image [ImageLabel]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Muzzle/Smoke [ParticleEmitter]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Muzzle/Casing [ParticleEmitter]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Muzzle/Weld [Weld]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Muzzle/Weld [Weld]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Weld [ManualWeld]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Prox [ProximityPrompt]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Prox/Prompts [Folder]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Prox/Prompts/Prompt1 [Folder]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Prox/Prompts/Prompt1/Key [StringValue]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Prox/Prompts/Prompt1/ActionText [StringValue]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Pickup [Configuration] | No valid position
+[DROP NODE] Workspace/Heavy Rifle/Animations [Folder] | No valid position
+[DROP NODE] Workspace/Heavy Rifle/Animations/Shoot [Animation]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Animations/Run [Animation]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Animations/Idle [Animation]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Animations/Reload [Animation]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP MATCH END] Heavy Rifle | Nodes inspected: 87
+[DROP MATCH] Workspace/Tarantula [Tool]
+[DROP NODE] Workspace/Tarantula [Tool] | No valid position
+[DROP NODE] Workspace/Tarantula/Stats [Folder]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Stats/Sellable [BoolValue]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Stats/Description [StringValue]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Stats/Price [NumberValue]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Stats/Damage [IntValue]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Stats/Firerate [NumberValue]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Stats/Ammo [IntValue]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Stats/Mag [IntValue]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Stats/AmmoType [StringValue]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Stats/ReloadLength [NumberValue]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Stats/MaximumFalloffDistance [IntValue]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Stats/MinimumFalloffDistance [IntValue]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Stats/Icon [StringValue]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/IsReloading [BoolValue]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/CanShoot [BoolValue]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Spraying [BoolValue]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/OnCooldown [BoolValue]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Controls [Folder]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Controls/Shoot [StringValue]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Controls/Reload [StringValue]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Controls/Store [StringValue]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Controls/Drop [StringValue]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Controls/Aim [StringValue]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Animations [Folder]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Animations/Shoot [Animation]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Animations/Run [Animation]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Animations/Idle [Animation]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Animations/Reload [Animation]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle [MeshPart]
+[DROP POSITION] 5.50 units | -292.19, 26.32, 26.21
+[DROP NODE] Workspace/Tarantula/Handle/Skorpion_Bolt [MeshPart]
+[DROP POSITION] 5.74 units | -291.64, 26.59, 26.38
+[DROP NODE] Workspace/Tarantula/Handle/Skorpion_Bolt/Weld [Weld]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Skorpion_Grip [MeshPart]
+[DROP POSITION] 5.40 units | -292.96, 25.79, 25.98
+[DROP NODE] Workspace/Tarantula/Handle/Skorpion_Grip/Weld [Weld]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Mag [MeshPart]
+[DROP POSITION] 5.94 units | -292.00, 25.85, 26.26
+[DROP NODE] Workspace/Tarantula/Handle/Mag/Weld [Weld]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Skorpion_Stock [MeshPart]
+[DROP POSITION] 5.49 units | -292.13, 26.42, 26.23
+[DROP NODE] Workspace/Tarantula/Handle/Skorpion_Stock/Weld [Weld]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Skorpion_Trigger [MeshPart]
+[DROP POSITION] 5.39 units | -292.60, 26.10, 26.09
+[DROP NODE] Workspace/Tarantula/Handle/Skorpion_Trigger/Weld [Weld]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Empty [Sound]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Reload [Sound]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Shoot [Sound]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Muzzle [Part]
+[DROP POSITION] 6.18 units | -291.14, 26.51, 26.52
+[DROP NODE] Workspace/Tarantula/Handle/Muzzle/Flare [BillboardGui]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Muzzle/Flare/Image [ImageLabel]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Muzzle/Smoke [ParticleEmitter]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Muzzle/Casing [ParticleEmitter]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Muzzle/Weld [ManualWeld]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Muzzle/Weld [Weld]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Prox [ProximityPrompt]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Prox/Prompts [Folder]
+[DROP POSITION] 297.37 units | 0.00, -0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Prox/Prompts/Prompt1 [Folder]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Prox/Prompts/Prompt1/Key [StringValue]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Prox/Prompts/Prompt1/ActionText [StringValue]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Pickup [Configuration]
+[DROP POSITION] 297.37 units | 0.00, 0.00, 0.00
+[DROP MATCH END] Tarantula | Nodes inspected: 56
+[DROP SCAN] Finished. Matching items: 2
+[DROP SCAN] Starting Heavy Rifle / Tarantula scan...
+[DROP MATCH] Workspace/Heavy Rifle [Tool]
+[DROP NODE] Workspace/Heavy Rifle [Tool] | No valid position
+[DROP NODE] Workspace/Heavy Rifle/Stats [Folder]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Stats/Sellable [BoolValue]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Stats/Description [StringValue]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Stats/Price [NumberValue]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Stats/Damage [IntValue]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Stats/Firerate [NumberValue]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Stats/Ammo [IntValue]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Stats/Mag [IntValue]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Stats/AmmoType [StringValue]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Stats/ReloadLength [NumberValue]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Stats/MaximumFalloffDistance [IntValue]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Stats/MinimumFalloffDistance [IntValue]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Stats/Icon [StringValue]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/IsReloading [BoolValue]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/CanShoot [BoolValue]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Spraying [BoolValue]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/OnCooldown [BoolValue]
+[DROP POSITION] 297.39 units | 0.00, -0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Controls [Folder]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Controls/Shoot [StringValue]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Controls/Reload [StringValue]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Controls/Store [StringValue]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Controls/Drop [StringValue]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.09
+[DROP NODE] Workspace/Heavy Rifle/Controls/Aim [StringValue]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle [MeshPart]
+[DROP POSITION] 5.13 units | -293.16, 25.89, 25.61
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cylinder.022 [MeshPart]
+[DROP POSITION] 6.21 units | -290.92, 26.41, 26.12
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cylinder.022/Weld [ManualWeld]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cylinder.021 [MeshPart]
+[DROP POSITION] 6.54 units | -290.56, 26.34, 26.21
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cylinder.021/Weld [ManualWeld]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cylinder.020 [MeshPart]
+[DROP POSITION] 6.18 units | -291.12, 26.22, 26.09
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cylinder.020/Weld [ManualWeld]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cylinder.019 [MeshPart]
+[DROP POSITION] 6.47 units | -290.65, 26.34, 26.19
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cylinder.019/Weld [ManualWeld]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.075 [MeshPart]
+[DROP POSITION] 6.17 units | -290.89, 26.52, 26.12
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.075/Weld [ManualWeld]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.074 [MeshPart]
+[DROP POSITION] 4.94 units | -293.20, 26.09, 25.58
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.074/Weld [ManualWeld]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.073 [MeshPart]
+[DROP POSITION] 5.00 units | -293.14, 26.05, 25.59
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.073/Weld [ManualWeld]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.072 [MeshPart]
+[DROP POSITION] 5.23 units | -292.57, 26.16, 25.73
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.072/Weld [ManualWeld]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.071 [MeshPart]
+[DROP POSITION] 4.77 units | -293.13, 26.45, 25.70
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.071/Weld [ManualWeld]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.070 [MeshPart]
+[DROP POSITION] 4.75 units | -293.13, 26.47, 25.70
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.070/Weld [ManualWeld]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.069 [MeshPart]
+[DROP POSITION] 5.01 units | -292.46, 26.55, 25.72
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.069/Weld [ManualWeld]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.068 [MeshPart]
+[DROP POSITION] 4.38 units | -293.47, 26.62, 25.46
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.068/Weld [ManualWeld]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.067 [MeshPart]
+[DROP POSITION] 4.37 units | -293.41, 26.61, 25.41
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.067/Weld [ManualWeld]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.066 [MeshPart]
+[DROP POSITION] 4.43 units | -293.44, 26.63, 25.54
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.066/Weld [ManualWeld]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Mag [MeshPart]
+[DROP POSITION] 5.53 units | -292.48, 25.84, 25.78
+[DROP NODE] Workspace/Heavy Rifle/Handle/Mag/Weld [ManualWeld]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.064 [MeshPart]
+[DROP POSITION] 4.35 units | -294.62, 26.17, 25.22
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.064/Weld [ManualWeld]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.063 [MeshPart]
+[DROP POSITION] 5.66 units | -291.87, 26.19, 25.90
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.063/Weld [ManualWeld]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.062 [MeshPart]
+[DROP POSITION] 5.65 units | -291.74, 26.33, 25.92
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.062/Weld [ManualWeld]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.061 [MeshPart]
+[DROP POSITION] 4.69 units | -293.14, 26.50, 25.63
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.061/Weld [ManualWeld]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.060 [MeshPart]
+[DROP POSITION] 4.89 units | -292.93, 26.34, 25.62
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.060/Weld [ManualWeld]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Shoot [Sound]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Reload [Sound]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Empty [Sound]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Muzzle [Part]
+[DROP POSITION] 7.01 units | -290.00, 26.33, 26.36
+[DROP NODE] Workspace/Heavy Rifle/Handle/Muzzle/Flare [BillboardGui]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Muzzle/Flare/Image [ImageLabel]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Muzzle/Smoke [ParticleEmitter]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Muzzle/Casing [ParticleEmitter]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Muzzle/Weld [Weld]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Muzzle/Weld [Weld]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Weld [ManualWeld]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Prox [ProximityPrompt]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Prox/Prompts [Folder]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Prox/Prompts/Prompt1 [Folder]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Prox/Prompts/Prompt1/Key [StringValue]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Prox/Prompts/Prompt1/ActionText [StringValue]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Pickup [Configuration] | No valid position
+[DROP NODE] Workspace/Heavy Rifle/Animations [Folder] | No valid position
+[DROP NODE] Workspace/Heavy Rifle/Animations/Shoot [Animation]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Animations/Run [Animation]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Animations/Idle [Animation]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Animations/Reload [Animation]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP MATCH END] Heavy Rifle | Nodes inspected: 87
+[DROP MATCH] Workspace/Tarantula [Tool]
+[DROP NODE] Workspace/Tarantula [Tool] | No valid position
+[DROP NODE] Workspace/Tarantula/Stats [Folder]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Stats/Sellable [BoolValue]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Stats/Description [StringValue]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Stats/Price [NumberValue]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Stats/Damage [IntValue]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Stats/Firerate [NumberValue]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Stats/Ammo [IntValue]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Stats/Mag [IntValue]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Stats/AmmoType [StringValue]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Stats/ReloadLength [NumberValue]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Stats/MaximumFalloffDistance [IntValue]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Stats/MinimumFalloffDistance [IntValue]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Stats/Icon [StringValue]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/IsReloading [BoolValue]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/CanShoot [BoolValue]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Spraying [BoolValue]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/OnCooldown [BoolValue]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Controls [Folder]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Controls/Shoot [StringValue]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Controls/Reload [StringValue]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Controls/Store [StringValue]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Controls/Drop [StringValue]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Controls/Aim [StringValue]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Animations [Folder]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Animations/Shoot [Animation]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Animations/Run [Animation]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Animations/Idle [Animation]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Animations/Reload [Animation]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle [MeshPart]
+[DROP POSITION] 5.57 units | -292.19, 26.32, 26.21
+[DROP NODE] Workspace/Tarantula/Handle/Skorpion_Bolt [MeshPart]
+[DROP POSITION] 5.81 units | -291.64, 26.59, 26.38
+[DROP NODE] Workspace/Tarantula/Handle/Skorpion_Bolt/Weld [Weld]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Skorpion_Grip [MeshPart]
+[DROP POSITION] 5.47 units | -292.96, 25.79, 25.98
+[DROP NODE] Workspace/Tarantula/Handle/Skorpion_Grip/Weld [Weld]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Mag [MeshPart]
+[DROP POSITION] 6.01 units | -292.00, 25.85, 26.26
+[DROP NODE] Workspace/Tarantula/Handle/Mag/Weld [Weld]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Skorpion_Stock [MeshPart]
+[DROP POSITION] 5.56 units | -292.13, 26.42, 26.23
+[DROP NODE] Workspace/Tarantula/Handle/Skorpion_Stock/Weld [Weld]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Skorpion_Trigger [MeshPart]
+[DROP POSITION] 5.46 units | -292.60, 26.10, 26.09
+[DROP NODE] Workspace/Tarantula/Handle/Skorpion_Trigger/Weld [Weld]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Empty [Sound]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Reload [Sound]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Shoot [Sound]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Muzzle [Part]
+[DROP POSITION] 6.24 units | -291.14, 26.51, 26.52
+[DROP NODE] Workspace/Tarantula/Handle/Muzzle/Flare [BillboardGui]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Muzzle/Flare/Image [ImageLabel]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Muzzle/Smoke [ParticleEmitter]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Muzzle/Casing [ParticleEmitter]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Muzzle/Weld [ManualWeld]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Muzzle/Weld [Weld]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Prox [ProximityPrompt]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Prox/Prompts [Folder]
+[DROP POSITION] 297.39 units | 0.00, -0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Prox/Prompts/Prompt1 [Folder]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Prox/Prompts/Prompt1/Key [StringValue]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Prox/Prompts/Prompt1/ActionText [StringValue]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Pickup [Configuration]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP MATCH END] Tarantula | Nodes inspected: 56
+[DROP SCAN] Finished. Matching items: 2
+[DROP SCAN] Starting Heavy Rifle / Tarantula scan...
+[DROP MATCH] Workspace/Heavy Rifle [Tool]
+[DROP NODE] Workspace/Heavy Rifle [Tool] | No valid position
+[DROP NODE] Workspace/Heavy Rifle/Stats [Folder]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Stats/Sellable [BoolValue]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Stats/Description [StringValue]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Stats/Price [NumberValue]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Stats/Damage [IntValue]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Stats/Firerate [NumberValue]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Stats/Ammo [IntValue]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Stats/Mag [IntValue]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Stats/AmmoType [StringValue]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Stats/ReloadLength [NumberValue]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Stats/MaximumFalloffDistance [IntValue]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Stats/MinimumFalloffDistance [IntValue]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Stats/Icon [StringValue]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/IsReloading [BoolValue]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/CanShoot [BoolValue]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Spraying [BoolValue]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/OnCooldown [BoolValue]
+[DROP POSITION] 297.39 units | 0.00, -0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Controls [Folder]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Controls/Shoot [StringValue]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Controls/Reload [StringValue]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Controls/Store [StringValue]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Controls/Drop [StringValue]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.09
+[DROP NODE] Workspace/Heavy Rifle/Controls/Aim [StringValue]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle [MeshPart]
+[DROP POSITION] 5.13 units | -293.16, 25.89, 25.61
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cylinder.022 [MeshPart]
+[DROP POSITION] 6.22 units | -290.92, 26.41, 26.12
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cylinder.022/Weld [ManualWeld]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cylinder.021 [MeshPart]
+[DROP POSITION] 6.55 units | -290.56, 26.34, 26.21
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cylinder.021/Weld [ManualWeld]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cylinder.020 [MeshPart]
+[DROP POSITION] 6.18 units | -291.12, 26.22, 26.09
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cylinder.020/Weld [ManualWeld]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cylinder.019 [MeshPart]
+[DROP POSITION] 6.47 units | -290.65, 26.34, 26.19
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cylinder.019/Weld [ManualWeld]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.075 [MeshPart]
+[DROP POSITION] 6.18 units | -290.89, 26.52, 26.12
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.075/Weld [ManualWeld]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.074 [MeshPart]
+[DROP POSITION] 4.94 units | -293.20, 26.09, 25.58
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.074/Weld [ManualWeld]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.073 [MeshPart]
+[DROP POSITION] 5.00 units | -293.14, 26.05, 25.59
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.073/Weld [ManualWeld]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.072 [MeshPart]
+[DROP POSITION] 5.23 units | -292.57, 26.16, 25.73
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.072/Weld [ManualWeld]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.071 [MeshPart]
+[DROP POSITION] 4.77 units | -293.13, 26.45, 25.70
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.071/Weld [ManualWeld]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.070 [MeshPart]
+[DROP POSITION] 4.75 units | -293.13, 26.47, 25.70
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.070/Weld [ManualWeld]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.069 [MeshPart]
+[DROP POSITION] 5.01 units | -292.46, 26.55, 25.72
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.069/Weld [ManualWeld]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.068 [MeshPart]
+[DROP POSITION] 4.38 units | -293.47, 26.62, 25.46
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.068/Weld [ManualWeld]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.067 [MeshPart]
+[DROP POSITION] 4.38 units | -293.41, 26.61, 25.41
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.067/Weld [ManualWeld]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.066 [MeshPart]
+[DROP POSITION] 4.44 units | -293.44, 26.63, 25.54
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.066/Weld [ManualWeld]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Mag [MeshPart]
+[DROP POSITION] 5.53 units | -292.48, 25.84, 25.78
+[DROP NODE] Workspace/Heavy Rifle/Handle/Mag/Weld [ManualWeld]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.064 [MeshPart]
+[DROP POSITION] 4.35 units | -294.62, 26.17, 25.22
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.064/Weld [ManualWeld]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.063 [MeshPart]
+[DROP POSITION] 5.66 units | -291.87, 26.19, 25.90
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.063/Weld [ManualWeld]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.062 [MeshPart]
+[DROP POSITION] 5.65 units | -291.74, 26.33, 25.92
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.062/Weld [ManualWeld]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.061 [MeshPart]
+[DROP POSITION] 4.69 units | -293.14, 26.50, 25.63
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.061/Weld [ManualWeld]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.060 [MeshPart]
+[DROP POSITION] 4.89 units | -292.93, 26.34, 25.62
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.060/Weld [ManualWeld]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Shoot [Sound]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Reload [Sound]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Empty [Sound]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Muzzle [Part]
+[DROP POSITION] 7.01 units | -290.00, 26.33, 26.36
+[DROP NODE] Workspace/Heavy Rifle/Handle/Muzzle/Flare [BillboardGui]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Muzzle/Flare/Image [ImageLabel]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Muzzle/Smoke [ParticleEmitter]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Muzzle/Casing [ParticleEmitter]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Muzzle/Weld [Weld]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Muzzle/Weld [Weld]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Weld [ManualWeld]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Prox [ProximityPrompt]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Prox/Prompts [Folder]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Prox/Prompts/Prompt1 [Folder]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Prox/Prompts/Prompt1/Key [StringValue]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Prox/Prompts/Prompt1/ActionText [StringValue]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Pickup [Configuration] | No valid position
+[DROP NODE] Workspace/Heavy Rifle/Animations [Folder] | No valid position
+[DROP NODE] Workspace/Heavy Rifle/Animations/Shoot [Animation]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Animations/Run [Animation]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Animations/Idle [Animation]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Animations/Reload [Animation]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP MATCH END] Heavy Rifle | Nodes inspected: 87
+[DROP MATCH] Workspace/Tarantula [Tool]
+[DROP NODE] Workspace/Tarantula [Tool] | No valid position
+[DROP NODE] Workspace/Tarantula/Stats [Folder]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Stats/Sellable [BoolValue]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Stats/Description [StringValue]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Stats/Price [NumberValue]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Stats/Damage [IntValue]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Stats/Firerate [NumberValue]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Stats/Ammo [IntValue]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Stats/Mag [IntValue]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Stats/AmmoType [StringValue]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Stats/ReloadLength [NumberValue]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Stats/MaximumFalloffDistance [IntValue]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Stats/MinimumFalloffDistance [IntValue]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Stats/Icon [StringValue]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/IsReloading [BoolValue]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/CanShoot [BoolValue]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Spraying [BoolValue]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/OnCooldown [BoolValue]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Controls [Folder]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Controls/Shoot [StringValue]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Controls/Reload [StringValue]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Controls/Store [StringValue]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Controls/Drop [StringValue]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Controls/Aim [StringValue]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Animations [Folder]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Animations/Shoot [Animation]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Animations/Run [Animation]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Animations/Idle [Animation]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Animations/Reload [Animation]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle [MeshPart]
+[DROP POSITION] 5.57 units | -292.19, 26.32, 26.21
+[DROP NODE] Workspace/Tarantula/Handle/Skorpion_Bolt [MeshPart]
+[DROP POSITION] 5.81 units | -291.64, 26.59, 26.38
+[DROP NODE] Workspace/Tarantula/Handle/Skorpion_Bolt/Weld [Weld]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Skorpion_Grip [MeshPart]
+[DROP POSITION] 5.47 units | -292.96, 25.79, 25.98
+[DROP NODE] Workspace/Tarantula/Handle/Skorpion_Grip/Weld [Weld]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Mag [MeshPart]
+[DROP POSITION] 6.01 units | -292.00, 25.85, 26.26
+[DROP NODE] Workspace/Tarantula/Handle/Mag/Weld [Weld]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Skorpion_Stock [MeshPart]
+[DROP POSITION] 5.56 units | -292.13, 26.42, 26.23
+[DROP NODE] Workspace/Tarantula/Handle/Skorpion_Stock/Weld [Weld]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Skorpion_Trigger [MeshPart]
+[DROP POSITION] 5.47 units | -292.60, 26.10, 26.09
+[DROP NODE] Workspace/Tarantula/Handle/Skorpion_Trigger/Weld [Weld]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Empty [Sound]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Reload [Sound]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Shoot [Sound]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Muzzle [Part]
+[DROP POSITION] 6.24 units | -291.14, 26.51, 26.52
+[DROP NODE] Workspace/Tarantula/Handle/Muzzle/Flare [BillboardGui]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Muzzle/Flare/Image [ImageLabel]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Muzzle/Smoke [ParticleEmitter]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Muzzle/Casing [ParticleEmitter]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Muzzle/Weld [ManualWeld]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Muzzle/Weld [Weld]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Prox [ProximityPrompt]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Prox/Prompts [Folder]
+[DROP POSITION] 297.39 units | 0.00, -0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Prox/Prompts/Prompt1 [Folder]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Prox/Prompts/Prompt1/Key [StringValue]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Prox/Prompts/Prompt1/ActionText [StringValue]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Pickup [Configuration]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP MATCH END] Tarantula | Nodes inspected: 56
+[DROP SCAN] Finished. Matching items: 2
+[DROP SCAN] Starting Heavy Rifle / Tarantula scan...
+[DROP MATCH] Workspace/Heavy Rifle [Tool]
+[DROP NODE] Workspace/Heavy Rifle [Tool] | No valid position
+[DROP NODE] Workspace/Heavy Rifle/Stats [Folder]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Stats/Sellable [BoolValue]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Stats/Description [StringValue]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Stats/Price [NumberValue]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Stats/Damage [IntValue]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Stats/Firerate [NumberValue]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Stats/Ammo [IntValue]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Stats/Mag [IntValue]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Stats/AmmoType [StringValue]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Stats/ReloadLength [NumberValue]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Stats/MaximumFalloffDistance [IntValue]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Stats/MinimumFalloffDistance [IntValue]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Stats/Icon [StringValue]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/IsReloading [BoolValue]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/CanShoot [BoolValue]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Spraying [BoolValue]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/OnCooldown [BoolValue]
+[DROP POSITION] 297.39 units | 0.00, -0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Controls [Folder]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Controls/Shoot [StringValue]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Controls/Reload [StringValue]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Controls/Store [StringValue]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Controls/Drop [StringValue]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.09
+[DROP NODE] Workspace/Heavy Rifle/Controls/Aim [StringValue]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle [MeshPart]
+[DROP POSITION] 5.14 units | -293.16, 25.89, 25.61
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cylinder.022 [MeshPart]
+[DROP POSITION] 6.23 units | -290.92, 26.41, 26.12
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cylinder.022/Weld [ManualWeld]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cylinder.021 [MeshPart]
+[DROP POSITION] 6.56 units | -290.56, 26.34, 26.21
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cylinder.021/Weld [ManualWeld]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cylinder.020 [MeshPart]
+[DROP POSITION] 6.19 units | -291.12, 26.22, 26.09
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cylinder.020/Weld [ManualWeld]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cylinder.019 [MeshPart]
+[DROP POSITION] 6.48 units | -290.65, 26.34, 26.19
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cylinder.019/Weld [ManualWeld]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.075 [MeshPart]
+[DROP POSITION] 6.19 units | -290.89, 26.52, 26.12
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.075/Weld [ManualWeld]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.074 [MeshPart]
+[DROP POSITION] 4.95 units | -293.20, 26.09, 25.58
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.074/Weld [ManualWeld]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.073 [MeshPart]
+[DROP POSITION] 5.01 units | -293.14, 26.05, 25.59
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.073/Weld [ManualWeld]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.072 [MeshPart]
+[DROP POSITION] 5.24 units | -292.57, 26.16, 25.73
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.072/Weld [ManualWeld]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.071 [MeshPart]
+[DROP POSITION] 4.78 units | -293.13, 26.45, 25.70
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.071/Weld [ManualWeld]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.070 [MeshPart]
+[DROP POSITION] 4.76 units | -293.13, 26.47, 25.70
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.070/Weld [ManualWeld]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.069 [MeshPart]
+[DROP POSITION] 5.02 units | -292.46, 26.55, 25.72
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.069/Weld [ManualWeld]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.068 [MeshPart]
+[DROP POSITION] 4.39 units | -293.47, 26.62, 25.46
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.068/Weld [ManualWeld]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.067 [MeshPart]
+[DROP POSITION] 4.39 units | -293.41, 26.61, 25.41
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.067/Weld [ManualWeld]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.066 [MeshPart]
+[DROP POSITION] 4.45 units | -293.44, 26.63, 25.54
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.066/Weld [ManualWeld]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Mag [MeshPart]
+[DROP POSITION] 5.54 units | -292.48, 25.84, 25.78
+[DROP NODE] Workspace/Heavy Rifle/Handle/Mag/Weld [ManualWeld]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.064 [MeshPart]
+[DROP POSITION] 4.36 units | -294.62, 26.17, 25.22
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.064/Weld [ManualWeld]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.063 [MeshPart]
+[DROP POSITION] 5.67 units | -291.87, 26.19, 25.90
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.063/Weld [ManualWeld]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.062 [MeshPart]
+[DROP POSITION] 5.66 units | -291.74, 26.33, 25.92
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.062/Weld [ManualWeld]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.061 [MeshPart]
+[DROP POSITION] 4.70 units | -293.14, 26.50, 25.63
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.061/Weld [ManualWeld]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.060 [MeshPart]
+[DROP POSITION] 4.90 units | -292.93, 26.34, 25.62
+[DROP NODE] Workspace/Heavy Rifle/Handle/Cube.060/Weld [ManualWeld]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Shoot [Sound]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Reload [Sound]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Empty [Sound]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Muzzle [Part]
+[DROP POSITION] 7.02 units | -290.00, 26.33, 26.36
+[DROP NODE] Workspace/Heavy Rifle/Handle/Muzzle/Flare [BillboardGui]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Muzzle/Flare/Image [ImageLabel]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Muzzle/Smoke [ParticleEmitter]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Muzzle/Casing [ParticleEmitter]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Muzzle/Weld [Weld]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Muzzle/Weld [Weld]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Weld [ManualWeld]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Prox [ProximityPrompt]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Prox/Prompts [Folder]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Prox/Prompts/Prompt1 [Folder]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Prox/Prompts/Prompt1/Key [StringValue]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Prox/Prompts/Prompt1/ActionText [StringValue]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Handle/Pickup [Configuration] | No valid position
+[DROP NODE] Workspace/Heavy Rifle/Animations [Folder] | No valid position
+[DROP NODE] Workspace/Heavy Rifle/Animations/Shoot [Animation]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Animations/Run [Animation]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Animations/Idle [Animation]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Heavy Rifle/Animations/Reload [Animation]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP MATCH END] Heavy Rifle | Nodes inspected: 87
+[DROP MATCH] Workspace/Tarantula [Tool]
+[DROP NODE] Workspace/Tarantula [Tool] | No valid position
+[DROP NODE] Workspace/Tarantula/Stats [Folder]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Stats/Sellable [BoolValue]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Stats/Description [StringValue]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Stats/Price [NumberValue]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Stats/Damage [IntValue]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Stats/Firerate [NumberValue]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Stats/Ammo [IntValue]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Stats/Mag [IntValue]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Stats/AmmoType [StringValue]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Stats/ReloadLength [NumberValue]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Stats/MaximumFalloffDistance [IntValue]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Stats/MinimumFalloffDistance [IntValue]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Stats/Icon [StringValue]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/IsReloading [BoolValue]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/CanShoot [BoolValue]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Spraying [BoolValue]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/OnCooldown [BoolValue]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Controls [Folder]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Controls/Shoot [StringValue]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Controls/Reload [StringValue]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Controls/Store [StringValue]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Controls/Drop [StringValue]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Controls/Aim [StringValue]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Animations [Folder]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Animations/Shoot [Animation]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Animations/Run [Animation]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Animations/Idle [Animation]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Animations/Reload [Animation]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle [MeshPart]
+[DROP POSITION] 5.58 units | -292.19, 26.32, 26.21
+[DROP NODE] Workspace/Tarantula/Handle/Skorpion_Bolt [MeshPart]
+[DROP POSITION] 5.82 units | -291.64, 26.59, 26.38
+[DROP NODE] Workspace/Tarantula/Handle/Skorpion_Bolt/Weld [Weld]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Skorpion_Grip [MeshPart]
+[DROP POSITION] 5.48 units | -292.96, 25.79, 25.98
+[DROP NODE] Workspace/Tarantula/Handle/Skorpion_Grip/Weld [Weld]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Mag [MeshPart]
+[DROP POSITION] 6.02 units | -292.00, 25.85, 26.26
+[DROP NODE] Workspace/Tarantula/Handle/Mag/Weld [Weld]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Skorpion_Stock [MeshPart]
+[DROP POSITION] 5.57 units | -292.13, 26.42, 26.23
+[DROP NODE] Workspace/Tarantula/Handle/Skorpion_Stock/Weld [Weld]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Skorpion_Trigger [MeshPart]
+[DROP POSITION] 5.48 units | -292.60, 26.10, 26.09
+[DROP NODE] Workspace/Tarantula/Handle/Skorpion_Trigger/Weld [Weld]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Empty [Sound]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Reload [Sound]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Shoot [Sound]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Muzzle [Part]
+[DROP POSITION] 6.25 units | -291.14, 26.51, 26.52
+[DROP NODE] Workspace/Tarantula/Handle/Muzzle/Flare [BillboardGui]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Muzzle/Flare/Image [ImageLabel]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Muzzle/Smoke [ParticleEmitter]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Muzzle/Casing [ParticleEmitter]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Muzzle/Weld [ManualWeld]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Muzzle/Weld [Weld]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Prox [ProximityPrompt]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Prox/Prompts [Folder]
+[DROP POSITION] 297.39 units | 0.00, -0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Prox/Prompts/Prompt1 [Folder]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Prox/Prompts/Prompt1/Key [StringValue]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Prox/Prompts/Prompt1/ActionText [StringValue]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP NODE] Workspace/Tarantula/Handle/Pickup [Configuration]
+[DROP POSITION] 297.39 units | 0.00, 0.00, 0.00
+[DROP MATCH END] Tarantula | Nodes inspected: 56
+[DROP SCAN] Finished. Matching items: 2
