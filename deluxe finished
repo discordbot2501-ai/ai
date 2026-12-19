@@ -1,0 +1,1567 @@
+
+--============================================================
+-- DX9WARE ULTIMATE ESP SUITE V2
+-- DX9Ware 2.0.17 | Lua 5.1.4 | DXForge 1.0.19
+-- MENU KEY: Z
+--============================================================
+
+_G.DX9_ESP_SUITE = _G.DX9_ESP_SUITE or {}
+local S = _G.DX9_ESP_SUITE
+
+------------------------------------------------------------
+-- CONFIGURATION
+------------------------------------------------------------
+
+S.config = S.config or {}
+local C = S.config
+
+local defaults = {
+    vehicles=true, items=true, printers=true,
+    vehicleDistance=500, itemDistance=500, printerDistance=500,
+    vehicleBox=true, vehicleLabels=true, vehicleHealth=true,
+    vehicleOwner=true, vehicleLock=true,
+    itemLabels=true, printerLabels=true,
+
+    wantedESP=true, primeMinisterESP=true,
+    playerDistance=500,
+
+    performance=true, debug=false,
+    policeEnabled=true, policeNotifications=true,
+    policeDistance=1000, policeNotifyInterval=60,
+    vacancyEnabled=true, vacancyScanInterval=1,
+    printerNotifications=true, printerNotifyInterval=2,
+
+    vehicleColor={255,255,255},
+    weaponColor={180,70,255},
+    keyColor={50,220,100},
+    otherItemColor={255,155,40},
+    myPrinterColor={50,255,100},
+    otherPrinterColor={255,65,65},
+    wantedColor={255,50,50},
+    primeMinisterColor={50,255,100}
+}
+
+for k,v in pairs(defaults) do
+    if C[k]==nil then C[k]=v end
+end
+
+-- Keep existing 500m defaults, but upgrade the slider limits.
+if S.settingsVersion==nil then
+    C.vehicleDistance=500
+    C.itemDistance=500
+    C.printerDistance=500
+    C.playerDistance=500
+    S.settingsVersion=2
+end
+
+------------------------------------------------------------
+-- PERSISTENT STATE
+------------------------------------------------------------
+
+S.frame=S.frame or 0
+S.fps=S.fps or 0
+S.frameCount=S.frameCount or 0
+S.fpsClock=S.fpsClock or os.clock()
+
+S.vehicleCache=S.vehicleCache or {}
+S.itemCache=S.itemCache or {}
+S.printerCache=S.printerCache or {}
+
+S.vehicleScanFrame=S.vehicleScanFrame or 0
+S.itemScanFrame=S.itemScanFrame or 0
+S.printerScanFrame=S.printerScanFrame or 0
+S.vehicleUpdateIndex=S.vehicleUpdateIndex or 1
+
+S.stats=S.stats or {vehicles=0,items=0,printers=0,players=0}
+
+S.status=S.status or {}
+S.status.vehicles=S.status.vehicles or "Waiting"
+S.status.items=S.status.items or "Waiting"
+S.status.printers=S.status.printers or "Waiting"
+S.status.police=S.status.police or "Waiting"
+S.status.jobs=S.status.jobs or "Waiting"
+S.status.players=S.status.players or "Waiting"
+S.status.ui=S.status.ui or "Not initialized"
+
+S.policeCounts=S.policeCounts or {}
+S.policeLastScan=S.policeLastScan or 0
+S.policeLastNotify=S.policeLastNotify or 0
+
+S.jobToggles=S.jobToggles or {}
+S.jobLastScan=S.jobLastScan or 0
+
+S.notifierPrinters=S.notifierPrinters
+S.printerNotifyLastScan=S.printerNotifyLastScan or 0
+
+S.windowCreated=S.windowCreated or false
+S.uiLastAttempt=S.uiLastAttempt or -10000
+S.uiError=S.uiError or ""
+
+S.frame=S.frame+1
+S.frameCount=S.frameCount+1
+
+------------------------------------------------------------
+-- HELPERS
+------------------------------------------------------------
+
+local function safeCall(fn,...)
+    if type(fn)~="function" then return nil end
+    local ok,result=pcall(fn,...)
+    if ok then return result end
+    return nil
+end
+
+local function log(msg)
+    if C.debug then print("[DX9 SUITE] "..tostring(msg)) end
+end
+
+local function getName(obj)
+    if not obj then return "" end
+    return tostring(safeCall(dx9.GetName,obj) or "")
+end
+
+local function getType(obj)
+    if not obj then return "" end
+    return tostring(safeCall(dx9.GetType,obj) or "")
+end
+
+local function children(obj)
+    if not obj then return {} end
+    local t=safeCall(dx9.GetChildren,obj)
+    if type(t)=="table" then return t end
+    return {}
+end
+
+local function child(obj,name)
+    if not obj then return nil end
+    local result=safeCall(dx9.FindFirstChild,obj,name)
+    if result==false then return nil end
+    return result
+end
+
+local function validPosition(p)
+    if type(p)~="table" then return false end
+    if p.x==nil or p.y==nil or p.z==nil then return false end
+    if p.x~=p.x or p.y~=p.y or p.z~=p.z then return false end
+    if math.abs(p.x)>1000000 or math.abs(p.y)>1000000
+        or math.abs(p.z)>1000000 then return false end
+    return true
+end
+
+local function position(obj)
+    if not obj then return nil end
+    local p=safeCall(dx9.GetPosition,obj)
+    if validPosition(p) then return p end
+    return nil
+end
+
+local function distance(a,b)
+    if not validPosition(a) or not validPosition(b) then
+        return math.huge
+    end
+    local x,y,z=a.x-b.x,a.y-b.y,a.z-b.z
+    return math.sqrt(x*x+y*y+z*z)
+end
+
+local function screenPosition(p)
+    if not validPosition(p) then return nil end
+    local result=safeCall(dx9.WorldToScreen,{p.x,p.y,p.z})
+    if type(result)~="table" or result.x==nil or result.y==nil then
+        return nil
+    end
+    if result.x==0 and result.y==0 then return nil end
+    return result
+end
+
+local function drawText(x,y,color,text)
+    safeCall(dx9.DrawString,{x,y},color,tostring(text))
+end
+
+local function getValue(obj,fnName)
+    if not obj then return nil end
+    return safeCall(dx9[fnName],obj)
+end
+
+local function lower(s)
+    return string.lower(tostring(s or ""))
+end
+
+local function getWorkspace()
+    local dm=safeCall(dx9.GetDatamodel)
+    return child(dm,"Workspace")
+end
+
+local function getPlayersFolder()
+    local dm=safeCall(dx9.GetDatamodel)
+    return child(dm,"Players")
+end
+
+local function getLocalPosition()
+    local lp=safeCall(dx9.get_localplayer)
+    if not lp then return nil end
+
+    local p=position(lp)
+    if p then return p end
+
+    local raw=safeCall(function() return lp.Position end)
+    if validPosition(raw) then return raw end
+    return nil
+end
+
+local function isPhysicalPart(obj)
+    local t=getType(obj)
+    return t=="Part" or t=="MeshPart" or t=="UnionOperation"
+        or t=="WedgePart" or t=="CornerWedgePart"
+        or t=="TrussPart" or t=="Seat" or t=="VehicleSeat"
+end
+
+local workspace=getWorkspace()
+local localPosition=getLocalPosition()
+
+------------------------------------------------------------
+-- DXFORGE LOADER
+------------------------------------------------------------
+
+local function loadDXForge()
+    if type(_G.DXForge)=="table" then return _G.DXForge end
+
+    local ok,result=pcall(dofile,"DXForge.lua")
+
+    if type(_G.DXForge)=="table" then return _G.DXForge end
+
+    if ok and type(result)=="table" then
+        _G.DXForge=result
+        return result
+    end
+
+    local url="https://raw.githubusercontent.com/PixelGG/DXForge/main/DXForge.lua"
+    local downloadOK,source=pcall(dx9.Get,url)
+
+    if not downloadOK or type(source)~="string" or #source==0 then
+        S.uiError="GitHub download failed: "..tostring(source)
+        S.status.ui="DOWNLOAD FAILED"
+        return nil
+    end
+
+    local compileOK,compiled=pcall(loadstring,source)
+
+    if not compileOK or type(compiled)~="function" then
+        S.uiError="Compile failed: "..tostring(compiled)
+        S.status.ui="COMPILE FAILED"
+        return nil
+    end
+
+    local runOK,returned=pcall(compiled)
+
+    if type(_G.DXForge)=="table" then
+        S.status.ui="Loaded from GitHub"
+        return _G.DXForge
+    end
+
+    if runOK and type(returned)=="table" then
+        _G.DXForge=returned
+        S.status.ui="Loaded from GitHub"
+        return returned
+    end
+
+    S.uiError="Execution failed: "..tostring(returned)
+    S.status.ui="EXECUTION FAILED"
+    return nil
+end
+
+------------------------------------------------------------
+-- NOTIFICATIONS
+------------------------------------------------------------
+
+local function notify(message,kind,duration)
+    local lib=_G.DXForge
+    if not lib then return false end
+
+    return pcall(function()
+        lib:Notify({
+            Text=tostring(message),
+            Type=kind or "Info",
+            Duration=duration or 5
+        })
+    end)
+end
+
+------------------------------------------------------------
+-- VEHICLE PART COLLECTION
+------------------------------------------------------------
+
+local function collectParts(obj,out,depth)
+    if not obj or depth>12 or #out>=1200 then return end
+
+    if isPhysicalPart(obj) then
+        out[#out+1]=obj
+    end
+
+    local list=children(obj)
+
+    for i=1,#list do
+        if #out>=1200 then break end
+        collectParts(list[i],out,depth+1)
+    end
+end
+
+------------------------------------------------------------
+-- VEHICLE ESP
+------------------------------------------------------------
+
+local function vehicleStats(vehicle)
+    local stats=child(vehicle,"Stats")
+    if not stats then return nil,nil,nil,nil end
+
+    local hp=getValue(child(stats,"Health"),"GetIntValue")
+    local maxhp=getValue(child(stats,"MaxHealth"),"GetIntValue")
+    local owner=getValue(child(stats,"Owner"),"GetStringValue")
+    local locked=getValue(child(stats,"Locked"),"GetBoolValue")
+
+    if type(hp)~="number" then hp=nil end
+    if type(maxhp)~="number" then maxhp=nil end
+    if type(owner)~="string" then owner=nil end
+    if type(locked)~="boolean" then locked=nil end
+
+    return hp,maxhp,owner,locked
+end
+
+local function scanVehicles()
+    local folder=child(workspace,"Vehicles")
+
+    if not folder then
+        S.status.vehicles="Vehicles folder missing"
+        return
+    end
+
+    local found={}
+    local list=children(folder)
+
+    for i=1,#list do
+        local vehicle=list[i]
+
+        if getType(vehicle)=="Model" then
+            local chassis=child(vehicle,"Chassis")
+            local p=position(chassis)
+
+            if p and localPosition then
+                local d=distance(p,localPosition)
+
+                if d<=C.vehicleDistance then
+                    local key=tostring(vehicle)
+                    found[key]=true
+
+                    S.vehicleCache[key]=S.vehicleCache[key] or {}
+                    local r=S.vehicleCache[key]
+
+                    r.instance=vehicle
+                    r.chassis=chassis
+                    r.name=getName(vehicle)
+                    r.position=p
+                    r.distance=d
+                end
+            end
+        end
+    end
+
+    for key in pairs(S.vehicleCache) do
+        if not found[key] then S.vehicleCache[key]=nil end
+    end
+
+    local count=0
+    for _ in pairs(S.vehicleCache) do count=count+1 end
+
+    S.stats.vehicles=count
+    S.vehicleUpdateIndex=1
+    S.status.vehicles="Scanning OK"
+end
+
+local function updateVehicleGeometry(r)
+    if not r or not r.instance or not r.chassis then return end
+
+    local anchor=position(r.chassis)
+    if not anchor then return end
+
+    r.position=anchor
+
+    local parts={}
+    collectParts(r.instance,parts,0)
+
+    local minX,minY=math.huge,math.huge
+    local maxX,maxY=-math.huge,-math.huge
+    local projected=0
+
+    for i=1,#parts do
+        local p=position(parts[i])
+
+        if p and distance(p,anchor)<=100 then
+            local screen=screenPosition(p)
+
+            if screen then
+                projected=projected+1
+                minX=math.min(minX,screen.x)
+                minY=math.min(minY,screen.y)
+                maxX=math.max(maxX,screen.x)
+                maxY=math.max(maxY,screen.y)
+            end
+        end
+    end
+
+    local w,h=maxX-minX,maxY-minY
+
+    if projected>=4 and w>2 and h>2 and w<700 and h<500 then
+        r.box={minX=minX,minY=minY,maxX=maxX,maxY=maxY}
+    else
+        r.box=nil
+    end
+end
+
+local function drawVehicles()
+    if not C.vehicles or not localPosition then return end
+
+    local records={}
+    for _,r in pairs(S.vehicleCache) do
+        records[#records+1]=r
+    end
+
+    if #records==0 then return end
+
+    if S.frame%3==0 then
+        for n=1,math.min(2,#records) do
+            local index=((S.vehicleUpdateIndex+n-2)%#records)+1
+            updateVehicleGeometry(records[index])
+        end
+
+        S.vehicleUpdateIndex=S.vehicleUpdateIndex+2
+        if S.vehicleUpdateIndex>#records then
+            S.vehicleUpdateIndex=1
+        end
+    end
+
+    for i=1,#records do
+        local r=records[i]
+        local p=position(r.chassis)
+
+        if p then
+            local d=distance(p,localPosition)
+
+            if d<=C.vehicleDistance then
+                if r.box and C.vehicleBox then
+                    safeCall(dx9.DrawBox,
+                        {r.box.minX,r.box.minY},
+                        {r.box.maxX,r.box.maxY},
+                        C.vehicleColor)
+                end
+
+                if C.vehicleLabels then
+                    local screen=screenPosition(p)
+
+                    if screen then
+                        local y=screen.y-35
+
+                        drawText(screen.x,y,C.vehicleColor,
+                            r.name.." ["..math.floor(d).."m]")
+                        y=y+15
+
+                        local hp,maxhp,owner,locked=vehicleStats(r.instance)
+
+                        if C.vehicleHealth and hp and maxhp and maxhp>0 then
+                            drawText(screen.x,y,{80,220,100},
+                                "HP: "..hp.."/"..maxhp)
+                            y=y+15
+                        end
+
+                        if C.vehicleOwner and owner and owner~="" then
+                            drawText(screen.x,y,{200,200,255},
+                                "Owner: "..owner)
+                            y=y+15
+                        end
+
+                        if C.vehicleLock and locked~=nil then
+                            if locked then
+                                drawText(screen.x,y,{255,90,90},"LOCKED")
+                            else
+                                drawText(screen.x,y,{80,255,100},"UNLOCKED")
+                            end
+                        end
+                    end
+                end
+            end
+        end
+    end
+end
+
+------------------------------------------------------------
+-- DROPPED ITEM ESP
+------------------------------------------------------------
+
+local weaponWords={
+    "pistol","rifle","shotgun","smg","revolver","sniper",
+    "firearm","carbine","machinegun","machine gun","gun",
+    "ak47","ak-47","uzi","sawed","musket","launcher"
+}
+
+local keyWords={"key","keys","keycard","key card"}
+
+local function containsAny(name,words)
+    name=lower(name)
+
+    for i=1,#words do
+        if string.find(name,words[i],1,true) then return true end
+    end
+
+    return false
+end
+
+local function classifyItem(name)
+    if containsAny(name,keyWords) then return "key" end
+    if containsAny(name,weaponWords) then return "weapon" end
+    return "other"
+end
+
+local function itemAnchor(tool)
+    local muzzle=child(tool,"Muzzle")
+    local p=position(muzzle)
+    if p then return muzzle,p end
+
+    local handle=child(tool,"Handle")
+    p=position(handle)
+    if p then return handle,p end
+
+    local parts={}
+    collectParts(tool,parts,0)
+
+    for i=1,#parts do
+        p=position(parts[i])
+        if p then return parts[i],p end
+    end
+
+    return nil,nil
+end
+
+local function scanItems()
+    local found={}
+    local list=children(workspace)
+
+    for i=1,#list do
+        local obj=list[i]
+
+        if getType(obj)=="Tool" then
+            local anchor,p=itemAnchor(obj)
+
+            if anchor and p and localPosition then
+                if distance(p,localPosition)<=C.itemDistance then
+                    local key=tostring(obj)
+                    found[key]=true
+
+                    S.itemCache[key]={
+                        instance=obj,
+                        anchor=anchor,
+                        name=getName(obj),
+                        category=classifyItem(getName(obj))
+                    }
+                end
+            end
+        end
+    end
+
+    for key in pairs(S.itemCache) do
+        if not found[key] then S.itemCache[key]=nil end
+    end
+
+    local count=0
+    for _ in pairs(S.itemCache) do count=count+1 end
+
+    S.stats.items=count
+    S.status.items="Scanning OK"
+end
+
+local function drawItems()
+    if not C.items or not C.itemLabels or not localPosition then return end
+
+    for _,r in pairs(S.itemCache) do
+        local p=position(r.anchor)
+
+        if p then
+            local d=distance(p,localPosition)
+
+            if d<=C.itemDistance then
+                local screen=screenPosition(p)
+
+                if screen then
+                    local color=C.otherItemColor
+
+                    if r.category=="weapon" then
+                        color=C.weaponColor
+                    elseif r.category=="key" then
+                        color=C.keyColor
+                    end
+
+                    drawText(screen.x,screen.y,color,
+                        r.name.." ["..math.floor(d).."m]")
+                end
+            end
+        end
+    end
+end
+
+------------------------------------------------------------
+-- MONEY PRINTER ESP
+------------------------------------------------------------
+
+local MY_USERNAME="caoimhinc1"
+
+local function printerOwner(name)
+    local suffix="'s Money Printer"
+
+    if string.find(name,suffix,1,true) then
+        return string.gsub(name,suffix,"")
+    end
+
+    return nil
+end
+
+local function scanPrinters()
+    local folder=child(workspace,"Laptops")
+
+    if not folder then
+        S.status.printers="Laptops folder missing"
+        return
+    end
+
+    local found={}
+    local list=children(folder)
+
+    for i=1,#list do
+        local obj=list[i]
+        local owner=printerOwner(getName(obj))
+
+        if owner then
+            local main=child(obj,"Main")
+            local p=position(main)
+
+            if p and localPosition
+                and distance(p,localPosition)<=C.printerDistance then
+
+                local key=tostring(obj)
+                found[key]=true
+
+                S.printerCache[key]={
+                    instance=obj,
+                    main=main,
+                    owner=owner,
+                    mine=lower(owner)==lower(MY_USERNAME)
+                }
+            end
+        end
+    end
+
+    for key in pairs(S.printerCache) do
+        if not found[key] then S.printerCache[key]=nil end
+    end
+
+    local count=0
+    for _ in pairs(S.printerCache) do count=count+1 end
+
+    S.stats.printers=count
+    S.status.printers="Scanning OK"
+end
+
+local function drawPrinters()
+    if not C.printers or not C.printerLabels or not localPosition then return end
+
+    for _,r in pairs(S.printerCache) do
+        local p=position(r.main)
+
+        if p then
+            local d=distance(p,localPosition)
+
+            if d<=C.printerDistance then
+                local screen=screenPosition(p)
+
+                if screen then
+                    local color,label
+
+                    if r.mine then
+                        color=C.myPrinterColor
+                        label="MY PRINTER"
+                    else
+                        color=C.otherPrinterColor
+                        label=r.owner.."'s PRINTER"
+                    end
+
+                    drawText(screen.x,screen.y,color,
+                        label.." ["..math.floor(d).."m]")
+                end
+            end
+        end
+    end
+end
+
+------------------------------------------------------------
+-- WANTED PERSON / PRIME MINISTER ESP
+------------------------------------------------------------
+
+local function drawPlayerESP()
+    if not localPosition then return end
+    if not C.wantedESP and not C.primeMinisterESP then return end
+
+    local folder=getPlayersFolder()
+
+    if not folder then
+        S.status.players="Players folder missing"
+        return
+    end
+
+    local list=children(folder)
+    local count=0
+
+    for i=1,#list do
+        local player=list[i]
+        local stats=child(player,"Stats")
+
+        if stats then
+            local teamObj=child(stats,"Team")
+            local wantedObj=child(stats,"Wanted")
+            local bountyObj=child(stats,"Bounty")
+
+            local team=tostring(
+                getValue(teamObj,"GetStringValue") or "Unknown"
+            )
+
+            local wanted=getValue(wantedObj,"GetBoolValue")==true
+            local bounty=getValue(bountyObj,"GetIntValue") or 0
+
+            local isPM=(team=="Prime Minister")
+
+            local showWanted=wanted and C.wantedESP
+            local showPM=isPM and C.primeMinisterESP
+
+            if showWanted or showPM then
+                local character=safeCall(dx9.GetCharacter,player)
+
+                local head=child(character,"Head")
+                local root=child(character,"HumanoidRootPart")
+
+                local headPos=position(head)
+                local rootPos=position(root)
+
+                if headPos and rootPos then
+                    local d=distance(rootPos,localPosition)
+
+                    if d<=C.playerDistance then
+                        local headScreen=screenPosition(headPos)
+
+                        -- Match the original example's lower root projection.
+                        local bottomWorld={
+                            x=rootPos.x,
+                            y=rootPos.y-3,
+                            z=rootPos.z
+                        }
+
+                        local rootScreen=screenPosition(bottomWorld)
+
+                        if headScreen and rootScreen then
+                            local height=math.abs(
+                                rootScreen.y-headScreen.y
+                            )
+
+                            if height>5 and height<1000 then
+                                count=count+1
+
+                                local width=height*0.5
+                                local left=headScreen.x-width/2
+                                local right=headScreen.x+width/2
+                                local top=headScreen.y-10
+                                local bottom=rootScreen.y
+
+                                -- Wanted takes colour priority.
+                                local boxColor=C.primeMinisterColor
+
+                                if showWanted then
+                                    boxColor=C.wantedColor
+                                end
+
+                                safeCall(dx9.DrawBox,
+                                    {left,top},
+                                    {right,bottom},
+                                    boxColor)
+
+                                -- Player name
+                                drawText(left,top-18,{255,255,255},
+                                    getName(player))
+
+                                -- Status labels
+                                local labelY=top-36
+
+                                if showWanted then
+                                    drawText(left,labelY,C.wantedColor,
+                                        "WANTED")
+                                    labelY=labelY-18
+                                end
+
+                                if showPM then
+                                    drawText(left,labelY,C.primeMinisterColor,
+                                        "PRIME MINISTER")
+                                end
+
+                                -- Team and bounty information
+                                drawText(right+5,top,{255,220,0},team)
+
+                                if showWanted then
+                                    drawText(right+5,top+16,{255,220,0},
+                                        "Bounty: $"..tostring(bounty))
+                                end
+
+                                -- Distance
+                                drawText(left,bottom+5,{255,255,255},
+                                    string.format("%.1f studs",d))
+                            end
+                        end
+                    end
+                end
+            end
+        end
+    end
+
+    S.stats.players=count
+    S.status.players="Scanning OK"
+end
+
+------------------------------------------------------------
+-- NEW PRINTER NOTIFIER
+------------------------------------------------------------
+
+local function scanPrinterNotifications()
+    local folder=child(workspace,"Laptops")
+    if not folder then return end
+
+    local current={}
+    local list=children(folder)
+
+    for i=1,#list do
+        local obj=list[i]
+        local owner=printerOwner(getName(obj))
+
+        if owner and position(child(obj,"Main")) then
+            current[tostring(obj)]={owner=owner}
+        end
+    end
+
+    if not S.notifierPrinters then
+        S.notifierPrinters=current
+        return
+    end
+
+    for key,r in pairs(current) do
+        if not S.notifierPrinters[key] then
+            notify("New Money Printer detected: "..r.owner,
+                "Success",8)
+        end
+    end
+
+    S.notifierPrinters=current
+end
+
+------------------------------------------------------------
+-- POLICE ACTIVITY TRACKER
+------------------------------------------------------------
+
+local POLICE_STOPS={
+    "Mill Lane",
+    "Eastwich Farmers Market",
+    "Whitby Hill",
+    "Eastwich West",
+    "Bus Depot"
+}
+
+local function getStopPosition(stopName)
+    local busStops=child(workspace,"BusStops")
+    if not busStops then return nil end
+
+    local model
+
+    if stopName=="Bus Depot" then
+        model=child(child(busStops,"Kaywick Common"),"Bus Depot")
+    else
+        model=child(busStops,stopName)
+    end
+
+    if not model then return nil end
+
+    local sign=child(model,"Sign")
+    if not sign then return nil end
+
+    if stopName=="Bus Depot" then
+        return position(child(sign,"Flag"))
+    end
+
+    local p=position(child(sign,"Arm Bottom"))
+    if p then return p end
+
+    return position(child(sign,"Pole"))
+end
+
+local function playerTeam(player)
+    local stats=child(player,"Stats")
+    local team=child(stats,"Team")
+    return tostring(getValue(team,"GetStringValue") or "")
+end
+
+local function playerPosition(player)
+    local character=safeCall(dx9.GetCharacter,player)
+    if not character then return nil end
+
+    local p=position(child(character,"HumanoidRootPart"))
+    if p then return p end
+
+    local parts=safeCall(dx9.GetAllParts,character)
+
+    if type(parts)=="table" then
+        for i=1,#parts do
+            p=position(parts[i])
+            if p then return p end
+        end
+    end
+
+    return nil
+end
+
+local function scanPolice()
+    local folder=getPlayersFolder()
+
+    if not folder then
+        S.status.police="Players folder missing"
+        return
+    end
+
+    local anchors={}
+
+    for i=1,#POLICE_STOPS do
+        local name=POLICE_STOPS[i]
+        local p=getStopPosition(name)
+
+        if p then
+            anchors[#anchors+1]={name=name,position=p}
+        end
+    end
+
+    local counts={}
+    for i=1,#POLICE_STOPS do
+        counts[POLICE_STOPS[i]]=0
+    end
+
+    local list=children(folder)
+
+    for i=1,#list do
+        local player=list[i]
+
+        if playerTeam(player)=="Police" then
+            local p=playerPosition(player)
+
+            if p then
+                local closestName=nil
+                local closestDistance=math.huge
+
+                for j=1,#anchors do
+                    local d=distance(p,anchors[j].position)
+
+                    if d<closestDistance then
+                        closestDistance=d
+                        closestName=anchors[j].name
+                    end
+                end
+
+                if closestName and closestDistance<=C.policeDistance then
+                    counts[closestName]=counts[closestName]+1
+                end
+            end
+        end
+    end
+
+    S.policeCounts=counts
+    S.status.police="Scanning OK"
+
+    local total=0
+    local summary={}
+
+    for i=1,#POLICE_STOPS do
+        local name=POLICE_STOPS[i]
+        local count=counts[name] or 0
+        total=total+count
+
+        if count>0 then
+            summary[#summary+1]=name..": "..count
+        end
+    end
+
+    local now=os.clock()
+
+    if C.policeEnabled and C.policeNotifications and total>0
+        and now-S.policeLastNotify>=C.policeNotifyInterval then
+
+        notify("Police activity - "..table.concat(summary,", "),
+            "Warning",8)
+        S.policeLastNotify=now
+    end
+end
+
+------------------------------------------------------------
+-- JOB VACANCY NOTIFIER
+------------------------------------------------------------
+
+local JOB_CAPACITIES={
+    ["Crook"]=8,
+    ["Arms Dealer"]=7,
+    ["Heavy Arms Dealer"]=4,
+    ["Car Dealer"]=7,
+    ["Luxury Car Dealer"]=4,
+    ["Taxi Driver"]=5,
+    ["Civilian"]=25,
+    ["Police"]=10,
+    ["MI5"]=5,
+    ["Paramedic"]=6,
+    ["Military"]=4,
+    ["Bus Driver"]=4,
+    ["Highway Maintenance"]=4,
+    ["Prime Minister Guards"]=3,
+    ["Prime Minister"]=1
+}
+
+for name in pairs(JOB_CAPACITIES) do
+    if S.jobToggles[name]==nil then S.jobToggles[name]=true end
+end
+
+local function scanJobVacancies()
+    local folder=getPlayersFolder()
+
+    if not folder then
+        S.status.jobs="Players folder missing"
+        return
+    end
+
+    local counts={}
+
+    for name in pairs(JOB_CAPACITIES) do counts[name]=0 end
+
+    local list=children(folder)
+
+    for i=1,#list do
+        local team=playerTeam(list[i])
+
+        if counts[team]~=nil then
+            counts[team]=counts[team]+1
+        end
+    end
+
+    if not S.jobPreviousCounts then
+        S.jobPreviousCounts=counts
+        S.status.jobs="Baseline established"
+        return
+    end
+
+    if C.vacancyEnabled then
+        for name,maximum in pairs(JOB_CAPACITIES) do
+            local previous=S.jobPreviousCounts[name] or 0
+            local current=counts[name] or 0
+
+            if current<previous and current<maximum
+                and S.jobToggles[name] then
+
+                notify(name.." is now joinable ("..current.."/"..maximum..")",
+                    "Success",8)
+            end
+        end
+    end
+
+    S.jobPreviousCounts=counts
+    S.status.jobs="Scanning OK"
+end
+
+------------------------------------------------------------
+-- DXFORGE UI CREATION
+------------------------------------------------------------
+
+local function createUI()
+    if S.windowCreated and S.window then return true end
+
+    local DXForge=loadDXForge()
+    if not DXForge then return false end
+
+    if type(DXForge.CreateWindow)~="function" then
+        S.uiError="DXForge CreateWindow function missing"
+        S.status.ui="INVALID LIBRARY"
+        return false
+    end
+
+    local ok,window=pcall(function()
+        local W=DXForge:CreateWindow({
+            Title="DX9 Ultimate Suite",
+            Size={760,700},
+            ToggleKey="[Z]",
+            Resizable=true
+        })
+
+        ----------------------------------------------------
+        -- OVERVIEW
+        ----------------------------------------------------
+
+        local tab=W:AddTab("Overview")
+        local box=tab:AddGroupbox("ESP Controls","left")
+        local alerts=tab:AddGroupbox("Notifications","right")
+
+        box:AddLabel({Text="DX9 Ultimate Suite"})
+        box:AddLabel({Text="Menu key: Z"})
+
+        box:AddToggle({Text="Vehicle ESP",Default=C.vehicles,
+            Callback=function(v) C.vehicles=v end})
+
+        box:AddToggle({Text="Dropped Item ESP",Default=C.items,
+            Callback=function(v) C.items=v end})
+
+        box:AddToggle({Text="Money Printer ESP",Default=C.printers,
+            Callback=function(v) C.printers=v end})
+
+        box:AddToggle({Text="Wanted Person ESP",Default=C.wantedESP,
+            Callback=function(v) C.wantedESP=v end})
+
+        box:AddToggle({Text="Prime Minister ESP",Default=C.primeMinisterESP,
+            Callback=function(v) C.primeMinisterESP=v end})
+
+        box:AddToggle({Text="Performance Overlay",Default=C.performance,
+            Callback=function(v) C.performance=v end})
+
+        alerts:AddToggle({Text="Police Tracker",Default=C.policeEnabled,
+            Callback=function(v) C.policeEnabled=v end})
+
+        alerts:AddToggle({Text="Police Notifications",
+            Default=C.policeNotifications,
+            Callback=function(v) C.policeNotifications=v end})
+
+        alerts:AddToggle({Text="Job Vacancy Notifications",
+            Default=C.vacancyEnabled,
+            Callback=function(v) C.vacancyEnabled=v end})
+
+        alerts:AddToggle({Text="New Printer Notifications",
+            Default=C.printerNotifications,
+            Callback=function(v) C.printerNotifications=v end})
+
+        ----------------------------------------------------
+        -- VEHICLES
+        ----------------------------------------------------
+
+        tab=W:AddTab("Vehicles")
+        box=tab:AddGroupbox("Vehicle Settings","left")
+        local info=tab:AddGroupbox("Vehicle Information","right")
+
+        box:AddToggle({Text="Bounding Boxes",Default=C.vehicleBox,
+            Callback=function(v) C.vehicleBox=v end})
+
+        box:AddToggle({Text="Vehicle Labels",Default=C.vehicleLabels,
+            Callback=function(v) C.vehicleLabels=v end})
+
+        box:AddSlider({Text="Detection Distance",Min=25,Max=5000,
+            Default=C.vehicleDistance,Step=25,
+            Callback=function(v) C.vehicleDistance=v end})
+
+        box:AddColorPicker({Text="Vehicle Color",Default=C.vehicleColor,
+            Callback=function(v) C.vehicleColor=v end})
+
+        info:AddToggle({Text="Show Health",Default=C.vehicleHealth,
+            Callback=function(v) C.vehicleHealth=v end})
+
+        info:AddToggle({Text="Show Owner",Default=C.vehicleOwner,
+            Callback=function(v) C.vehicleOwner=v end})
+
+        info:AddToggle({Text="Show Locked / Unlocked",Default=C.vehicleLock,
+            Callback=function(v) C.vehicleLock=v end})
+
+        info:AddLabel({Text="Vehicle speed display disabled."})
+
+        ----------------------------------------------------
+        -- DROPPED ITEMS
+        ----------------------------------------------------
+
+        tab=W:AddTab("Dropped Items")
+        box=tab:AddGroupbox("Item Settings","left")
+        local colors=tab:AddGroupbox("Category Colors","right")
+
+        box:AddToggle({Text="Show Item Labels",Default=C.itemLabels,
+            Callback=function(v) C.itemLabels=v end})
+
+        box:AddSlider({Text="Detection Distance",Min=25,Max=5000,
+            Default=C.itemDistance,Step=25,
+            Callback=function(v) C.itemDistance=v end})
+
+        colors:AddColorPicker({Text="Weapons",Default=C.weaponColor,
+            Callback=function(v) C.weaponColor=v end})
+
+        colors:AddColorPicker({Text="Keys",Default=C.keyColor,
+            Callback=function(v) C.keyColor=v end})
+
+        colors:AddColorPicker({Text="Everything Else",Default=C.otherItemColor,
+            Callback=function(v) C.otherItemColor=v end})
+
+        ----------------------------------------------------
+        -- PRINTERS
+        ----------------------------------------------------
+
+        tab=W:AddTab("Printers")
+        box=tab:AddGroupbox("Printer Settings","left")
+        colors=tab:AddGroupbox("Printer Colors","right")
+
+        box:AddToggle({Text="Show Printer Labels",Default=C.printerLabels,
+            Callback=function(v) C.printerLabels=v end})
+
+        box:AddSlider({Text="Detection Distance",Min=25,Max=5000,
+            Default=C.printerDistance,Step=25,
+            Callback=function(v) C.printerDistance=v end})
+
+        colors:AddColorPicker({Text="My Printer",Default=C.myPrinterColor,
+            Callback=function(v) C.myPrinterColor=v end})
+
+        colors:AddColorPicker({Text="Other Players' Printers",
+            Default=C.otherPrinterColor,
+            Callback=function(v) C.otherPrinterColor=v end})
+
+        ----------------------------------------------------
+        -- PLAYER ESP
+        ----------------------------------------------------
+
+        tab=W:AddTab("Player ESP")
+        box=tab:AddGroupbox("Player Detection","left")
+        colors=tab:AddGroupbox("Player Colors","right")
+
+        box:AddToggle({Text="Wanted Person ESP",Default=C.wantedESP,
+            Callback=function(v) C.wantedESP=v end})
+
+        box:AddToggle({Text="Prime Minister ESP",Default=C.primeMinisterESP,
+            Callback=function(v) C.primeMinisterESP=v end})
+
+        box:AddSlider({Text="Player Detection Distance (studs)",
+            Min=25,Max=5000,Default=C.playerDistance,Step=25,
+            Callback=function(v) C.playerDistance=v end})
+
+        box:AddLabel({Text="Wanted status: Stats.Wanted"})
+        box:AddLabel({Text="Bounty: Stats.Bounty"})
+        box:AddLabel({Text="Prime Minister: Stats.Team"})
+
+        colors:AddColorPicker({Text="Wanted Player",Default=C.wantedColor,
+            Callback=function(v) C.wantedColor=v end})
+
+        colors:AddColorPicker({Text="Prime Minister",
+            Default=C.primeMinisterColor,
+            Callback=function(v) C.primeMinisterColor=v end})
+
+        ----------------------------------------------------
+        -- POLICE ACTIVITY
+        ----------------------------------------------------
+
+        tab=W:AddTab("Police Activity")
+        box=tab:AddGroupbox("Police Detection","left")
+        info=tab:AddGroupbox("Tracked Stops","right")
+
+        box:AddToggle({Text="Enable Police Tracker",Default=C.policeEnabled,
+            Callback=function(v) C.policeEnabled=v end})
+
+        box:AddToggle({Text="Police Notifications",
+            Default=C.policeNotifications,
+            Callback=function(v) C.policeNotifications=v end})
+
+        box:AddSlider({Text="Detection Distance",Min=100,Max=1000,
+            Default=C.policeDistance,Step=50,
+            Callback=function(v) C.policeDistance=v end})
+
+        box:AddSlider({Text="Notification Interval",Min=15,Max=180,
+            Default=C.policeNotifyInterval,Step=5,
+            Callback=function(v) C.policeNotifyInterval=v end})
+
+        info:AddLabel({Text="Mill Lane"})
+        info:AddLabel({Text="Eastwich Farmers Market"})
+        info:AddLabel({Text="Whitby Hill"})
+        info:AddLabel({Text="Eastwich West"})
+        info:AddLabel({Text="Bus Depot"})
+
+        ----------------------------------------------------
+        -- JOB VACANCIES
+        ----------------------------------------------------
+
+        tab=W:AddTab("Job Vacancies")
+        box=tab:AddGroupbox("Vacancy Notifications","left")
+        local box2=tab:AddGroupbox("More Jobs","right")
+
+        box:AddToggle({Text="Enable Vacancy Notifications",
+            Default=C.vacancyEnabled,
+            Callback=function(v) C.vacancyEnabled=v end})
+
+        local jobs1={
+            "Crook","Arms Dealer","Heavy Arms Dealer","Car Dealer",
+            "Luxury Car Dealer","Taxi Driver","Civilian","Police"
+        }
+
+        for i=1,#jobs1 do
+            local name=jobs1[i]
+            box:AddToggle({Text=name,Default=S.jobToggles[name],
+                Callback=function(v) S.jobToggles[name]=v end})
+        end
+
+        local jobs2={
+            "MI5","Paramedic","Military","Bus Driver",
+            "Highway Maintenance","Prime Minister Guards","Prime Minister"
+        }
+
+        for i=1,#jobs2 do
+            local name=jobs2[i]
+            box2:AddToggle({Text=name,Default=S.jobToggles[name],
+                Callback=function(v) S.jobToggles[name]=v end})
+        end
+
+        ----------------------------------------------------
+        -- ALERTS
+        ----------------------------------------------------
+
+        tab=W:AddTab("Alerts")
+        box=tab:AddGroupbox("Alert Settings","left")
+
+        box:AddToggle({Text="New Printer Notifications",
+            Default=C.printerNotifications,
+            Callback=function(v) C.printerNotifications=v end})
+
+        box:AddSlider({Text="Printer Scan Interval",Min=1,Max=15,
+            Default=C.printerNotifyInterval,Step=1,
+            Callback=function(v) C.printerNotifyInterval=v end})
+
+        ----------------------------------------------------
+        -- PERFORMANCE
+        ----------------------------------------------------
+
+        tab=W:AddTab("Performance")
+        box=tab:AddGroupbox("Diagnostics","left")
+
+        box:AddToggle({Text="Performance Overlay",Default=C.performance,
+            Callback=function(v) C.performance=v end})
+
+        box:AddToggle({Text="Debug Logging",Default=C.debug,
+            Callback=function(v) C.debug=v end})
+
+        box:AddLabel({Text="Live diagnostics are shown on screen."})
+
+        return W
+    end)
+
+    if not ok or not window then
+        S.uiError=tostring(window)
+        S.status.ui="WINDOW CREATION FAILED"
+        log("Window creation error: "..tostring(window))
+        return false
+    end
+
+    S.window=window
+    S.windowCreated=true
+    S.uiError=""
+    S.status.ui="Menu loaded - press Z"
+
+    return true
+end
+
+------------------------------------------------------------
+-- PERFORMANCE OVERLAY
+------------------------------------------------------------
+
+local function drawPerformance()
+    if not C.performance then return end
+
+    local x,y=15,20
+
+    drawText(x,y,{255,255,255},"DX9 ULTIMATE SUITE V2")
+    y=y+17
+
+    drawText(x,y,{100,220,255},"FPS: "..tostring(S.fps))
+    y=y+17
+
+    drawText(x,y,{255,255,255},"Vehicles: "..S.stats.vehicles)
+    y=y+17
+
+    drawText(x,y,{255,255,255},"Dropped Items: "..S.stats.items)
+    y=y+17
+
+    drawText(x,y,{255,255,255},"Printers: "..S.stats.printers)
+    y=y+17
+
+    drawText(x,y,{255,255,255},"Wanted / PM Players: "..S.stats.players)
+    y=y+17
+
+    drawText(x,y,{150,220,150},"Vehicle: "..S.status.vehicles)
+    y=y+17
+
+    drawText(x,y,{150,220,150},"Items: "..S.status.items)
+    y=y+17
+
+    drawText(x,y,{150,220,150},"Printers: "..S.status.printers)
+    y=y+17
+
+    drawText(x,y,{150,220,150},"Players: "..S.status.players)
+    y=y+17
+
+    drawText(x,y,{150,220,150},"Police: "..S.status.police)
+    y=y+17
+
+    drawText(x,y,{150,220,150},"Jobs: "..S.status.jobs)
+    y=y+17
+
+    local uiColor={255,200,80}
+    if S.windowCreated then uiColor={80,255,120} end
+    if S.uiError~="" then uiColor={255,80,80} end
+
+    drawText(x,y,uiColor,"Menu: "..tostring(S.status.ui))
+
+    if S.uiError~="" then
+        y=y+17
+        drawText(x,y,{255,80,80},
+            "UI ERROR: "..string.sub(S.uiError,1,100))
+    end
+end
+
+------------------------------------------------------------
+-- REFRESH REFERENCES
+------------------------------------------------------------
+
+workspace=getWorkspace()
+localPosition=getLocalPosition()
+
+------------------------------------------------------------
+-- FPS
+------------------------------------------------------------
+
+local now=os.clock()
+
+if now-S.fpsClock>=1 then
+    S.fps=S.frameCount
+    S.frameCount=0
+    S.fpsClock=now
+end
+
+------------------------------------------------------------
+-- SCHEDULED ESP SCANS
+------------------------------------------------------------
+
+if S.frame-S.vehicleScanFrame>=120 then
+    S.vehicleScanFrame=S.frame
+    local ok,err=pcall(scanVehicles)
+    if not ok then
+        S.status.vehicles="ERROR"
+        log("Vehicle scan: "..tostring(err))
+    end
+end
+
+if S.frame-S.itemScanFrame>=30 then
+    S.itemScanFrame=S.frame
+    local ok,err=pcall(scanItems)
+    if not ok then
+        S.status.items="ERROR"
+        log("Item scan: "..tostring(err))
+    end
+end
+
+if S.frame-S.printerScanFrame>=30 then
+    S.printerScanFrame=S.frame
+    local ok,err=pcall(scanPrinters)
+    if not ok then
+        S.status.printers="ERROR"
+        log("Printer scan: "..tostring(err))
+    end
+end
+
+------------------------------------------------------------
+-- NOTIFICATION SCANS
+------------------------------------------------------------
+
+if C.printerNotifications then
+    if os.clock()-S.printerNotifyLastScan>=C.printerNotifyInterval then
+        S.printerNotifyLastScan=os.clock()
+        local ok,err=pcall(scanPrinterNotifications)
+        if not ok then log("Printer notifier: "..tostring(err)) end
+    end
+end
+
+if C.policeEnabled and os.clock()-S.policeLastScan>=1 then
+    S.policeLastScan=os.clock()
+    local ok,err=pcall(scanPolice)
+    if not ok then
+        S.status.police="ERROR"
+        log("Police scan: "..tostring(err))
+    end
+end
+
+if os.clock()-S.jobLastScan>=C.vacancyScanInterval then
+    S.jobLastScan=os.clock()
+    local ok,err=pcall(scanJobVacancies)
+    if not ok then
+        S.status.jobs="ERROR"
+        log("Job scan: "..tostring(err))
+    end
+end
+
+------------------------------------------------------------
+-- DRAW ESP EVERY FRAME
+------------------------------------------------------------
+
+local ok,err=pcall(drawVehicles)
+if not ok then
+    S.status.vehicles="DRAW ERROR"
+    log(err)
+end
+
+ok,err=pcall(drawItems)
+if not ok then
+    S.status.items="DRAW ERROR"
+    log(err)
+end
+
+ok,err=pcall(drawPrinters)
+if not ok then
+    S.status.printers="DRAW ERROR"
+    log(err)
+end
+
+ok,err=pcall(drawPlayerESP)
+if not ok then
+    S.status.players="DRAW ERROR"
+    log("Player ESP: "..tostring(err))
+end
+
+pcall(drawPerformance)
+
+------------------------------------------------------------
+-- UI INITIALIZATION
+------------------------------------------------------------
+
+if not S.windowCreated and S.frame-S.uiLastAttempt>=120 then
+    S.uiLastAttempt=S.frame
+    createUI()
+end
+
+------------------------------------------------------------
+-- DXFORGE RENDER EVERY FRAME
+------------------------------------------------------------
+
+if S.windowCreated and type(_G.DXForge)=="table" then
+    local renderOK,renderError=pcall(function()
+        _G.DXForge:Render()
+    end)
+
+    if not renderOK then
+        S.status.ui="RENDER ERROR"
+        S.uiError=tostring(renderError)
+        log("DXForge render error: "..tostring(renderError))
+    end
+end
+
+------------------------------------------------------------
+-- STARTUP
+------------------------------------------------------------
+
+if S.frame==1 then
+    log("DX9 Ultimate Suite V2 started.")
+    log("Menu key: Z")
+end
